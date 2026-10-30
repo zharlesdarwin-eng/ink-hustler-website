@@ -1,0 +1,299 @@
+[
+  {
+    "id": "artwork-01",
+    "title": "Werk op doek 01",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Schilderij van een piranha met een Braziliaanse vlag en stadsgebouwen",
+    "thumb": "/api/portfolio-images/artwork-01.webp",
+    "original": "/api/portfolio-images/artwork-01-original.jpg"
+  },
+  {
+    "id": "artwork-02",
+    "title": "Werk op doek 02",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Kunstwerk met mieren op een architecturale oneindigheidsvorm",
+    "thumb": "/api/portfolio-images/artwork-02.webp",
+    "original": "/api/portfolio-images/artwork-02-original.jpg"
+  },
+  {
+    "id": "artwork-03",
+    "title": "Werk op doek 03",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Geschilderd portret van een man met een baard",
+    "thumb": "/api/portfolio-images/artwork-03.webp",
+    "original": "/api/portfolio-images/artwork-03-original.jpg"
+  },
+  {
+    "id": "artwork-04",
+    "title": "Werk op doek 04",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Realistisch kunstwerk van handen met een rozenkrans en kruis",
+    "thumb": "/api/portfolio-images/artwork-04.webp",
+    "original": "/api/portfolio-images/artwork-04-original.jpg"
+  },
+  {
+    "id": "artwork-05",
+    "title": "Werk op doek 05",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Schilderij van een tram in een besneeuwde straat bij nacht",
+    "thumb": "/api/portfolio-images/artwork-05.webp",
+    "original": "/api/portfolio-images/artwork-05-original.jpg"
+  },
+  {
+    "id": "artwork-06",
+    "title": "Werk op doek 06",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Gedetailleerd figuratief kunstwerk met een centrale figuur en een versierde omlijsting",
+    "thumb": "/api/portfolio-images/artwork-06.webp",
+    "original": "/api/portfolio-images/artwork-06-original.jpg"
+  },
+  {
+    "id": "artwork-07",
+    "title": "Werk op doek 07",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Gedetailleerde compositie met meerdere figuren onder een maan",
+    "thumb": "/api/portfolio-images/artwork-07.webp",
+    "original": "/api/portfolio-images/artwork-07-original.jpg"
+  },
+  {
+    "id": "artwork-08",
+    "title": "Werk op doek 08",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Expressief kunstwerk van verweven menselijke figuren",
+    "thumb": "/api/portfolio-images/artwork-08.webp",
+    "original": "/api/portfolio-images/artwork-08-original.jpg"
+  },
+  {
+    "id": "artwork-09",
+    "title": "Werk op doek 09",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Dubbelportret van een vrouw en een man met een bril",
+    "thumb": "/api/portfolio-images/artwork-09.webp",
+    "original": "/api/portfolio-images/artwork-09-original.jpg"
+  },
+  {
+    "id": "artwork-10",
+    "title": "Werk op doek 10",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Dubbelportret van twee jonge kinderen",
+    "thumb": "/api/portfolio-images/artwork-10.webp",
+    "original": "/api/portfolio-images/artwork-10-original.jpg"
+  },
+  {
+    "id": "artwork-11",
+    "title": "Werk op doek 11",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Landschap met bomen en hun weerspiegeling in het water",
+    "thumb": "/api/portfolio-images/artwork-11.webp",
+    "original": "/api/portfolio-images/artwork-11-original.jpg"
+  },
+  {
+    "id": "artwork-12",
+    "title": "Werk op doek 12",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Portret van een man met tatoeages op zijn borst",
+    "thumb": "/api/portfolio-images/artwork-12.webp",
+    "original": "/api/portfolio-images/artwork-12-original.jpg"
+  },
+  {
+    "id": "artwork-13",
+    "title": "Werk op doek 13",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Getekend portret van een lachende vrouw",
+    "thumb": "/api/portfolio-images/artwork-13.webp",
+    "original": "/api/portfolio-images/artwork-13-original.jpg"
+  },
+  {
+    "id": "artwork-14",
+    "title": "Werk op doek 14",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Panoramisch landschap met bebouwing aan het water",
+    "thumb": "/api/portfolio-images/artwork-14.webp",
+    "original": "/api/portfolio-images/artwork-14-original.jpg"
+  },
+  {
+    "id": "artwork-15",
+    "title": "Werk op doek 15",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Landschap met een zeilboot aan een kade",
+    "thumb": "/api/portfolio-images/artwork-15.webp",
+    "original": "/api/portfolio-images/artwork-15-original.jpg"
+  },
+  {
+    "id": "artwork-16",
+    "title": "Tattoo-machine · ontwerp",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Getekend rond Ink Hustler-ontwerp met een tattoo-machine",
+    "thumb": "/api/portfolio-images/artwork-16-color.webp",
+    "original": "/api/portfolio-images/artwork-16-original.jpg"
+  },
+  {
+    "id": "artwork-17",
+    "title": "Biddende handen · detail",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Detail van getekende biddende handen met rozenkrans en lettering",
+    "thumb": "/api/portfolio-images/artwork-17-color.webp",
+    "original": "/api/portfolio-images/artwork-17-original.jpg"
+  },
+  {
+    "id": "artwork-18",
+    "title": "Biddende handen · schets",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Potloodtekening van biddende handen met stralen en Ink Hustler-lettering",
+    "thumb": "/api/portfolio-images/artwork-18-color.webp",
+    "original": "/api/portfolio-images/artwork-18-original.jpg"
+  },
+  {
+    "id": "artwork-19",
+    "title": "Biddende handen · studie",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Uitgewerkte tekening van biddende handen en een rozenkrans",
+    "thumb": "/api/portfolio-images/artwork-19-color.webp",
+    "original": "/api/portfolio-images/artwork-19-original.jpg"
+  },
+  {
+    "id": "artwork-20",
+    "title": "Ink Hustler · shirt",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Ink Hustler-shirt met een gedetailleerde illustratie van handen",
+    "thumb": "/api/portfolio-images/artwork-20-color.webp",
+    "original": "/api/portfolio-images/artwork-20-original.jpg"
+  },
+  {
+    "id": "artwork-21",
+    "title": "Handen · shirtontwerp",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Ontwerp met rozenkrans, handen en Ink Hustler Tattoo-lettering",
+    "thumb": "/api/portfolio-images/artwork-21-color.webp",
+    "original": "/api/portfolio-images/artwork-21-original.jpg"
+  },
+  {
+    "id": "artwork-22",
+    "title": "Studio essentials · voorzijde",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Voorzijde van een zwart Ink Hustler-shirt",
+    "thumb": "/api/portfolio-images/artwork-22-color.webp",
+    "original": "/api/portfolio-images/artwork-22-original.jpg"
+  },
+  {
+    "id": "artwork-23",
+    "title": "Studio essentials · achterzijde",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Achterzijde van een zwart shirt met Ink Hustler-illustratie",
+    "thumb": "/api/portfolio-images/artwork-23-color.webp",
+    "original": "/api/portfolio-images/artwork-23-original.jpg"
+  },
+  {
+    "id": "artwork-24",
+    "title": "Lettering · stadsgezicht",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Ink Hustler Tattoos-letterontwerp met ornamenten en een stadsgezicht",
+    "thumb": "/api/portfolio-images/artwork-24-color.webp",
+    "original": "/api/portfolio-images/artwork-24-original.jpg"
+  },
+  {
+    "id": "artwork-25",
+    "title": "Ink Hustler · embleem",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Gouden Ink Hustler Tattoos-letterontwerp met tattoo-machines en ornamenten",
+    "thumb": "/api/portfolio-images/artwork-25-color.webp",
+    "original": "/api/portfolio-images/artwork-25-original.jpg"
+  },
+  {
+    "id": "artwork-26",
+    "title": "Ink Hustler · visitekaart",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Zwart visitekaartje met goudkleurige Ink Hustler-opdruk",
+    "thumb": "/api/portfolio-images/artwork-26-color.webp",
+    "original": "/api/portfolio-images/artwork-26-original.jpg"
+  },
+  {
+    "id": "artwork-27",
+    "title": "Ink Hustler · lettering",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Sierlijk Ink Hustler Tattoos-woordmerk in goud op zwart",
+    "thumb": "/api/portfolio-images/artwork-27-color.webp",
+    "original": "/api/portfolio-images/artwork-27-original.jpg"
+  },
+  {
+    "id": "artwork-28",
+    "title": "Romeinse cijfers · onderarm",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo van Romeinse cijfers langs een onderarm",
+    "thumb": "/api/portfolio-images/artwork-28-color.webp",
+    "original": "/api/portfolio-images/artwork-28-original.jpg"
+  },
+  {
+    "id": "artwork-29",
+    "title": "Lettering · detail",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Detail van een sierlijke zwarte lettering-tattoo op de huid",
+    "thumb": "/api/portfolio-images/artwork-29-color.webp",
+    "original": "/api/portfolio-images/artwork-29-original.jpg"
+  },
+  {
+    "id": "artwork-30",
+    "title": "Lettering · lijnwerk",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Zwarte lettering-tattoo met gebogen lijnen en scherpe uiteinden",
+    "thumb": "/api/portfolio-images/artwork-30-color.webp",
+    "original": "/api/portfolio-images/artwork-30-original.jpg"
+  },
+  {
+    "id": "artwork-31",
+    "title": "De kunstenaar",
+    "category": "atelier",
+    "detail": "Eigen werk · atelier",
+    "alt": "Portret van de kunstenaar in een zwart shirt",
+    "thumb": "/api/portfolio-images/artwork-31-color.webp",
+    "original": "/api/portfolio-images/artwork-31-original.jpg"
+  },
+  {
+    "id": "artwork-32",
+    "title": "Portret · sleeve",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Gedetailleerde tattoo-sleeve met portret en ornamenten op een arm",
+    "thumb": "/api/portfolio-images/artwork-32-color.webp",
+    "original": "/api/portfolio-images/artwork-32-original.jpg"
+  },
+  {
+    "id": "artwork-33",
+    "title": "Blackwork · bovenarm",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Uitgebreide tattoo met gezichten en sierlijke patronen op een bovenarm",
+    "thumb": "/api/portfolio-images/artwork-33-color.webp",
+    "original": "/api/portfolio-images/artwork-33-original.jpg"
+  }
+]

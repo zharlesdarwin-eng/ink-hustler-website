@@ -1,10 +1,11 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { 
   Menu, X, ArrowDown, ArrowUpRight, Plus, Minus, Download, 
   Instagram, MessageCircle 
 } from 'lucide-react';
 import artworksData from '../artworks.json';
 import faqData from '../faq.json';
+import { ParallaxSection } from './ParallaxSection';
 
 interface Artwork {
   id: string;
@@ -19,10 +20,66 @@ interface Artwork {
 export function App() {
   const [currentPage, setCurrentPage] = useState<'home' | 'over-mij' | 'portfolio' | 'faq' | 'contact'>('home');
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeFilter, setActiveFilter] = useState<'huid' | 'doek' | 'atelier' | 'alles'>('huid');
+  const [activeFilter, setActiveFilter] = useState<'huid' | 'doek' | 'alles'>('huid');
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [isZoomActual, setIsZoomActual] = useState(false);
+
+  // Parallax refs for hero background images and text content
+  const heroImgRef = useRef<HTMLImageElement>(null);
+  const heroTextRef = useRef<HTMLDivElement>(null);
+  const pageHeroImgRef = useRef<HTMLImageElement>(null);
+  const pageHeroTextRef = useRef<HTMLDivElement>(null);
+  const portfolioHeroImgRef = useRef<HTMLImageElement>(null);
+  const portfolioHeroTextRef = useRef<HTMLDivElement>(null);
+  const faqHeroImgRef = useRef<HTMLImageElement>(null);
+  const faqHeroTextRef = useRef<HTMLDivElement>(null);
+  const contactHeroImgRef = useRef<HTMLImageElement>(null);
+  const contactHeroTextRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let ticking = false;
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const scrollY = window.scrollY;
+          // Background images move slower down (parallax depth)
+          if (heroImgRef.current) {
+            heroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.35).toFixed(2)}px, 0) scale(1.08)`;
+          }
+          if (pageHeroImgRef.current) {
+            pageHeroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.32).toFixed(2)}px, 0)`;
+          }
+          if (portfolioHeroImgRef.current) {
+            portfolioHeroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.32).toFixed(2)}px, 0)`;
+          }
+          if (faqHeroImgRef.current) {
+            faqHeroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.32).toFixed(2)}px, 0)`;
+          }
+          if (contactHeroImgRef.current) {
+            contactHeroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.32).toFixed(2)}px, 0)`;
+          }
+
+          // Foreground headings float subtly and fade for maximum depth
+          const textShift = (scrollY * -0.15).toFixed(2);
+          const opacity = Math.max(0, 1 - scrollY / 600).toFixed(2);
+          [heroTextRef, pageHeroTextRef, portfolioHeroTextRef, faqHeroTextRef, contactHeroTextRef].forEach(ref => {
+            if (ref.current) {
+              ref.current.style.transform = `translate3d(0, ${textShift}px, 0)`;
+              ref.current.style.opacity = opacity;
+            }
+          });
+
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [currentPage]);
 
   // Sync route with simple hash
   useEffect(() => {
@@ -57,10 +114,12 @@ export function App() {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [lightboxIndex]);
 
-  const filteredArtworks = artworksData.filter((item: Artwork) => {
-    if (activeFilter === 'alles') return true;
-    return item.category === activeFilter;
-  });
+  const filteredArtworks = artworksData
+    .filter((item: Artwork) => item.category !== 'atelier')
+    .filter((item: Artwork) => {
+      if (activeFilter === 'alles') return true;
+      return item.category === activeFilter;
+    });
 
   const currentLightboxItem = lightboxIndex !== null ? filteredArtworks[lightboxIndex] : null;
 
@@ -110,29 +169,37 @@ export function App() {
         {currentPage === 'home' && (
           <>
             <section className="hero">
-              <img className="hero-photo" src="/api/portfolio-images/artwork-04.webp" alt="Realistisch kunstwerk van handen met een rozenkrans" />
+              <img 
+                ref={heroImgRef}
+                className="hero-photo parallax-bg" 
+                src="/api/portfolio-images/artwork-04.webp" 
+                alt="Realistisch kunstwerk van handen met een rozenkrans" 
+              />
               <div className="hero-shade" aria-hidden="true"></div>
-              <div className="page-wrap hero-top">
-                <span className="mono">Tattoo artiest Utrecht</span>
-                <span className="mono">Wolvenplein 25</span>
-              </div>
-              <div className="page-wrap hero-main">
-                <h1 className="hero-heading">Ink Hustler: gespecialiseerd in portretten en realistische tatoeages</h1>
-                <div className="hero-bottom">
-                  <p>Een tatoeage in de bajes, van een voormalige bajesklant</p>
-                  <span className="mono hero-index">Scroll om te ontdekken</span>
-                  <a className="circle-arrow" href="#intro" aria-label="Scroll naar het verhaal">
-                    <ArrowDown size={20} strokeWidth={1.4} />
-                  </a>
+              <div ref={heroTextRef} className="hero-parallax-content">
+                <div className="page-wrap hero-top">
+                  <span className="mono">Tattoo artiest Utrecht</span>
+                  <span className="mono">Wolvenplein 25</span>
+                </div>
+                <div className="page-wrap hero-main">
+                  <h1 className="display anim-slide-left home-hero-title">INK HUSTLER.</h1>
+                  <p className="hero-subtext">Gespecialiseerd in portretten en realistische tatoeages in Utrecht</p>
+                  <div className="hero-bottom">
+                    <p>Een tatoeage in de bajes, van een voormalige bajesklant</p>
+                    <span className="mono hero-index">Scroll om te ontdekken</span>
+                    <a className="circle-arrow" href="#intro" aria-label="Scroll naar het verhaal">
+                      <ArrowDown size={20} strokeWidth={1.4} />
+                    </a>
+                  </div>
                 </div>
               </div>
             </section>
 
-            <section id="intro" className="feature-story dark-block">
+            <ParallaxSection id="intro" className="feature-story dark-block" speed={0.06}>
               <div className="feature-content">
                 <span className="eyebrow">Een artiest met een verleden</span>
                 <div>
-                  <h2 className="display">Achter<br />de tralies</h2>
+                  <h2 className="display anim-slide-right">Achter<br />de tralies</h2>
                 </div>
                 <p>Bij Ink Hustler kom je niet zomaar voor een tatoeage, maar voor een kunstwerk met een verhaal. ‘Na een lange gevangenisstraf in het buitenland, open ik nu zelf de deur van de cel.’</p>
                 <a className="text-link" href="#/over-mij" onClick={(e) => { e.preventDefault(); navigate('over-mij'); }}>
@@ -141,15 +208,15 @@ export function App() {
                 <h3 className="location-title">Unieke locatie.</h3>
                 <p>Een artiest met een verleden, op een plek met een verleden. De tattoo shop zit gevestigd op het Wolvenplein, in een cel van de voormalige gevangenis uit 1856. Het gebouw is de oudste gevangenis van Nederland. In 2014 werd het gesloten, maar vanbinnen leven de verhalen verder.</p>
               </div>
-            </section>
+            </ParallaxSection>
 
-            <section className="section light-block">
+            <ParallaxSection className="section light-block" speed={0.05}>
               <div className="page-wrap">
                 <div className="section-head">
                   <span className="eyebrow">Doek / Huid</span>
                 </div>
                 <div>
-                  <h2 className="display section-title">TWEE OPPERVLAKKEN.<br />ÉÉN TAAL.</h2>
+                  <h2 className="display section-title anim-slide-left">TWEE OPPERVLAKKEN.<br />ÉÉN TAAL.</h2>
                 </div>
                 <div className="work-grid">
                   <article className="work-card">
@@ -180,7 +247,7 @@ export function App() {
                   </a>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
           </>
         )}
 
@@ -188,21 +255,28 @@ export function App() {
         {currentPage === 'over-mij' && (
           <>
             <section className="page-hero page-hero-with-image">
-              <img className="page-hero-photo" src="/api/portfolio-images/artwork-03.webp" alt="Geschilderd portret" />
+              <img 
+                ref={pageHeroImgRef}
+                className="page-hero-photo parallax-bg" 
+                src="/api/portfolio-images/artwork-03.webp" 
+                alt="Geschilderd portret" 
+              />
               <div className="page-hero-shade" aria-hidden="true"></div>
               <div className="page-wrap">
-                <span className="eyebrow">Ink Hustler</span>
-                <h1 className="display">MIJN VERHAAL.</h1>
-                <p>Hoe ik van bajesklant tattooshop-eigenaar ben geworden.</p>
+                <div ref={pageHeroTextRef} className="hero-parallax-content">
+                  <span className="eyebrow">Ink Hustler</span>
+                  <h1 className="display anim-slide-right">MIJN VERHAAL.</h1>
+                  <p>Hoe ik van bajesklant tattooshop-eigenaar ben geworden.</p>
+                </div>
               </div>
             </section>
 
-            <section className="section light-block">
+            <ParallaxSection className="section light-block" speed={0.06}>
               <div className="page-wrap">
                 <div className="about-editorial">
                   <div>
                     <span className="eyebrow">Het verhaal</span>
-                    <h2 className="display">Van Tralies<br />naar Canvas</h2>
+                    <h2 className="display anim-slide-left">Van Tralies<br />naar Canvas</h2>
                   </div>
                   <div>
                     <p>Deze tattooshop is niet zomaar uit de lucht komen vallen, maar kent een lange voorgeschiedenis. Toen ik jong was en mijn middelbare school heb afgerond, ben ik naar het grafisch lyceum gegaan. Mijn hoofd erbij houden en dit afmaken is niet gelukt.</p>
@@ -230,12 +304,12 @@ export function App() {
                   </div>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
 
-            <section className="statement dark-block">
+            <ParallaxSection className="statement dark-block" speed={0.07}>
               <div className="page-wrap">
                 <span className="eyebrow">Een idee in gedachten?</span>
-                <h2 className="display">MAAK HET<br /><em>BESPREEKBAAR.</em></h2>
+                <h2 className="display anim-slide-right">MAAK HET<br /><em>BESPREEKBAAR.</em></h2>
                 <div className="statement-foot">
                   <p>Een eerste vraag is genoeg. De rest kan ontstaan in het gesprek.</p>
                   <a className="text-link" href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>
@@ -243,29 +317,38 @@ export function App() {
                   </a>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
           </>
         )}
 
         {/* PORTFOLIO PAGE */}
         {currentPage === 'portfolio' && (
           <>
-            <section className="page-hero">
+            <section className="page-hero page-hero-with-image">
+              <img 
+                ref={portfolioHeroImgRef}
+                className="page-hero-photo parallax-bg" 
+                src="/api/portfolio-images/artwork-12.webp" 
+                alt="Werk op doek 12 - Portret van een man met tatoeages op zijn borst" 
+              />
+              <div className="page-hero-shade" aria-hidden="true"></div>
               <div className="page-wrap">
-                <span className="eyebrow">Ink Hustler</span>
-                <h1 className="display">PORTFOLIO.</h1>
-                <p>Hier kun je een greep uit mijn tattoowerk vinden. Naast het tatoeëren, schilder ik ook. Mijn schilderijen kun je hier ook terugvinden.</p>
+                <div ref={portfolioHeroTextRef} className="hero-parallax-content">
+                  <span className="eyebrow">Ink Hustler</span>
+                  <h1 className="display anim-slide-left">PORTFOLIO.</h1>
+                  <p>Hier kun je een greep uit mijn tattoowerk vinden. Naast het tatoeëren, schilder ik ook. Mijn schilderijen kun je hier ook terugvinden.</p>
+                </div>
               </div>
             </section>
 
-            <section className="section light-block">
+            <ParallaxSection className="section light-block" speed={0.04}>
               <div className="page-wrap">
                 <div className="section-head">
                   <span className="eyebrow">De collectie</span>
                   <span className="mono">Op doek / op huid</span>
                 </div>
                 <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
-                  {(['huid', 'doek', 'atelier', 'alles'] as const).map((cat) => (
+                  {(['huid', 'doek', 'alles'] as const).map((cat) => (
                     <button
                       key={cat}
                       type="button"
@@ -273,7 +356,7 @@ export function App() {
                       aria-pressed={activeFilter === cat}
                       onClick={() => setActiveFilter(cat)}
                     >
-                      {cat === 'huid' ? 'Op huid' : cat === 'doek' ? 'Op doek' : cat === 'atelier' ? 'Atelier' : 'Alles'}
+                      {cat === 'huid' ? 'Op huid' : cat === 'doek' ? 'Op doek' : 'Alles'}
                     </button>
                   ))}
                 </div>
@@ -297,14 +380,14 @@ export function App() {
                   ))}
                 </div>
 
-                <p className="portfolio-note">33 beelden uit de eigen collectie: schilderijen, tekeningen, tattoos en een kijkje achter het merk. Klik op een foto om deze groot en in de oorspronkelijke kleur te bekijken.</p>
+                <p className="portfolio-note">25 beelden uit de eigen collectie: schilderijen, tekeningen en tattoos. Klik op een foto om deze groot en in de oorspronkelijke kleur te bekijken.</p>
               </div>
-            </section>
+            </ParallaxSection>
 
-            <section className="statement dark-block">
+            <ParallaxSection className="statement dark-block" speed={0.07}>
               <div className="page-wrap">
                 <span className="eyebrow">Een eigen idee</span>
-                <h2 className="display">JOUW VERHAAL.<br /><em>EEN NIEUWE LIJN.</em></h2>
+                <h2 className="display anim-slide-right">JOUW VERHAAL.<br /><em>EEN NIEUWE LIJN.</em></h2>
                 <div className="statement-foot">
                   <p>Op zoek naar een werk op doek of een tattoo? Vertel wat je voor ogen hebt.</p>
                   <a className="text-link" href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>
@@ -312,22 +395,31 @@ export function App() {
                   </a>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
           </>
         )}
 
         {/* FAQ PAGE */}
         {currentPage === 'faq' && (
           <>
-            <section className="page-hero">
+            <section className="page-hero page-hero-with-image">
+              <img 
+                ref={faqHeroImgRef}
+                className="page-hero-photo parallax-bg" 
+                src="/api/portfolio-images/artwork-24-color.webp" 
+                alt="Lettering · stadsgezicht" 
+              />
+              <div className="page-hero-shade" aria-hidden="true"></div>
               <div className="page-wrap">
-                <span className="eyebrow">Ink Hustler</span>
-                <h1 className="display">FAQ.</h1>
-                <p>Bij vragen kun je altijd <a href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>contact opnemen</a>. Hieronder worden de meest gestelde vragen beantwoord.</p>
+                <div ref={faqHeroTextRef} className="hero-parallax-content">
+                  <span className="eyebrow">Ink Hustler</span>
+                  <h1 className="display anim-slide-right">FAQ.</h1>
+                  <p>Bij vragen kun je altijd <a href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>contact opnemen</a>. Hieronder worden de meest gestelde vragen beantwoord.</p>
+                </div>
               </div>
             </section>
 
-            <section className="section light-block">
+            <ParallaxSection className="section light-block" speed={0.05}>
               <div className="page-wrap">
                 <div className="faq-list">
                   {faqData.map((faq: any, idx: number) => {
@@ -356,13 +448,13 @@ export function App() {
                   })}
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
 
-            <section className="consent-download light-block">
+            <ParallaxSection className="consent-download light-block" speed={0.06}>
               <div className="page-wrap">
                 <div className="consent-panel">
                   <span className="eyebrow">Voor en na je afspraak · 3 PDF’s</span>
-                  <h2 className="display">FORMULIEREN.</h2>
+                  <h2 className="display anim-slide-left">FORMULIEREN.</h2>
                   <p>Hier vind je het toestemmingsformulier, de nazorginstructie en informatie over de risico’s. Bekijk of download de documenten om je goed voor te bereiden.</p>
                   <div className="client-documents">
                     <article className="client-document">
@@ -416,12 +508,12 @@ export function App() {
                   <p className="consent-notice">De website verzamelt geen ingevulde formulieren. Bespreek en onderteken het toestemmingsformulier in de studio. Bespreek persoonlijke of medische informatie vertrouwelijk met de tatoeëerder.</p>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
 
-            <section className="statement dark-block">
+            <ParallaxSection className="statement dark-block" speed={0.07}>
               <div className="page-wrap">
                 <span className="eyebrow">Staat jouw vraag er niet tussen?</span>
-                <h2 className="display">VRAAG HET<br /><em>GEWOON.</em></h2>
+                <h2 className="display anim-slide-right">VRAAG HET<br /><em>GEWOON.</em></h2>
                 <div className="statement-foot">
                   <p>Een goed gesprek begint met nieuwsgierigheid.</p>
                   <a className="text-link" href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>
@@ -429,26 +521,35 @@ export function App() {
                   </a>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
           </>
         )}
 
         {/* CONTACT PAGE */}
         {currentPage === 'contact' && (
           <>
-            <section className="page-hero">
+            <section className="page-hero page-hero-with-image">
+              <img 
+                ref={contactHeroImgRef}
+                className="page-hero-photo parallax-bg" 
+                src="/api/portfolio-images/artwork-15.webp" 
+                alt="Werk op doek 15 - Landschap met een zeilboot aan een kade" 
+              />
+              <div className="page-hero-shade" aria-hidden="true"></div>
               <div className="page-wrap">
-                <span className="eyebrow">Ink Hustler</span>
-                <h1 className="display">CONTACT.</h1>
-                <p>Een vraag of een tattoo-idee? Stuur een berichtje, dan bespreken we samen de mogelijkheden.</p>
+                <div ref={contactHeroTextRef} className="hero-parallax-content">
+                  <span className="eyebrow">Ink Hustler</span>
+                  <h1 className="display anim-slide-left">CONTACT.</h1>
+                  <p>Een vraag of een tattoo-idee? Stuur een berichtje, dan bespreken we samen de mogelijkheden.</p>
+                </div>
               </div>
             </section>
 
-            <section className="section light-block">
+            <ParallaxSection className="section light-block" speed={0.05}>
               <div className="page-wrap contact-grid">
                 <div className="contact-intro">
                   <span className="eyebrow">Wolvenplein · Utrecht</span>
-                  <h2 className="display">OP<br />AFSPRAAK.</h2>
+                  <h2 className="display anim-slide-right">OP<br />AFSPRAAK.</h2>
                   <p>De studio is alleen op afspraak te bezoeken. Er zijn geen vaste openingstijden. In overleg zijn avonduren en weekenden ook een optie.</p>
                   <div className="contact-details">
                     <div>
@@ -471,7 +572,7 @@ export function App() {
                   </a>
                 </div>
               </div>
-            </section>
+            </ParallaxSection>
           </>
         )}
       </main>

@@ -3,3 +3,6 @@ dist/
 .env*
 .DS_Store
 Thumbs.db
+*.zip
+raw_fotos/
+deploy-to-vercel.bat

@@ -10,7 +10,7 @@ import { ParallaxSection } from './ParallaxSection';
 interface Artwork {
   id: string;
   title: string;
-  category: 'huid' | 'doek' | 'atelier';
+  category: 'huid' | 'doek';
   detail: string;
   alt: string;
   thumb: string;
@@ -115,8 +115,7 @@ export function App() {
   }, [lightboxIndex]);
 
   const filteredArtworks = artworksData
-    .filter((item: Artwork) => item.category !== 'atelier')
-    .filter((item: Artwork) => {
+    .filter((item: any) => {
       if (activeFilter === 'alles') return true;
       return item.category === activeFilter;
     });
@@ -177,10 +176,6 @@ export function App() {
               />
               <div className="hero-shade" aria-hidden="true"></div>
               <div ref={heroTextRef} className="hero-parallax-content">
-                <div className="page-wrap hero-top">
-                  <span className="mono">Tattoo artiest Utrecht</span>
-                  <span className="mono">Wolvenplein 25</span>
-                </div>
                 <div className="page-wrap hero-main">
                   <h1 className="display anim-slide-left home-hero-title">INK HUSTLER.</h1>
                   <p className="hero-subtext">Gespecialiseerd in portretten en realistische tatoeages in Utrecht</p>
@@ -556,6 +551,22 @@ export function App() {
                       <span className="mono">Adres</span>
                       <address>Ink Hustler<br />Wolvenplein 25<br />3512 CK Utrecht</address>
                     </div>
+                    <div>
+                      <span className="mono">Telefoon / WhatsApp</span>
+                      <span><a href="tel:0631351642">06 - 31 35 16 42</a></span>
+                    </div>
+                    <div>
+                      <span className="mono">E-mail</span>
+                      <span><a href="mailto:inkhustlertattoos@gmail.com">inkhustlertattoos@gmail.com</a></span>
+                    </div>
+                    <div>
+                      <span className="mono">KvK-nummer</span>
+                      <span>42166948</span>
+                    </div>
+                    <div>
+                      <span className="mono">TikTok</span>
+                      <span><a href="https://www.tiktok.com/@inkhustlertattoos" target="_blank" rel="noopener noreferrer">@inkhustlertattoos</a></span>
+                    </div>
                   </div>
                 </div>
 
@@ -563,13 +574,24 @@ export function App() {
                   <span className="eyebrow">Direct contact</span>
                   <h2 className="form-heading">VERTEL JE WENSEN.</h2>
                   <p>Stuur een berichtje met je idee, de plek op je lichaam en eventueel een voorbeeld. Wil je een bestaande tattoo aanpassen of coveren? Stuur dan ook een foto mee.</p>
-                  <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" className="button-solid">
-                    Open WhatsApp <ArrowUpRight size={19} />
+                  <a href="https://wa.me/31631351642" target="_blank" rel="noopener noreferrer" className="button-solid">
+                    Stuur WhatsApp naar 06-31351642 <ArrowUpRight size={19} />
                   </a>
-                  <p className="contact-channel-note">Het WhatsApp-nummer van de studio volgt. Deze knop opent voorlopig alleen de WhatsApp-website. Stuur voor een afspraak een DM via Instagram.</p>
-                  <a href="https://www.instagram.com/inkhustlertattoos/" target="_blank" rel="noopener noreferrer" className="text-link">
-                    <Instagram size={19} /> @Inkhustlertattoos <ArrowUpRight size={18} />
-                  </a>
+                  <p className="contact-channel-note">Direct een afspraak of vraag? Stuur een WhatsApp-bericht of neem contact op via Instagram of TikTok.</p>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    <a href="https://www.instagram.com/inkhustlertattoos/" target="_blank" rel="noopener noreferrer" className="text-link">
+                      <Instagram size={19} /> Instagram: @Inkhustlertattoos <ArrowUpRight size={18} />
+                    </a>
+                    <a href="https://www.tiktok.com/@inkhustlertattoos" target="_blank" rel="noopener noreferrer" className="text-link">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.4a8.27 8.27 0 0 0 5.77 2.29V9.24a4.85 4.85 0 0 1-.0-.05c0-.85.34-1.67.95-2.28.02-.02.04-.04.05-.06V6.69Z" />
+                      </svg>
+                      TikTok: @inkhustlertattoos <ArrowUpRight size={18} />
+                    </a>
+                    <a href="mailto:inkhustlertattoos@gmail.com" className="text-link">
+                      E-mail: inkhustlertattoos@gmail.com <ArrowUpRight size={18} />
+                    </a>
+                  </div>
                 </div>
               </div>
             </ParallaxSection>
@@ -602,15 +624,22 @@ export function App() {
               <span className="mono">Adres &amp; contact</span>
               <div className="footer-links">
                 <address className="footer-address">Wolvenplein 25<br />3512 CK Utrecht</address>
-                <span>Telefoon: volgt</span>
-                <span>KvK: volgt</span>
-                <span>E-mail: volgt</span>
+                <a href="tel:0631351642">Telefoon: 06 - 31 35 16 42</a>
+                <span>KvK: 42166948</span>
+                <a href="mailto:inkhustlertattoos@gmail.com">E-mail: inkhustlertattoos@gmail.com</a>
+                <a className="footer-social" href="https://wa.me/31631351642" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle size={19} />
+                  <span>WhatsApp<br /><span className="footer-contact-note">06 - 31 35 16 42</span></span>
+                </a>
                 <a className="footer-social" href="https://www.instagram.com/inkhustlertattoos/" target="_blank" rel="noopener noreferrer">
                   <Instagram size={19} />
                   <span>Instagram<br /><span className="footer-contact-note">@Inkhustlertattoos</span></span>
                 </a>
-                <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer">
-                  WhatsApp <span className="footer-contact-note">Studionummer volgt</span>
+                <a className="footer-social" href="https://www.tiktok.com/@inkhustlertattoos" target="_blank" rel="noopener noreferrer">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.4a8.27 8.27 0 0 0 5.77 2.29V9.24a4.85 4.85 0 0 1-.0-.05c0-.85.34-1.67.95-2.28.02-.02.04-.04.05-.06V6.69Z" />
+                  </svg>
+                  <span>TikTok<br /><span className="footer-contact-note">@inkhustlertattoos</span></span>
                 </a>
               </div>
             </div>
@@ -625,11 +654,11 @@ export function App() {
       {/* WHATSAPP FLOAT BUTTON */}
       <a 
         className="whatsapp-float" 
-        href="https://www.whatsapp.com/" 
+        href="https://wa.me/31631351642" 
         target="_blank" 
         rel="noopener noreferrer" 
-        aria-label="Open WhatsApp"
-        title="Open WhatsApp · studionummer volgt"
+        aria-label="Direct WhatsApp sturen"
+        title="Direct WhatsApp sturen: 06 - 31 35 16 42"
       >
         <MessageCircle size={28} />
       </a>

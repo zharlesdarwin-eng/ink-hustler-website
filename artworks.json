@@ -171,42 +171,6 @@
     "original": "/api/portfolio-images/artwork-19-original.jpg"
   },
   {
-    "id": "artwork-20",
-    "title": "Ink Hustler · shirt",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Ink Hustler-shirt met een gedetailleerde illustratie van handen",
-    "thumb": "/api/portfolio-images/artwork-20-color.webp",
-    "original": "/api/portfolio-images/artwork-20-original.jpg"
-  },
-  {
-    "id": "artwork-21",
-    "title": "Handen · shirtontwerp",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Ontwerp met rozenkrans, handen en Ink Hustler Tattoo-lettering",
-    "thumb": "/api/portfolio-images/artwork-21-color.webp",
-    "original": "/api/portfolio-images/artwork-21-original.jpg"
-  },
-  {
-    "id": "artwork-22",
-    "title": "Studio essentials · voorzijde",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Voorzijde van een zwart Ink Hustler-shirt",
-    "thumb": "/api/portfolio-images/artwork-22-color.webp",
-    "original": "/api/portfolio-images/artwork-22-original.jpg"
-  },
-  {
-    "id": "artwork-23",
-    "title": "Studio essentials · achterzijde",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Achterzijde van een zwart shirt met Ink Hustler-illustratie",
-    "thumb": "/api/portfolio-images/artwork-23-color.webp",
-    "original": "/api/portfolio-images/artwork-23-original.jpg"
-  },
-  {
     "id": "artwork-24",
     "title": "Lettering · stadsgezicht",
     "category": "doek",
@@ -214,33 +178,6 @@
     "alt": "Ink Hustler Tattoos-letterontwerp met ornamenten en een stadsgezicht",
     "thumb": "/api/portfolio-images/artwork-24-color.webp",
     "original": "/api/portfolio-images/artwork-24-original.jpg"
-  },
-  {
-    "id": "artwork-25",
-    "title": "Ink Hustler · embleem",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Gouden Ink Hustler Tattoos-letterontwerp met tattoo-machines en ornamenten",
-    "thumb": "/api/portfolio-images/artwork-25-color.webp",
-    "original": "/api/portfolio-images/artwork-25-original.jpg"
-  },
-  {
-    "id": "artwork-26",
-    "title": "Ink Hustler · visitekaart",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Zwart visitekaartje met goudkleurige Ink Hustler-opdruk",
-    "thumb": "/api/portfolio-images/artwork-26-color.webp",
-    "original": "/api/portfolio-images/artwork-26-original.jpg"
-  },
-  {
-    "id": "artwork-27",
-    "title": "Ink Hustler · lettering",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Sierlijk Ink Hustler Tattoos-woordmerk in goud op zwart",
-    "thumb": "/api/portfolio-images/artwork-27-color.webp",
-    "original": "/api/portfolio-images/artwork-27-original.jpg"
   },
   {
     "id": "artwork-28",
@@ -268,15 +205,6 @@
     "alt": "Zwarte lettering-tattoo met gebogen lijnen en scherpe uiteinden",
     "thumb": "/api/portfolio-images/artwork-30-color.webp",
     "original": "/api/portfolio-images/artwork-30-original.jpg"
-  },
-  {
-    "id": "artwork-31",
-    "title": "De kunstenaar",
-    "category": "atelier",
-    "detail": "Eigen werk · atelier",
-    "alt": "Portret van de kunstenaar in een zwart shirt",
-    "thumb": "/api/portfolio-images/artwork-31-color.webp",
-    "original": "/api/portfolio-images/artwork-31-original.jpg"
   },
   {
     "id": "artwork-32",

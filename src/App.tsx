@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { 
   Menu, X, ArrowDown, ArrowUpRight, Plus, Minus, Download, 
   Instagram, MessageCircle 
@@ -10,7 +10,7 @@ import { ParallaxSection } from './ParallaxSection';
 interface Artwork {
   id: string;
   title: string;
-  category: 'huid' | 'doek';
+  category: string;
   detail: string;
   alt: string;
   thumb: string;

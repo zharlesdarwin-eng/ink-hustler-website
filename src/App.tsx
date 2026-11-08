@@ -235,7 +235,7 @@ export function App() {
                     </div>
                   </article>
                 </div>
-                <p className="portfolio-note">Alle beelden zijn eigen werk. In het overzicht zwart-wit; klik voor het origineel in kleur.</p>
+                <p className="portfolio-note">Alle beelden zijn eigen werk van Ink Hustler: tattoos en schilderijen op doek. Klik op een foto voor een grote weergave.</p>
                 <div className="home-portfolio-link">
                   <a className="text-link" href="#/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>
                     Bekijk het portfolio <ArrowUpRight size={18} />
@@ -375,7 +375,7 @@ export function App() {
                   ))}
                 </div>
 
-                <p className="portfolio-note">25 beelden uit de eigen collectie: schilderijen, tekeningen en tattoos. Klik op een foto om deze groot en in de oorspronkelijke kleur te bekijken.</p>
+                <p className="portfolio-note">{artworksData.length} beelden uit de eigen collectie: schilderijen, tekeningen en tattoos. Klik op een foto om deze op volledig scherm te bekijken.</p>
               </div>
             </ParallaxSection>
 

@@ -236,3 +236,14 @@
   line-height: 1.6;
   font-family: var(--app-font-sans);
 }
+
+/* Display all portfolio & showcase images in full original color */
+.work-image img,
+.social-tile img,
+.feature-image img {
+  filter: none !important;
+}
+
+.work-open {
+  display: none !important; /* No longer need "Bekijk in kleur" tag because it's already in full color */
+}

@@ -247,3 +247,189 @@
 .work-open {
   display: none !important; /* No longer need "Bekijk in kleur" tag because it's already in full color */
 }
+
+/* Portfolio gallery cursor: vinger / handje (pointer) ipv vergrootglas */
+.work-image {
+  cursor: pointer !important;
+}
+
+.portfolio-section .work-grid > :nth-child(2n) {
+  padding-top: 0 !important; /* Keep items aligned neatly at the top of the gallery */
+}
+
+/* Lightbox Modal: Ensure full photo is always visible within screen bounds */
+.lightbox-container {
+  width: 100vw;
+  height: 100dvh;
+  max-height: 100vh;
+  box-sizing: border-box;
+}
+
+.lightbox-frame {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  max-height: 100dvh !important;
+  overflow: hidden !important;
+}
+
+.lightbox-bar {
+  flex-shrink: 0 !important;
+  padding: 12px clamp(16px, 3vw, 40px) !important;
+}
+
+.lightbox-actions button {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  cursor: pointer !important;
+}
+
+.lightbox-stage {
+  flex: 1 1 0% !important;
+  min-height: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 8px clamp(16px, 3vw, 40px) !important;
+  overflow: hidden !important;
+  cursor: zoom-in;
+}
+
+.lightbox-stage img {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  transition: transform 0.2s ease-out;
+}
+
+.lightbox-stage.actual {
+  overflow: auto !important;
+  display: block !important;
+  cursor: zoom-out;
+}
+
+.lightbox-stage.actual img {
+  max-width: none !important;
+  max-height: none !important;
+  margin: auto !important;
+}
+
+.lightbox-foot {
+  flex-shrink: 0 !important;
+  padding: 10px clamp(16px, 3vw, 40px) 16px !important;
+}
+
+.lightbox-foot strong {
+  font-size: clamp(18px, 2.2vw, 26px) !important;
+}
+
+/* Home Hero: laat meer van de tatoeage zien door de uitsnede en hoogte te verruimen */
+.hero {
+  min-height: min(920px, 94vh) !important;
+}
+
+.hero-photo.parallax-bg {
+  object-position: center 48% !important; /* Focus lager gelegd om meer van de onderkant/midden van de tatoeage te tonen */
+  inset: -8% 0 !important;
+  height: 118% !important; /* Minder zwaar gecropt door overmatige parallax inset */
+}
+
+/* Subtielere schaduw overlay zodat de details en contouren van de tatoeage helderder zichtbaar zijn */
+.hero-shade {
+  background: linear-gradient(
+    rgba(21, 21, 19, 0.5) 0%,
+    rgba(21, 21, 19, 0.08) 25%,
+    rgba(21, 21, 19, 0.15) 55%,
+    rgba(21, 21, 19, 0.85) 100%
+  ) !important;
+}
+
+/* Portfolio Masonry Gallery Layout */
+.portfolio-section .work-grid {
+  display: block !important;
+  column-count: 3;
+  column-gap: 32px;
+  width: 100%;
+}
+
+.portfolio-section .work-grid > .work-card {
+  break-inside: avoid !important;
+  page-break-inside: avoid !important;
+  display: inline-block !important;
+  width: 100% !important;
+  margin-bottom: 38px;
+  padding-top: 0 !important;
+}
+
+/* Versterkt redactioneel masonry ritme (organische afwisseling in hoogtes & uitsnedes) */
+.portfolio-section .work-grid > .work-card:nth-child(5n + 1) .work-image {
+  aspect-ratio: 4 / 5 !important;
+}
+.portfolio-section .work-grid > .work-card:nth-child(5n + 2) .work-image {
+  aspect-ratio: 1 / 1 !important;
+}
+.portfolio-section .work-grid > .work-card:nth-child(5n + 3) .work-image {
+  aspect-ratio: 3 / 4 !important;
+}
+.portfolio-section .work-grid > .work-card:nth-child(5n + 4) .work-image {
+  aspect-ratio: 16 / 13 !important;
+}
+.portfolio-section .work-grid > .work-card:nth-child(5n + 5) .work-image {
+  aspect-ratio: 9 / 12 !important;
+}
+
+.portfolio-section .work-card .work-image {
+  height: auto !important;
+  background: #20201d;
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.portfolio-section .work-card .work-image img {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  object-fit: cover !important;
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.portfolio-section .work-card:hover .work-image img {
+  transform: scale(1.04);
+}
+
+.portfolio-section .work-meta {
+  padding-top: 12px !important;
+  margin-top: 10px !important;
+}
+
+@media (max-width: 1024px) {
+  .portfolio-section .work-grid {
+    column-count: 2;
+    column-gap: 24px;
+  }
+  .portfolio-section .work-grid > .work-card {
+    margin-bottom: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .portfolio-section .work-grid {
+    column-count: 1;
+    column-gap: 0;
+  }
+  .portfolio-section .work-grid > .work-card {
+    margin-bottom: 28px;
+  }
+  .portfolio-section .work-card .work-image {
+    aspect-ratio: auto !important;
+  }
+  .portfolio-section .work-card .work-image img {
+    height: auto !important;
+    object-fit: contain !important;
+  }
+}

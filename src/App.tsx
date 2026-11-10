@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { 
   Menu, X, ArrowDown, ArrowUpRight, Plus, Minus, Download, 
-  Instagram, MessageCircle 
+  Instagram, MessageCircle, ZoomIn, ZoomOut 
 } from 'lucide-react';
 import artworksData from '../artworks.json';
 import faqData from '../faq.json';
@@ -171,8 +171,8 @@ export function App() {
               <img 
                 ref={heroImgRef}
                 className="hero-photo parallax-bg" 
-                src="/api/portfolio-images/artwork-04.webp" 
-                alt="Realistisch kunstwerk van handen met een rozenkrans" 
+                src="/api/portfolio-images/hero-home-26.webp" 
+                alt="Realistische tatoeage door Ink Hustler - Tattoo werk 26" 
               />
               <div className="hero-shade" aria-hidden="true"></div>
               <div ref={heroTextRef} className="hero-parallax-content">
@@ -280,24 +280,6 @@ export function App() {
                     <p>Eenmaal terug in Nederland had ik niets meer, behalve mijn droom: mijn eigen tattoo shop. Na bijna een jaar hard werken kan kon ik eindelijk zeggen dat die droom is uitgekomen en wel in een oude gevangenis. Dit keer met de mogelijkheid om zelf te beslissen de deur van de cel te openen of te sluiten.</p>
                   </div>
                 </div>
-
-                <div className="values-list">
-                  <div className="value-row">
-                    <span className="mono">01</span>
-                    <h3>Het gesprek</h3>
-                    <p>Wat moet het werk zeggen? En wat juist niet? Het antwoord bepaalt de eerste lijn.</p>
-                  </div>
-                  <div className="value-row">
-                    <span className="mono">02</span>
-                    <h3>De schets</h3>
-                    <p>Een idee krijgt ruimte om te veranderen. Voor het op doek of huid terechtkomt.</p>
-                  </div>
-                  <div className="value-row">
-                    <span className="mono">03</span>
-                    <h3>Het werk</h3>
-                    <p>Contrast, ritme en materiaal komen samen in een beeld dat nergens anders hoeft te passen.</p>
-                  </div>
-                </div>
               </div>
             </ParallaxSection>
 
@@ -319,7 +301,7 @@ export function App() {
         {/* PORTFOLIO PAGE */}
         {currentPage === 'portfolio' && (
           <>
-            <section className="page-hero page-hero-with-image">
+            <section className="page-hero page-hero-with-image portfolio-page-hero">
               <img 
                 ref={portfolioHeroImgRef}
                 className="page-hero-photo parallax-bg" 
@@ -336,14 +318,14 @@ export function App() {
               </div>
             </section>
 
-            <ParallaxSection className="section light-block" speed={0.04}>
+            <section className="section light-block portfolio-section">
               <div className="page-wrap">
                 <div className="section-head">
                   <span className="eyebrow">De collectie</span>
                   <span className="mono">Op doek / op huid</span>
                 </div>
                 <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
-                  {(['huid', 'doek', 'alles'] as const).map((cat) => (
+                  {(['huid', 'doek'] as const).map((cat) => (
                     <button
                       key={cat}
                       type="button"
@@ -351,7 +333,7 @@ export function App() {
                       aria-pressed={activeFilter === cat}
                       onClick={() => setActiveFilter(cat)}
                     >
-                      {cat === 'huid' ? 'Op huid' : cat === 'doek' ? 'Op doek' : 'Alles'}
+                      {cat === 'huid' ? 'Op huid' : 'Op doek'}
                     </button>
                   ))}
                 </div>
@@ -375,9 +357,8 @@ export function App() {
                   ))}
                 </div>
 
-                <p className="portfolio-note">{artworksData.length} beelden uit de eigen collectie: schilderijen, tekeningen en tattoos. Klik op een foto om deze op volledig scherm te bekijken.</p>
               </div>
-            </ParallaxSection>
+            </section>
 
             <ParallaxSection className="statement dark-block" speed={0.07}>
               <div className="page-wrap">
@@ -673,8 +654,23 @@ export function App() {
                   {String((lightboxIndex ?? 0) + 1).padStart(2, '0')} / {String(filteredArtworks.length).padStart(2, '0')}
                 </span>
                 <div className="lightbox-actions">
-                  <button type="button" onClick={() => setIsZoomActual(!isZoomActual)}>
-                    {isZoomActual ? 'Passend' : 'Ware grootte'}
+                  <button 
+                    type="button" 
+                    className="lightbox-zoom-btn"
+                    onClick={() => setIsZoomActual(!isZoomActual)}
+                    title={isZoomActual ? 'Verklein naar passend' : 'Vergroot naar ware grootte'}
+                  >
+                    {isZoomActual ? (
+                      <>
+                        <ZoomOut size={16} />
+                        <span>Passend</span>
+                      </>
+                    ) : (
+                      <>
+                        <ZoomIn size={16} />
+                        <span>Ware grootte</span>
+                      </>
+                    )}
                   </button>
                   <button type="button" onClick={() => setLightboxIndex(null)}>
                     Sluit [Esc]
@@ -682,7 +678,11 @@ export function App() {
                 </div>
               </div>
 
-              <div className={`lightbox-stage ${isZoomActual ? 'actual' : ''}`}>
+              <div 
+                className={`lightbox-stage ${isZoomActual ? 'actual' : ''}`}
+                onClick={() => setIsZoomActual(!isZoomActual)}
+                title={isZoomActual ? 'Klik om te verkleinen' : 'Klik om te vergroten naar ware grootte'}
+              >
                 <img 
                   src={currentLightboxItem.original || currentLightboxItem.thumb} 
                   alt={currentLightboxItem.alt} 

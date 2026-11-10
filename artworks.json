@@ -9,33 +9,6 @@
     "original": "/api/portfolio-images/artwork-01-original.jpg"
   },
   {
-    "id": "artwork-02",
-    "title": "Werk op doek 02",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk met mieren op een architecturale oneindigheidsvorm",
-    "thumb": "/api/portfolio-images/artwork-02.webp",
-    "original": "/api/portfolio-images/artwork-02-original.jpg"
-  },
-  {
-    "id": "artwork-03",
-    "title": "Werk op doek 03",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Geschilderd portret van een man met een baard",
-    "thumb": "/api/portfolio-images/artwork-03.webp",
-    "original": "/api/portfolio-images/artwork-03-original.jpg"
-  },
-  {
-    "id": "artwork-04",
-    "title": "Werk op doek 04",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Realistisch kunstwerk van handen met een rozenkrans en kruis",
-    "thumb": "/api/portfolio-images/artwork-04.webp",
-    "original": "/api/portfolio-images/artwork-04-original.jpg"
-  },
-  {
     "id": "artwork-05",
     "title": "Werk op doek 05",
     "category": "doek",
@@ -180,15 +153,6 @@
     "original": "/api/portfolio-images/artwork-24-original.jpg"
   },
   {
-    "id": "artwork-28",
-    "title": "Romeinse cijfers · onderarm",
-    "category": "huid",
-    "detail": "Eigen werk · huid",
-    "alt": "Tattoo van Romeinse cijfers langs een onderarm",
-    "thumb": "/api/portfolio-images/artwork-28-color.webp",
-    "original": "/api/portfolio-images/artwork-28-original.jpg"
-  },
-  {
     "id": "artwork-29",
     "title": "Lettering · detail",
     "category": "huid",
@@ -196,15 +160,6 @@
     "alt": "Detail van een sierlijke zwarte lettering-tattoo op de huid",
     "thumb": "/api/portfolio-images/artwork-29-color.webp",
     "original": "/api/portfolio-images/artwork-29-original.jpg"
-  },
-  {
-    "id": "artwork-30",
-    "title": "Lettering · lijnwerk",
-    "category": "huid",
-    "detail": "Eigen werk · huid",
-    "alt": "Zwarte lettering-tattoo met gebogen lijnen en scherpe uiteinden",
-    "thumb": "/api/portfolio-images/artwork-30-color.webp",
-    "original": "/api/portfolio-images/artwork-30-original.jpg"
   },
   {
     "id": "artwork-32",
@@ -225,48 +180,12 @@
     "original": "/api/portfolio-images/artwork-33-original.jpg"
   },
   {
-    "id": "new-001",
-    "title": "Tattoo werk 1",
-    "category": "huid",
-    "detail": "Eigen werk · huid",
-    "alt": "Tatoeage werk 1 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-001.webp",
-    "original": "/api/portfolio-images/artwork-new-001-color.webp"
-  },
-  {
-    "id": "new-002",
-    "title": "Werk op doek 2",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 2 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-002.webp",
-    "original": "/api/portfolio-images/artwork-new-002-color.webp"
-  },
-  {
-    "id": "new-003",
-    "title": "Werk op doek 3",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 3 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-003.webp",
-    "original": "/api/portfolio-images/artwork-new-003-color.webp"
-  },
-  {
-    "id": "new-004",
-    "title": "Werk op doek 4",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 4 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-004.webp",
-    "original": "/api/portfolio-images/artwork-new-004-color.webp"
-  },
-  {
     "id": "new-005",
     "title": "Werk op doek 5",
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 5 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-005.webp",
+    "thumb": "/api/portfolio-images/artwork-new-005-color.webp",
     "original": "/api/portfolio-images/artwork-new-005-color.webp"
   },
   {
@@ -275,7 +194,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 6 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-006.webp",
+    "thumb": "/api/portfolio-images/artwork-new-006-color.webp",
     "original": "/api/portfolio-images/artwork-new-006-color.webp"
   },
   {
@@ -284,7 +203,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 7 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-007.webp",
+    "thumb": "/api/portfolio-images/artwork-new-007-color.webp",
     "original": "/api/portfolio-images/artwork-new-007-color.webp"
   },
   {
@@ -329,7 +248,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 12 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-012.webp",
+    "thumb": "/api/portfolio-images/artwork-new-012-color.webp",
     "original": "/api/portfolio-images/artwork-new-012-color.webp"
   },
   {
@@ -338,7 +257,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 13 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-013.webp",
+    "thumb": "/api/portfolio-images/artwork-new-013-color.webp",
     "original": "/api/portfolio-images/artwork-new-013-color.webp"
   },
   {
@@ -356,7 +275,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 15 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-015.webp",
+    "thumb": "/api/portfolio-images/artwork-new-015-color.webp",
     "original": "/api/portfolio-images/artwork-new-015-color.webp"
   },
   {
@@ -365,7 +284,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 16 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-016.webp",
+    "thumb": "/api/portfolio-images/artwork-new-016-color.webp",
     "original": "/api/portfolio-images/artwork-new-016-color.webp"
   },
   {
@@ -379,11 +298,11 @@
   },
   {
     "id": "new-018",
-    "title": "Werk op doek 18",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 18 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-018.webp",
+    "title": "Tattoo werk 18",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 18 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-018-color.webp",
     "original": "/api/portfolio-images/artwork-new-018-color.webp"
   },
   {
@@ -392,7 +311,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 19 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-019.webp",
+    "thumb": "/api/portfolio-images/artwork-new-019-color.webp",
     "original": "/api/portfolio-images/artwork-new-019-color.webp"
   },
   {
@@ -410,7 +329,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 21 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-021.webp",
+    "thumb": "/api/portfolio-images/artwork-new-021-color.webp",
     "original": "/api/portfolio-images/artwork-new-021-color.webp"
   },
   {
@@ -433,11 +352,11 @@
   },
   {
     "id": "new-024",
-    "title": "Werk op doek 24",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 24 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-024.webp",
+    "title": "Tattoo werk 24",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 24 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-024-color.webp",
     "original": "/api/portfolio-images/artwork-new-024-color.webp"
   },
   {
@@ -446,7 +365,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 25 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-025.webp",
+    "thumb": "/api/portfolio-images/artwork-new-025-color.webp",
     "original": "/api/portfolio-images/artwork-new-025-color.webp"
   },
   {
@@ -505,11 +424,11 @@
   },
   {
     "id": "new-032",
-    "title": "Werk op doek 32",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 32 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-032.webp",
+    "title": "Tattoo werk 32",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 32 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-032-color.webp",
     "original": "/api/portfolio-images/artwork-new-032-color.webp"
   },
   {
@@ -518,7 +437,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 33 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-033.webp",
+    "thumb": "/api/portfolio-images/artwork-new-033-color.webp",
     "original": "/api/portfolio-images/artwork-new-033-color.webp"
   },
   {
@@ -554,7 +473,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 37 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-037.webp",
+    "thumb": "/api/portfolio-images/artwork-new-037-color.webp",
     "original": "/api/portfolio-images/artwork-new-037-color.webp"
   },
   {
@@ -563,7 +482,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 38 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-038.webp",
+    "thumb": "/api/portfolio-images/artwork-new-038-color.webp",
     "original": "/api/portfolio-images/artwork-new-038-color.webp"
   },
   {
@@ -595,11 +514,11 @@
   },
   {
     "id": "new-042",
-    "title": "Werk op doek 42",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 42 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-042.webp",
+    "title": "Tattoo werk 42",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 42 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-042-color.webp",
     "original": "/api/portfolio-images/artwork-new-042-color.webp"
   },
   {
@@ -608,7 +527,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 43 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-043.webp",
+    "thumb": "/api/portfolio-images/artwork-new-043-color.webp",
     "original": "/api/portfolio-images/artwork-new-043-color.webp"
   },
   {
@@ -644,7 +563,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 47 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-047.webp",
+    "thumb": "/api/portfolio-images/artwork-new-047-color.webp",
     "original": "/api/portfolio-images/artwork-new-047-color.webp"
   },
   {
@@ -721,11 +640,11 @@
   },
   {
     "id": "new-056",
-    "title": "Werk op doek 56",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 56 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-056.webp",
+    "title": "Tattoo werk 56",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 56 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-056-color.webp",
     "original": "/api/portfolio-images/artwork-new-056-color.webp"
   },
   {
@@ -770,7 +689,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 61 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-061.webp",
+    "thumb": "/api/portfolio-images/artwork-new-061-color.webp",
     "original": "/api/portfolio-images/artwork-new-061-color.webp"
   },
   {
@@ -919,29 +838,29 @@
   },
   {
     "id": "new-078",
-    "title": "Werk op doek 78",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 78 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-078.webp",
+    "title": "Tattoo werk 78",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 78 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-078-color.webp",
     "original": "/api/portfolio-images/artwork-new-078-color.webp"
   },
   {
     "id": "new-079",
-    "title": "Werk op doek 79",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 79 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-079.webp",
+    "title": "Tattoo werk 79",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 79 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-079-color.webp",
     "original": "/api/portfolio-images/artwork-new-079-color.webp"
   },
   {
     "id": "new-080",
-    "title": "Werk op doek 80",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 80 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-080.webp",
+    "title": "Tattoo werk 80",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 80 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-080-color.webp",
     "original": "/api/portfolio-images/artwork-new-080-color.webp"
   },
   {
@@ -955,11 +874,11 @@
   },
   {
     "id": "new-082",
-    "title": "Werk op doek 82",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 82 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-082.webp",
+    "title": "Tattoo werk 82",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 82 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-082-color.webp",
     "original": "/api/portfolio-images/artwork-new-082-color.webp"
   },
   {
@@ -991,11 +910,11 @@
   },
   {
     "id": "new-086",
-    "title": "Werk op doek 86",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 86 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-086.webp",
+    "title": "Tattoo werk 86",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 86 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-086-color.webp",
     "original": "/api/portfolio-images/artwork-new-086-color.webp"
   },
   {
@@ -1018,47 +937,47 @@
   },
   {
     "id": "new-089",
-    "title": "Werk op doek 89",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 89 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-089.webp",
+    "title": "Tattoo werk 89",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 89 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-089-color.webp",
     "original": "/api/portfolio-images/artwork-new-089-color.webp"
   },
   {
     "id": "new-090",
-    "title": "Werk op doek 90",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 90 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-090.webp",
+    "title": "Tattoo werk 90",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 90 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-090-color.webp",
     "original": "/api/portfolio-images/artwork-new-090-color.webp"
   },
   {
     "id": "new-091",
-    "title": "Werk op doek 91",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 91 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-091.webp",
+    "title": "Tattoo werk 91",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 91 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-091-color.webp",
     "original": "/api/portfolio-images/artwork-new-091-color.webp"
   },
   {
     "id": "new-092",
-    "title": "Werk op doek 92",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 92 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-092.webp",
+    "title": "Tattoo werk 92",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 92 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-092-color.webp",
     "original": "/api/portfolio-images/artwork-new-092-color.webp"
   },
   {
     "id": "new-093",
-    "title": "Werk op doek 93",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 93 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-093.webp",
+    "title": "Tattoo werk 93",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 93 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-093-color.webp",
     "original": "/api/portfolio-images/artwork-new-093-color.webp"
   },
   {
@@ -1076,7 +995,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 95 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-095.webp",
+    "thumb": "/api/portfolio-images/artwork-new-095-color.webp",
     "original": "/api/portfolio-images/artwork-new-095-color.webp"
   },
   {
@@ -1094,7 +1013,7 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 97 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-097.webp",
+    "thumb": "/api/portfolio-images/artwork-new-097-color.webp",
     "original": "/api/portfolio-images/artwork-new-097-color.webp"
   },
   {
@@ -1108,11 +1027,11 @@
   },
   {
     "id": "new-099",
-    "title": "Werk op doek 99",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 99 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-099.webp",
+    "title": "Tattoo werk 99",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 99 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-099-color.webp",
     "original": "/api/portfolio-images/artwork-new-099-color.webp"
   },
   {
@@ -1135,11 +1054,11 @@
   },
   {
     "id": "new-102",
-    "title": "Werk op doek 102",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 102 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-102.webp",
+    "title": "Tattoo werk 102",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 102 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-102-color.webp",
     "original": "/api/portfolio-images/artwork-new-102-color.webp"
   },
   {
@@ -1162,20 +1081,20 @@
   },
   {
     "id": "new-105",
-    "title": "Werk op doek 105",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 105 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-105.webp",
+    "title": "Tattoo werk 105",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 105 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-105-color.webp",
     "original": "/api/portfolio-images/artwork-new-105-color.webp"
   },
   {
     "id": "new-106",
-    "title": "Werk op doek 106",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 106 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-106.webp",
+    "title": "Tattoo werk 106",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 106 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-106-color.webp",
     "original": "/api/portfolio-images/artwork-new-106-color.webp"
   },
   {
@@ -1189,11 +1108,11 @@
   },
   {
     "id": "new-108",
-    "title": "Werk op doek 108",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 108 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-108.webp",
+    "title": "Tattoo werk 108",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 108 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-108-color.webp",
     "original": "/api/portfolio-images/artwork-new-108-color.webp"
   },
   {
@@ -1220,16 +1139,16 @@
     "category": "doek",
     "detail": "Eigen werk · doek",
     "alt": "Kunstwerk op doek 111 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-111.webp",
+    "thumb": "/api/portfolio-images/artwork-new-111-color.webp",
     "original": "/api/portfolio-images/artwork-new-111-color.webp"
   },
   {
     "id": "new-112",
-    "title": "Werk op doek 112",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 112 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-112.webp",
+    "title": "Tattoo werk 112",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 112 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-112-color.webp",
     "original": "/api/portfolio-images/artwork-new-112-color.webp"
   },
   {
@@ -1342,11 +1261,11 @@
   },
   {
     "id": "new-125",
-    "title": "Werk op doek 125",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 125 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-125.webp",
+    "title": "Tattoo werk 125",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tatoeage werk 125 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-125-color.webp",
     "original": "/api/portfolio-images/artwork-new-125-color.webp"
   },
   {
@@ -1378,11 +1297,11 @@
   },
   {
     "id": "new-129",
-    "title": "Tattoo werk 129",
-    "category": "huid",
-    "detail": "Eigen werk · huid",
-    "alt": "Tatoeage werk 129 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-129.webp",
+    "title": "Werk op doek 129",
+    "category": "doek",
+    "detail": "Eigen werk · doek",
+    "alt": "Kunstwerk op doek 129 door Ink Hustler",
+    "thumb": "/api/portfolio-images/artwork-new-129-color.webp",
     "original": "/api/portfolio-images/artwork-new-129-color.webp"
   },
   {
@@ -1429,257 +1348,5 @@
     "alt": "Tatoeage werk 134 door Ink Hustler",
     "thumb": "/api/portfolio-images/artwork-new-134.webp",
     "original": "/api/portfolio-images/artwork-new-134-color.webp"
-  },
-  {
-    "id": "new-135",
-    "title": "Werk op doek 135",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 135 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-135.webp",
-    "original": "/api/portfolio-images/artwork-new-135-color.webp"
-  },
-  {
-    "id": "new-136",
-    "title": "Werk op doek 136",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 136 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-136.webp",
-    "original": "/api/portfolio-images/artwork-new-136-color.webp"
-  },
-  {
-    "id": "new-137",
-    "title": "Werk op doek 137",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 137 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-137.webp",
-    "original": "/api/portfolio-images/artwork-new-137-color.webp"
-  },
-  {
-    "id": "new-138",
-    "title": "Werk op doek 138",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 138 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-138.webp",
-    "original": "/api/portfolio-images/artwork-new-138-color.webp"
-  },
-  {
-    "id": "new-139",
-    "title": "Werk op doek 139",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 139 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-139.webp",
-    "original": "/api/portfolio-images/artwork-new-139-color.webp"
-  },
-  {
-    "id": "new-140",
-    "title": "Werk op doek 140",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 140 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-140.webp",
-    "original": "/api/portfolio-images/artwork-new-140-color.webp"
-  },
-  {
-    "id": "new-141",
-    "title": "Werk op doek 141",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 141 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-141.webp",
-    "original": "/api/portfolio-images/artwork-new-141-color.webp"
-  },
-  {
-    "id": "new-142",
-    "title": "Werk op doek 142",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 142 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-142.webp",
-    "original": "/api/portfolio-images/artwork-new-142-color.webp"
-  },
-  {
-    "id": "new-143",
-    "title": "Werk op doek 143",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 143 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-143.webp",
-    "original": "/api/portfolio-images/artwork-new-143-color.webp"
-  },
-  {
-    "id": "new-144",
-    "title": "Werk op doek 144",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 144 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-144.webp",
-    "original": "/api/portfolio-images/artwork-new-144-color.webp"
-  },
-  {
-    "id": "new-145",
-    "title": "Werk op doek 145",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 145 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-145.webp",
-    "original": "/api/portfolio-images/artwork-new-145-color.webp"
-  },
-  {
-    "id": "new-146",
-    "title": "Werk op doek 146",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 146 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-146.webp",
-    "original": "/api/portfolio-images/artwork-new-146-color.webp"
-  },
-  {
-    "id": "new-147",
-    "title": "Werk op doek 147",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 147 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-147.webp",
-    "original": "/api/portfolio-images/artwork-new-147-color.webp"
-  },
-  {
-    "id": "new-148",
-    "title": "Werk op doek 148",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 148 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-148.webp",
-    "original": "/api/portfolio-images/artwork-new-148-color.webp"
-  },
-  {
-    "id": "new-149",
-    "title": "Werk op doek 149",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 149 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-149.webp",
-    "original": "/api/portfolio-images/artwork-new-149-color.webp"
-  },
-  {
-    "id": "new-150",
-    "title": "Werk op doek 150",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 150 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-150.webp",
-    "original": "/api/portfolio-images/artwork-new-150-color.webp"
-  },
-  {
-    "id": "new-151",
-    "title": "Werk op doek 151",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 151 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-151.webp",
-    "original": "/api/portfolio-images/artwork-new-151-color.webp"
-  },
-  {
-    "id": "new-152",
-    "title": "Werk op doek 152",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 152 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-152.webp",
-    "original": "/api/portfolio-images/artwork-new-152-color.webp"
-  },
-  {
-    "id": "new-153",
-    "title": "Werk op doek 153",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 153 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-153.webp",
-    "original": "/api/portfolio-images/artwork-new-153-color.webp"
-  },
-  {
-    "id": "new-154",
-    "title": "Werk op doek 154",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 154 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-154.webp",
-    "original": "/api/portfolio-images/artwork-new-154-color.webp"
-  },
-  {
-    "id": "new-155",
-    "title": "Werk op doek 155",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 155 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-155.webp",
-    "original": "/api/portfolio-images/artwork-new-155-color.webp"
-  },
-  {
-    "id": "new-156",
-    "title": "Werk op doek 156",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 156 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-156.webp",
-    "original": "/api/portfolio-images/artwork-new-156-color.webp"
-  },
-  {
-    "id": "new-157",
-    "title": "Werk op doek 157",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 157 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-157.webp",
-    "original": "/api/portfolio-images/artwork-new-157-color.webp"
-  },
-  {
-    "id": "new-158",
-    "title": "Werk op doek 158",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 158 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-158.webp",
-    "original": "/api/portfolio-images/artwork-new-158-color.webp"
-  },
-  {
-    "id": "new-159",
-    "title": "Werk op doek 159",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 159 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-159.webp",
-    "original": "/api/portfolio-images/artwork-new-159-color.webp"
-  },
-  {
-    "id": "new-160",
-    "title": "Werk op doek 160",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 160 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-160.webp",
-    "original": "/api/portfolio-images/artwork-new-160-color.webp"
-  },
-  {
-    "id": "new-161",
-    "title": "Werk op doek 161",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 161 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-161.webp",
-    "original": "/api/portfolio-images/artwork-new-161-color.webp"
-  },
-  {
-    "id": "new-162",
-    "title": "Werk op doek 162",
-    "category": "doek",
-    "detail": "Eigen werk · doek",
-    "alt": "Kunstwerk op doek 162 door Ink Hustler",
-    "thumb": "/api/portfolio-images/artwork-new-162.webp",
-    "original": "/api/portfolio-images/artwork-new-162-color.webp"
   }
 ]

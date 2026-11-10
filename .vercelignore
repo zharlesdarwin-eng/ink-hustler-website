@@ -1,0 +1,10 @@
+node_modules
+dist
+.env*
+.DS_Store
+Thumbs.db
+*.zip
+raw_fotos/
+deploy-to-vercel.bat
+push-to-github.bat
+FOTOS Inkhusterlertatoos.zip

@@ -21,7 +21,7 @@ interface Artwork {
 export function App() {
   const [currentPage, setCurrentPage] = useState<'home' | 'over-mij' | 'portfolio' | 'faq' | 'contact'>('home');
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeFilter, setActiveFilter] = useState<'alles' | 'huid' | 'doek' | 'studio' | 'building' | 'drone'>('doek');
+  const [activeFilter, setActiveFilter] = useState<'alles' | 'huid' | 'doek' | 'studio' | 'building' | 'drone'>('huid');
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [isZoomActual, setIsZoomActual] = useState(false);
@@ -470,8 +470,8 @@ Kunnen we samen kijken naar de mogelijkheden?`;
                 </div>
                 <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
                   {([
-                    { key: 'doek', label: 'Schilderijen (Doek)' },
                     { key: 'huid', label: 'Tattoos (Huid)' },
+                    { key: 'doek', label: 'Schilderijen (Doek)' },
                     { key: 'studio', label: 'Studio (In de cel)' },
                     { key: 'building', label: 'Gebouw (Wolvenplein)' },
                     { key: 'drone', label: 'Drone (Luchtbeelden)' },

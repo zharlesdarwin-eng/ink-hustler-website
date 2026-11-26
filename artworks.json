@@ -1,5 +1,707 @@
 [
   {
+    "id": "building-01",
+    "title": "Wolvenplein · Gebouw 1",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 1",
+    "thumb": "/api/portfolio-images/building-01.webp",
+    "original": "/api/portfolio-images/building-01.webp"
+  },
+  {
+    "id": "building-02",
+    "title": "Wolvenplein · Gebouw 2",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 2",
+    "thumb": "/api/portfolio-images/building-02.webp",
+    "original": "/api/portfolio-images/building-02.webp"
+  },
+  {
+    "id": "building-03",
+    "title": "Wolvenplein · Gebouw 3",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 3",
+    "thumb": "/api/portfolio-images/building-03.webp",
+    "original": "/api/portfolio-images/building-03.webp"
+  },
+  {
+    "id": "building-04",
+    "title": "Wolvenplein · Gebouw 4",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 4",
+    "thumb": "/api/portfolio-images/building-04.webp",
+    "original": "/api/portfolio-images/building-04.webp"
+  },
+  {
+    "id": "building-05",
+    "title": "Wolvenplein · Gebouw 5",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 5",
+    "thumb": "/api/portfolio-images/building-05.webp",
+    "original": "/api/portfolio-images/building-05.webp"
+  },
+  {
+    "id": "building-06",
+    "title": "Wolvenplein · Gebouw 6",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 6",
+    "thumb": "/api/portfolio-images/building-06.webp",
+    "original": "/api/portfolio-images/building-06.webp"
+  },
+  {
+    "id": "building-07",
+    "title": "Wolvenplein · Gebouw 7",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 7",
+    "thumb": "/api/portfolio-images/building-07.webp",
+    "original": "/api/portfolio-images/building-07.webp"
+  },
+  {
+    "id": "building-08",
+    "title": "Wolvenplein · Gebouw 8",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 8",
+    "thumb": "/api/portfolio-images/building-08.webp",
+    "original": "/api/portfolio-images/building-08.webp"
+  },
+  {
+    "id": "building-09",
+    "title": "Wolvenplein · Gebouw 9",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 9",
+    "thumb": "/api/portfolio-images/building-09.webp",
+    "original": "/api/portfolio-images/building-09.webp"
+  },
+  {
+    "id": "building-10",
+    "title": "Wolvenplein · Gebouw 10",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 10",
+    "thumb": "/api/portfolio-images/building-10.webp",
+    "original": "/api/portfolio-images/building-10.webp"
+  },
+  {
+    "id": "building-11",
+    "title": "Wolvenplein · Gebouw 11",
+    "category": "building",
+    "detail": "Historische gevangenis 1856 · Utrecht",
+    "alt": "Historisch gevangeniscomplex Wolvenplein Utrecht foto 11",
+    "thumb": "/api/portfolio-images/building-11.webp",
+    "original": "/api/portfolio-images/building-11.webp"
+  },
+  {
+    "id": "drone-01",
+    "title": "Wolvenplein · Luchtbeeld 1",
+    "category": "drone",
+    "detail": "Luchtperspectief · Wolvenplein",
+    "alt": "Luchtfoto van de voormalige gevangenis Wolvenplein Utrecht perspectief 1",
+    "thumb": "/api/portfolio-images/drone-01.webp",
+    "original": "/api/portfolio-images/drone-01.webp"
+  },
+  {
+    "id": "drone-02",
+    "title": "Wolvenplein · Luchtbeeld 2",
+    "category": "drone",
+    "detail": "Luchtperspectief · Wolvenplein",
+    "alt": "Luchtfoto van de voormalige gevangenis Wolvenplein Utrecht perspectief 2",
+    "thumb": "/api/portfolio-images/drone-02.webp",
+    "original": "/api/portfolio-images/drone-02.webp"
+  },
+  {
+    "id": "drone-03",
+    "title": "Wolvenplein · Luchtbeeld 3",
+    "category": "drone",
+    "detail": "Luchtperspectief · Wolvenplein",
+    "alt": "Luchtfoto van de voormalige gevangenis Wolvenplein Utrecht perspectief 3",
+    "thumb": "/api/portfolio-images/drone-03.webp",
+    "original": "/api/portfolio-images/drone-03.webp"
+  },
+  {
+    "id": "studio-01",
+    "title": "De Cel · Studio 1",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 1",
+    "thumb": "/api/portfolio-images/studio-01.webp",
+    "original": "/api/portfolio-images/studio-01.webp"
+  },
+  {
+    "id": "studio-02",
+    "title": "De Cel · Studio 2",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 2",
+    "thumb": "/api/portfolio-images/studio-02.webp",
+    "original": "/api/portfolio-images/studio-02.webp"
+  },
+  {
+    "id": "studio-03",
+    "title": "De Cel · Studio 3",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 3",
+    "thumb": "/api/portfolio-images/studio-03.webp",
+    "original": "/api/portfolio-images/studio-03.webp"
+  },
+  {
+    "id": "studio-04",
+    "title": "De Cel · Studio 4",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 4",
+    "thumb": "/api/portfolio-images/studio-04.webp",
+    "original": "/api/portfolio-images/studio-04.webp"
+  },
+  {
+    "id": "studio-05",
+    "title": "De Cel · Studio 5",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 5",
+    "thumb": "/api/portfolio-images/studio-05.webp",
+    "original": "/api/portfolio-images/studio-05.webp"
+  },
+  {
+    "id": "studio-06",
+    "title": "De Cel · Studio 6",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 6",
+    "thumb": "/api/portfolio-images/studio-06.webp",
+    "original": "/api/portfolio-images/studio-06.webp"
+  },
+  {
+    "id": "studio-07",
+    "title": "De Cel · Studio 7",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 7",
+    "thumb": "/api/portfolio-images/studio-07.webp",
+    "original": "/api/portfolio-images/studio-07.webp"
+  },
+  {
+    "id": "studio-08",
+    "title": "De Cel · Studio 8",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 8",
+    "thumb": "/api/portfolio-images/studio-08.webp",
+    "original": "/api/portfolio-images/studio-08.webp"
+  },
+  {
+    "id": "studio-09",
+    "title": "De Cel · Studio 9",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 9",
+    "thumb": "/api/portfolio-images/studio-09.webp",
+    "original": "/api/portfolio-images/studio-09.webp"
+  },
+  {
+    "id": "studio-10",
+    "title": "De Cel · Studio 10",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 10",
+    "thumb": "/api/portfolio-images/studio-10.webp",
+    "original": "/api/portfolio-images/studio-10.webp"
+  },
+  {
+    "id": "studio-11",
+    "title": "De Cel · Studio 11",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 11",
+    "thumb": "/api/portfolio-images/studio-11.webp",
+    "original": "/api/portfolio-images/studio-11.webp"
+  },
+  {
+    "id": "studio-12",
+    "title": "De Cel · Studio 12",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 12",
+    "thumb": "/api/portfolio-images/studio-12.webp",
+    "original": "/api/portfolio-images/studio-12.webp"
+  },
+  {
+    "id": "studio-13",
+    "title": "De Cel · Studio 13",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 13",
+    "thumb": "/api/portfolio-images/studio-13.webp",
+    "original": "/api/portfolio-images/studio-13.webp"
+  },
+  {
+    "id": "studio-14",
+    "title": "De Cel · Studio 14",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 14",
+    "thumb": "/api/portfolio-images/studio-14.webp",
+    "original": "/api/portfolio-images/studio-14.webp"
+  },
+  {
+    "id": "studio-15",
+    "title": "De Cel · Studio 15",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 15",
+    "thumb": "/api/portfolio-images/studio-15.webp",
+    "original": "/api/portfolio-images/studio-15.webp"
+  },
+  {
+    "id": "studio-16",
+    "title": "De Cel · Studio 16",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 16",
+    "thumb": "/api/portfolio-images/studio-16.webp",
+    "original": "/api/portfolio-images/studio-16.webp"
+  },
+  {
+    "id": "studio-17",
+    "title": "De Cel · Studio 17",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 17",
+    "thumb": "/api/portfolio-images/studio-17.webp",
+    "original": "/api/portfolio-images/studio-17.webp"
+  },
+  {
+    "id": "studio-18",
+    "title": "De Cel · Studio 18",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 18",
+    "thumb": "/api/portfolio-images/studio-18.webp",
+    "original": "/api/portfolio-images/studio-18.webp"
+  },
+  {
+    "id": "studio-19",
+    "title": "De Cel · Studio 19",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 19",
+    "thumb": "/api/portfolio-images/studio-19.webp",
+    "original": "/api/portfolio-images/studio-19.webp"
+  },
+  {
+    "id": "studio-20",
+    "title": "De Cel · Studio 20",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 20",
+    "thumb": "/api/portfolio-images/studio-20.webp",
+    "original": "/api/portfolio-images/studio-20.webp"
+  },
+  {
+    "id": "studio-21",
+    "title": "De Cel · Studio 21",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 21",
+    "thumb": "/api/portfolio-images/studio-21.webp",
+    "original": "/api/portfolio-images/studio-21.webp"
+  },
+  {
+    "id": "studio-22",
+    "title": "De Cel · Studio 22",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 22",
+    "thumb": "/api/portfolio-images/studio-22.webp",
+    "original": "/api/portfolio-images/studio-22.webp"
+  },
+  {
+    "id": "studio-23",
+    "title": "De Cel · Studio 23",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 23",
+    "thumb": "/api/portfolio-images/studio-23.webp",
+    "original": "/api/portfolio-images/studio-23.webp"
+  },
+  {
+    "id": "studio-24",
+    "title": "De Cel · Studio 24",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 24",
+    "thumb": "/api/portfolio-images/studio-24.webp",
+    "original": "/api/portfolio-images/studio-24.webp"
+  },
+  {
+    "id": "studio-25",
+    "title": "De Cel · Studio 25",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 25",
+    "thumb": "/api/portfolio-images/studio-25.webp",
+    "original": "/api/portfolio-images/studio-25.webp"
+  },
+  {
+    "id": "studio-26",
+    "title": "De Cel · Studio 26",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 26",
+    "thumb": "/api/portfolio-images/studio-26.webp",
+    "original": "/api/portfolio-images/studio-26.webp"
+  },
+  {
+    "id": "studio-27",
+    "title": "De Cel · Studio 27",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 27",
+    "thumb": "/api/portfolio-images/studio-27.webp",
+    "original": "/api/portfolio-images/studio-27.webp"
+  },
+  {
+    "id": "studio-28",
+    "title": "De Cel · Studio 28",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 28",
+    "thumb": "/api/portfolio-images/studio-28.webp",
+    "original": "/api/portfolio-images/studio-28.webp"
+  },
+  {
+    "id": "studio-29",
+    "title": "De Cel · Studio 29",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 29",
+    "thumb": "/api/portfolio-images/studio-29.webp",
+    "original": "/api/portfolio-images/studio-29.webp"
+  },
+  {
+    "id": "studio-30",
+    "title": "De Cel · Studio 30",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 30",
+    "thumb": "/api/portfolio-images/studio-30.webp",
+    "original": "/api/portfolio-images/studio-30.webp"
+  },
+  {
+    "id": "studio-31",
+    "title": "De Cel · Studio 31",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 31",
+    "thumb": "/api/portfolio-images/studio-31.webp",
+    "original": "/api/portfolio-images/studio-31.webp"
+  },
+  {
+    "id": "studio-32",
+    "title": "De Cel · Studio 32",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 32",
+    "thumb": "/api/portfolio-images/studio-32.webp",
+    "original": "/api/portfolio-images/studio-32.webp"
+  },
+  {
+    "id": "studio-33",
+    "title": "De Cel · Studio 33",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 33",
+    "thumb": "/api/portfolio-images/studio-33.webp",
+    "original": "/api/portfolio-images/studio-33.webp"
+  },
+  {
+    "id": "studio-34",
+    "title": "De Cel · Studio 34",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 34",
+    "thumb": "/api/portfolio-images/studio-34.webp",
+    "original": "/api/portfolio-images/studio-34.webp"
+  },
+  {
+    "id": "studio-35",
+    "title": "De Cel · Studio 35",
+    "category": "studio",
+    "detail": "Privéstudio in bajescel · Wolvenplein",
+    "alt": "Tattoo atelier van Ink Hustler in historische cel Wolvenplein 35",
+    "thumb": "/api/portfolio-images/studio-35.webp",
+    "original": "/api/portfolio-images/studio-35.webp"
+  },
+  {
+    "id": "tattoo-pro-01",
+    "title": "Tattoo Werk 1",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 1",
+    "thumb": "/api/portfolio-images/tattoo-pro-01.webp",
+    "original": "/api/portfolio-images/tattoo-pro-01.webp"
+  },
+  {
+    "id": "tattoo-pro-02",
+    "title": "Tattoo Werk 2",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 2",
+    "thumb": "/api/portfolio-images/tattoo-pro-02.webp",
+    "original": "/api/portfolio-images/tattoo-pro-02.webp"
+  },
+  {
+    "id": "tattoo-pro-03",
+    "title": "Tattoo Werk 3",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 3",
+    "thumb": "/api/portfolio-images/tattoo-pro-03.webp",
+    "original": "/api/portfolio-images/tattoo-pro-03.webp"
+  },
+  {
+    "id": "tattoo-pro-04",
+    "title": "Tattoo Werk 4",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 4",
+    "thumb": "/api/portfolio-images/tattoo-pro-04.webp",
+    "original": "/api/portfolio-images/tattoo-pro-04.webp"
+  },
+  {
+    "id": "tattoo-pro-05",
+    "title": "Tattoo Werk 5",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 5",
+    "thumb": "/api/portfolio-images/tattoo-pro-05.webp",
+    "original": "/api/portfolio-images/tattoo-pro-05.webp"
+  },
+  {
+    "id": "tattoo-pro-06",
+    "title": "Tattoo Werk 6",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 6",
+    "thumb": "/api/portfolio-images/tattoo-pro-06.webp",
+    "original": "/api/portfolio-images/tattoo-pro-06.webp"
+  },
+  {
+    "id": "tattoo-pro-07",
+    "title": "Tattoo Werk 7",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 7",
+    "thumb": "/api/portfolio-images/tattoo-pro-07.webp",
+    "original": "/api/portfolio-images/tattoo-pro-07.webp"
+  },
+  {
+    "id": "tattoo-pro-08",
+    "title": "Tattoo Werk 8",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 8",
+    "thumb": "/api/portfolio-images/tattoo-pro-08.webp",
+    "original": "/api/portfolio-images/tattoo-pro-08.webp"
+  },
+  {
+    "id": "tattoo-pro-09",
+    "title": "Tattoo Werk 9",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 9",
+    "thumb": "/api/portfolio-images/tattoo-pro-09.webp",
+    "original": "/api/portfolio-images/tattoo-pro-09.webp"
+  },
+  {
+    "id": "tattoo-pro-10",
+    "title": "Tattoo Werk 10",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 10",
+    "thumb": "/api/portfolio-images/tattoo-pro-10.webp",
+    "original": "/api/portfolio-images/tattoo-pro-10.webp"
+  },
+  {
+    "id": "tattoo-pro-11",
+    "title": "Tattoo Werk 11",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 11",
+    "thumb": "/api/portfolio-images/tattoo-pro-11.webp",
+    "original": "/api/portfolio-images/tattoo-pro-11.webp"
+  },
+  {
+    "id": "tattoo-pro-12",
+    "title": "Tattoo Werk 12",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 12",
+    "thumb": "/api/portfolio-images/tattoo-pro-12.webp",
+    "original": "/api/portfolio-images/tattoo-pro-12.webp"
+  },
+  {
+    "id": "tattoo-pro-13",
+    "title": "Tattoo Werk 13",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 13",
+    "thumb": "/api/portfolio-images/tattoo-pro-13.webp",
+    "original": "/api/portfolio-images/tattoo-pro-13.webp"
+  },
+  {
+    "id": "tattoo-pro-14",
+    "title": "Tattoo Werk 14",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 14",
+    "thumb": "/api/portfolio-images/tattoo-pro-14.webp",
+    "original": "/api/portfolio-images/tattoo-pro-14.webp"
+  },
+  {
+    "id": "tattoo-pro-15",
+    "title": "Tattoo Werk 15",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 15",
+    "thumb": "/api/portfolio-images/tattoo-pro-15.webp",
+    "original": "/api/portfolio-images/tattoo-pro-15.webp"
+  },
+  {
+    "id": "tattoo-pro-16",
+    "title": "Tattoo Werk 16",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 16",
+    "thumb": "/api/portfolio-images/tattoo-pro-16.webp",
+    "original": "/api/portfolio-images/tattoo-pro-16.webp"
+  },
+  {
+    "id": "tattoo-pro-17",
+    "title": "Tattoo Werk 17",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 17",
+    "thumb": "/api/portfolio-images/tattoo-pro-17.webp",
+    "original": "/api/portfolio-images/tattoo-pro-17.webp"
+  },
+  {
+    "id": "tattoo-pro-18",
+    "title": "Tattoo Werk 18",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 18",
+    "thumb": "/api/portfolio-images/tattoo-pro-18.webp",
+    "original": "/api/portfolio-images/tattoo-pro-18.webp"
+  },
+  {
+    "id": "tattoo-pro-19",
+    "title": "Tattoo Werk 19",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 19",
+    "thumb": "/api/portfolio-images/tattoo-pro-19.webp",
+    "original": "/api/portfolio-images/tattoo-pro-19.webp"
+  },
+  {
+    "id": "tattoo-pro-20",
+    "title": "Tattoo Werk 20",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 20",
+    "thumb": "/api/portfolio-images/tattoo-pro-20.webp",
+    "original": "/api/portfolio-images/tattoo-pro-20.webp"
+  },
+  {
+    "id": "tattoo-pro-21",
+    "title": "Tattoo Werk 21",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 21",
+    "thumb": "/api/portfolio-images/tattoo-pro-21.webp",
+    "original": "/api/portfolio-images/tattoo-pro-21.webp"
+  },
+  {
+    "id": "tattoo-pro-22",
+    "title": "Tattoo Werk 22",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 22",
+    "thumb": "/api/portfolio-images/tattoo-pro-22.webp",
+    "original": "/api/portfolio-images/tattoo-pro-22.webp"
+  },
+  {
+    "id": "tattoo-pro-23",
+    "title": "Tattoo Werk 23",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 23",
+    "thumb": "/api/portfolio-images/tattoo-pro-23.webp",
+    "original": "/api/portfolio-images/tattoo-pro-23.webp"
+  },
+  {
+    "id": "tattoo-pro-24",
+    "title": "Tattoo Werk 24",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 24",
+    "thumb": "/api/portfolio-images/tattoo-pro-24.webp",
+    "original": "/api/portfolio-images/tattoo-pro-24.webp"
+  },
+  {
+    "id": "tattoo-pro-25",
+    "title": "Tattoo Werk 25",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 25",
+    "thumb": "/api/portfolio-images/tattoo-pro-25.webp",
+    "original": "/api/portfolio-images/tattoo-pro-25.webp"
+  },
+  {
+    "id": "tattoo-pro-26",
+    "title": "Tattoo Werk 26",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 26",
+    "thumb": "/api/portfolio-images/tattoo-pro-26.webp",
+    "original": "/api/portfolio-images/tattoo-pro-26.webp"
+  },
+  {
+    "id": "tattoo-pro-27",
+    "title": "Tattoo Werk 27",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 27",
+    "thumb": "/api/portfolio-images/tattoo-pro-27.webp",
+    "original": "/api/portfolio-images/tattoo-pro-27.webp"
+  },
+  {
+    "id": "tattoo-pro-28",
+    "title": "Tattoo Werk 28",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 28",
+    "thumb": "/api/portfolio-images/tattoo-pro-28.webp",
+    "original": "/api/portfolio-images/tattoo-pro-28.webp"
+  },
+  {
+    "id": "tattoo-pro-29",
+    "title": "Tattoo Werk 29",
+    "category": "huid",
+    "detail": "Eigen werk · huid",
+    "alt": "Tattoo werk door Ink Hustler in studio Wolvenplein 29",
+    "thumb": "/api/portfolio-images/tattoo-pro-29.webp",
+    "original": "/api/portfolio-images/tattoo-pro-29.webp"
+  },
+  {
     "id": "artwork-01",
     "title": "Werk op doek 01",
     "category": "doek",

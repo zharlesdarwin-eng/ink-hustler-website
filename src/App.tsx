@@ -21,7 +21,7 @@ interface Artwork {
 export function App() {
   const [currentPage, setCurrentPage] = useState<'home' | 'over-mij' | 'portfolio' | 'faq' | 'contact'>('home');
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeFilter, setActiveFilter] = useState<'huid' | 'doek' | 'alles'>('huid');
+  const [activeFilter, setActiveFilter] = useState<'alles' | 'huid' | 'doek' | 'studio' | 'building' | 'drone'>('alles');
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [isZoomActual, setIsZoomActual] = useState(false);
@@ -176,7 +176,7 @@ export function App() {
     setIsZoomActual(false);
   };
 
-  const handleFilterChange = (cat: 'huid' | 'doek' | 'alles') => {
+  const handleFilterChange = (cat: 'alles' | 'huid' | 'doek' | 'studio' | 'building' | 'drone') => {
     setActiveFilter(cat);
     setVisibleArtworksCount(24);
   };
@@ -469,15 +469,22 @@ Kunnen we samen kijken naar de mogelijkheden?`;
                   <span className="mono">{filteredArtworks.length} werken totaal</span>
                 </div>
                 <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
-                  {(['huid', 'doek', 'alles'] as const).map((cat) => (
+                  {([
+                    { key: 'alles', label: `Alles (${artworksData.length})` },
+                    { key: 'huid', label: 'Tattoos (Huid)' },
+                    { key: 'doek', label: 'Schilderijen (Doek)' },
+                    { key: 'studio', label: 'Studio (In de cel)' },
+                    { key: 'building', label: 'Gebouw (Wolvenplein)' },
+                    { key: 'drone', label: 'Drone (Luchtbeelden)' }
+                  ] as const).map((cat) => (
                     <button
-                      key={cat}
+                      key={cat.key}
                       type="button"
-                      className={`filter-button ${activeFilter === cat ? 'active' : ''}`}
-                      aria-pressed={activeFilter === cat}
-                      onClick={() => handleFilterChange(cat)}
+                      className={`filter-button ${activeFilter === cat.key ? 'active' : ''}`}
+                      aria-pressed={activeFilter === cat.key}
+                      onClick={() => handleFilterChange(cat.key as any)}
                     >
-                      {cat === 'huid' ? 'Op huid (Tattoos)' : cat === 'doek' ? 'Op doek (Schilderijen)' : 'Alles tonen'}
+                      {cat.label}
                     </button>
                   ))}
                 </div>

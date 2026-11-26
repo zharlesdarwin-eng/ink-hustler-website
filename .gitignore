@@ -6,3 +6,5 @@ Thumbs.db
 *.zip
 raw_fotos/
 deploy-to-vercel.bat
+
+.vercel

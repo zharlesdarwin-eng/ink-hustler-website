@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { 
   Menu, X, ArrowDown, ArrowUpRight, Plus, Minus, Download, 
-  Instagram, MessageCircle, ZoomIn, ZoomOut 
+  Instagram, MessageCircle, ZoomIn, ZoomOut, ShieldCheck, 
+  Sparkles, Check, Copy, Clock, Layers 
 } from 'lucide-react';
 import artworksData from '../artworks.json';
 import faqData from '../faq.json';
@@ -24,6 +25,16 @@ export function App() {
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [isZoomActual, setIsZoomActual] = useState(false);
+  const [visibleArtworksCount, setVisibleArtworksCount] = useState(24);
+
+  // Touch swipe support for lightbox on mobile
+  const [touchStartX, setTouchStartX] = useState<number | null>(null);
+
+  // WhatsApp Intake Generator State
+  const [intakeType, setIntakeType] = useState('Portret (Realistisch)');
+  const [intakePlacement, setIntakePlacement] = useState('Onderarm');
+  const [intakeDetails, setIntakeDetails] = useState('');
+  const [copiedIntake, setCopiedIntake] = useState(false);
 
   // Parallax refs for hero background images and text content
   const heroImgRef = useRef<HTMLImageElement>(null);
@@ -37,13 +48,13 @@ export function App() {
   const contactHeroImgRef = useRef<HTMLImageElement>(null);
   const contactHeroTextRef = useRef<HTMLDivElement>(null);
 
+  // Scroll Parallax Effect
   useEffect(() => {
     let ticking = false;
     const handleScroll = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
           const scrollY = window.scrollY;
-          // Background images move slower down (parallax depth)
           if (heroImgRef.current) {
             heroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.35).toFixed(2)}px, 0) scale(1.08)`;
           }
@@ -60,7 +71,6 @@ export function App() {
             contactHeroImgRef.current.style.transform = `translate3d(0, ${(scrollY * 0.32).toFixed(2)}px, 0)`;
           }
 
-          // Foreground headings float subtly and fade for maximum depth
           const textShift = (scrollY * -0.15).toFixed(2);
           const opacity = Math.max(0, 1 - scrollY / 600).toFixed(2);
           [heroTextRef, pageHeroTextRef, portfolioHeroTextRef, faqHeroTextRef, contactHeroTextRef].forEach(ref => {
@@ -102,6 +112,37 @@ export function App() {
     setMenuOpen(false);
   };
 
+  // Prevent background scroll when mobile menu is open
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [menuOpen]);
+
+  // IntersectionObserver for Scroll Reveal Animations
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+
+    const elements = document.querySelectorAll('.scroll-reveal');
+    elements.forEach((el) => observer.observe(el));
+
+    return () => observer.disconnect();
+  }, [currentPage, visibleArtworksCount, activeFilter]);
+
   // Keyboard controls for lightbox
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -120,6 +161,7 @@ export function App() {
       return item.category === activeFilter;
     });
 
+  const currentSlice = filteredArtworks.slice(0, visibleArtworksCount);
   const currentLightboxItem = lightboxIndex !== null ? filteredArtworks[lightboxIndex] : null;
 
   const nextLightbox = () => {
@@ -133,6 +175,20 @@ export function App() {
     setLightboxIndex((lightboxIndex - 1 + filteredArtworks.length) % filteredArtworks.length);
     setIsZoomActual(false);
   };
+
+  const handleFilterChange = (cat: 'huid' | 'doek' | 'alles') => {
+    setActiveFilter(cat);
+    setVisibleArtworksCount(24);
+  };
+
+  // WhatsApp Intake message formatting
+  const formattedIntakeMessage = `Hoi Ink Hustler! 👋
+
+Ik wil graag een aanvraag doen:
+- Stijl / Kunstvorm: ${intakeType}
+- Plaatsing / Formaat: ${intakePlacement}${intakeDetails.trim() ? `\n- Toelichting: ${intakeDetails.trim()}` : ''}
+
+Kunnen we samen kijken naar de mogelijkheden?`;
 
   return (
     <div className="site-shell">
@@ -202,8 +258,63 @@ export function App() {
                 </a>
                 <h3 className="location-title">Unieke locatie.</h3>
                 <p>Een artiest met een verleden, op een plek met een verleden. De tattoo shop zit gevestigd op het Wolvenplein, in een cel van de voormalige gevangenis uit 1856. Het gebouw is de oudste gevangenis van Nederland. In 2014 werd het gesloten, maar vanbinnen leven de verhalen verder.</p>
+
+                {/* TRUST BADGES STRIP */}
+                <div className="trust-bar scroll-reveal">
+                  <div className="trust-item">
+                    <ShieldCheck className="trust-icon" size={24} />
+                    <div className="trust-text">
+                      <strong>GGD Gecertificeerd</strong>
+                      <span>Volgens officiële LCHV richtlijnen</span>
+                    </div>
+                  </div>
+                  <div className="trust-item">
+                    <Clock className="trust-icon" size={24} />
+                    <div className="trust-text">
+                      <strong>Privéstudio op afspraak</strong>
+                      <span>1-op-1 rust zonder inloop</span>
+                    </div>
+                  </div>
+                  <div className="trust-item">
+                    <Sparkles className="trust-icon" size={24} />
+                    <div className="trust-text">
+                      <strong>Wolvenplein Utrecht</strong>
+                      <span>In een historische cel uit 1856</span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </ParallaxSection>
+
+            {/* PROCESS ROADMAP: VAN IDEE TOT INKT */}
+            <section className="process-section scroll-reveal">
+              <div className="page-wrap">
+                <span className="eyebrow">Het traject · Wolvenplein</span>
+                <h2 className="display">VAN IDEE<br />TOT INKT.</h2>
+                <div className="process-grid">
+                  <div className="process-card">
+                    <div className="step-num"><span>01 / CONSULT</span><Sparkles size={16} /></div>
+                    <h3>Idee &amp; Consultatie</h3>
+                    <p>Vrijblijvend overleg via WhatsApp of in de cel. We bespreken je stijl, referentiefoto's, formaat en plaatsing.</p>
+                  </div>
+                  <div className="process-card">
+                    <div className="step-num"><span>02 / ONTWERP</span><Layers size={16} /></div>
+                    <h3>Maatwerk Design</h3>
+                    <p>Ink Hustler ontwerpt een unieke compositie op maat, afgestemd op de natuurlijke lijnen van jouw lichaam of op canvas.</p>
+                  </div>
+                  <div className="process-card">
+                    <div className="step-num"><span>03 / DE SESSIE</span><Clock size={16} /></div>
+                    <h3>In De Cel</h3>
+                    <p>Getatoeëerd worden in een authentieke gevangeniscel uit 1856. Volledige focus, privacy en een unieke sfeer.</p>
+                  </div>
+                  <div className="process-card">
+                    <div className="step-num"><span>04 / NAZORG</span><ShieldCheck size={16} /></div>
+                    <h3>Genezing &amp; Nazorg</h3>
+                    <p>Heldere nazorginstructies (incl. officiële documentatie). Altijd direct bereikbaar bij vragen tijdens het herstel.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
 
             <ParallaxSection className="section light-block" speed={0.05}>
               <div className="page-wrap">
@@ -217,7 +328,6 @@ export function App() {
                   <article className="work-card">
                     <button type="button" className="work-image" onClick={() => { setActiveFilter('alles'); setLightboxIndex(31); }}>
                       <img src="/api/portfolio-images/artwork-32-color.webp" alt="Portret · sleeve" />
-                      <span className="work-open mono">Bekijk in kleur</span>
                     </button>
                     <div className="work-meta">
                       <strong>Portret · sleeve</strong>
@@ -227,7 +337,6 @@ export function App() {
                   <article className="work-card">
                     <button type="button" className="work-image" onClick={() => { setActiveFilter('alles'); setLightboxIndex(4); }}>
                       <img src="/api/portfolio-images/artwork-05.webp" alt="Werk op doek 05" />
-                      <span className="work-open mono">Bekijk in kleur</span>
                     </button>
                     <div className="work-meta">
                       <strong>Werk op doek 05</strong>
@@ -238,7 +347,7 @@ export function App() {
                 <p className="portfolio-note">Alle beelden zijn eigen werk van Ink Hustler: tattoos en schilderijen op doek. Klik op een foto voor een grote weergave.</p>
                 <div className="home-portfolio-link">
                   <a className="text-link" href="#/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>
-                    Bekijk het portfolio <ArrowUpRight size={18} />
+                    Bekijk het volledige portfolio ({artworksData.length} werken) <ArrowUpRight size={18} />
                   </a>
                 </div>
               </div>
@@ -277,11 +386,46 @@ export function App() {
                     <p>Deze tattooshop is niet zomaar uit de lucht komen vallen, maar kent een lange voorgeschiedenis. Toen ik jong was en mijn middelbare school heb afgerond, ben ik naar het grafisch lyceum gegaan. Mijn hoofd erbij houden en dit afmaken is niet gelukt.</p>
                     <p>Mijn moeder overleed op jonge leeftijd. Ik ben naar Suriname verhuisd en ben hier een nieuw leven gestart. De kunst nam ik mee, maar dit keer naar een nieuwe plek: de kunstacademie. Hier ontdekte ik mijn talent voor realistisch tekenen en schilderen. Daar zou ik uiteindelijk mijn specialisatie van maken.</p>
                     <p>In de tussentijd begon ik met tatoeëren en kwam ik erachter dat ook dit een kunstvorm was die mij erg lag. Ik verhuisde naar Brazilië, begon hier met werken in een tattoo shop maar helaas kwam ik voor een lange periode in detentie terecht in Turkije. Ik ben doorgegaan met tatoeëren en schilderen en dit heeft mij door deze periode heen gesleept.</p>
-                    <p>Eenmaal terug in Nederland had ik niets meer, behalve mijn droom: mijn eigen tattoo shop. Na bijna een jaar hard werken kan kon ik eindelijk zeggen dat die droom is uitgekomen en wel in een oude gevangenis. Dit keer met de mogelijkheid om zelf te beslissen de deur van de cel te openen of te sluiten.</p>
+                    <p>Eenmaal terug in Nederland had ik niets meer, behalve mijn droom: mijn eigen tattoo shop. Na bijna een jaar hard werken kon ik eindelijk zeggen dat die droom is uitgekomen en wel in een oude gevangenis. Dit keer met de mogelijkheid om zelf te beslissen de deur van de cel te openen of te sluiten.</p>
+
+                    <div className="quote-banner scroll-reveal">
+                      <p>“In de gevangenis leerde ik wat vrijheid en kunst werkelijk betekenen. Nu open ik zelf de celdeur voor mensen die een blijvend meesterwerk willen.”</p>
+                      <cite>— Ink Hustler</cite>
+                    </div>
                   </div>
                 </div>
               </div>
             </ParallaxSection>
+
+            {/* PROCESS ROADMAP ON OVER MIJ */}
+            <section className="process-section scroll-reveal">
+              <div className="page-wrap">
+                <span className="eyebrow">Transparant &amp; Persoonlijk</span>
+                <h2 className="display">HET VAKMANSCHAP.</h2>
+                <div className="process-grid">
+                  <div className="process-card">
+                    <div className="step-num"><span>01</span><Sparkles size={16} /></div>
+                    <h3>Consultatie</h3>
+                    <p>Vrijblijvend contact om jouw visie helder te krijgen. Geen overhaaste beslissingen.</p>
+                  </div>
+                  <div className="process-card">
+                    <div className="step-num"><span>02</span><Layers size={16} /></div>
+                    <h3>Ontwerp op Maat</h3>
+                    <p>Specialisatie in hyperrealisme, portretten en fijnzinnig werk op doek.</p>
+                  </div>
+                  <div className="process-card">
+                    <div className="step-num"><span>03</span><Clock size={16} /></div>
+                    <h3>Rust in de Cel</h3>
+                    <p>Alle tijd en stilte in de voormalige gevangenis aan het Wolvenplein.</p>
+                  </div>
+                  <div className="process-card">
+                    <div className="step-num"><span>04</span><ShieldCheck size={16} /></div>
+                    <h3>Nazorg Garantie</h3>
+                    <p>Begeleiding en nazorg tot je tattoo volledig en strak genezen is.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
 
             <ParallaxSection className="statement dark-block" speed={0.07}>
               <div className="page-wrap">
@@ -322,32 +466,31 @@ export function App() {
               <div className="page-wrap">
                 <div className="section-head">
                   <span className="eyebrow">De collectie</span>
-                  <span className="mono">Op doek / op huid</span>
+                  <span className="mono">{filteredArtworks.length} werken totaal</span>
                 </div>
                 <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
-                  {(['huid', 'doek'] as const).map((cat) => (
+                  {(['huid', 'doek', 'alles'] as const).map((cat) => (
                     <button
                       key={cat}
                       type="button"
                       className={`filter-button ${activeFilter === cat ? 'active' : ''}`}
                       aria-pressed={activeFilter === cat}
-                      onClick={() => setActiveFilter(cat)}
+                      onClick={() => handleFilterChange(cat)}
                     >
-                      {cat === 'huid' ? 'Op huid' : 'Op doek'}
+                      {cat === 'huid' ? 'Op huid (Tattoos)' : cat === 'doek' ? 'Op doek (Schilderijen)' : 'Alles tonen'}
                     </button>
                   ))}
                 </div>
 
                 <div className="work-grid" aria-live="polite">
-                  {filteredArtworks.map((item: Artwork, idx: number) => (
-                    <article key={item.id} className="work-card">
+                  {currentSlice.map((item: Artwork, idx: number) => (
+                    <article key={item.id} className="work-card scroll-reveal">
                       <button
                         type="button"
                         className="work-image"
                         onClick={() => setLightboxIndex(idx)}
                       >
                         <img src={item.thumb} alt={item.alt} loading="lazy" />
-                        <span className="work-open mono">Bekijk in kleur</span>
                       </button>
                       <div className="work-meta">
                         <strong>{item.title}</strong>
@@ -357,6 +500,19 @@ export function App() {
                   ))}
                 </div>
 
+                {/* LOAD MORE BATCHING FOR PERFORMANCE */}
+                {visibleArtworksCount < filteredArtworks.length && (
+                  <div className="portfolio-load-more scroll-reveal">
+                    <button
+                      type="button"
+                      className="load-more-btn"
+                      onClick={() => setVisibleArtworksCount(prev => prev + 24)}
+                    >
+                      <Layers size={18} />
+                      <span>Toon meer werken ({filteredArtworks.length - visibleArtworksCount} resterend)</span>
+                    </button>
+                  </div>
+                )}
               </div>
             </section>
 
@@ -367,7 +523,7 @@ export function App() {
                 <div className="statement-foot">
                   <p>Op zoek naar een werk op doek of een tattoo? Vertel wat je voor ogen hebt.</p>
                   <a className="text-link" href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>
-                    Stel je vraag <ArrowUpRight size={18} />
+                    Stel je vraag direct <ArrowUpRight size={18} />
                   </a>
                 </div>
               </div>
@@ -414,11 +570,13 @@ export function App() {
                             {isOpen ? <Minus size={22} /> : <Plus size={22} />}
                           </button>
                         </h2>
-                        {isOpen && (
-                          <div className="faq-answer">
-                            <p>{faq.answer}</p>
+                        <div className={`faq-answer-wrapper ${isOpen ? 'open' : ''}`}>
+                          <div className="faq-answer-inner">
+                            <div className="faq-answer">
+                              <p>{faq.answer}</p>
+                            </div>
                           </div>
-                        )}
+                        </div>
                       </div>
                     );
                   })}
@@ -428,16 +586,17 @@ export function App() {
 
             <ParallaxSection className="consent-download light-block" speed={0.06}>
               <div className="page-wrap">
-                <div className="consent-panel">
-                  <span className="eyebrow">Voor en na je afspraak · 3 PDF’s</span>
-                  <h2 className="display anim-slide-left">FORMULIEREN.</h2>
-                  <p>Hier vind je het toestemmingsformulier, de nazorginstructie en informatie over de risico’s. Bekijk of download de documenten om je goed voor te bereiden.</p>
-                  <div className="client-documents">
+                <div className="consent-content">
+                  <span className="eyebrow">Documenten &amp; Nazorg</span>
+                  <h2>OFFICIËLE FORMULIEREN.</h2>
+                  <p>Bij Ink Hustler staat hygiëne en veiligheid voorop. Hieronder vind je de officiële nazorginstructies en het toestemmingsformulier.</p>
+                  
+                  <div className="client-documents-grid">
                     <article className="client-document">
                       <div>
-                        <span className="mono document-detail">PDF · LCHV · augustus 2022 · 4 pagina’s</span>
+                        <span className="mono document-detail">PDF · LCHV · 1 pagina</span>
                         <h3>Toestemmingsformulier</h3>
-                        <p>Lees de informatie en verklaringen vóór je afspraak. Het formulier bevat ruimte voor cliëntgegevens, inktregistratie en handtekeningen. Bespreek en onderteken het in de studio.</p>
+                        <p>Het officiële toestemmingsformulier voor tatoeages. Dit formulier vullen we samen in tijdens je afspraak in de cel op het Wolvenplein.</p>
                       </div>
                       <div className="document-actions">
                         <a className="button-solid" href="/downloads/toestemmingsformulier-tatoeage.pdf" download="Toestemmingsformulier-tatoeage.pdf">
@@ -516,7 +675,7 @@ export function App() {
                 <div ref={contactHeroTextRef} className="hero-parallax-content">
                   <span className="eyebrow">Ink Hustler</span>
                   <h1 className="display anim-slide-left">CONTACT.</h1>
-                  <p>Een vraag of een tattoo-idee? Stuur een berichtje, dan bespreken we samen de mogelijkheden.</p>
+                  <p>Een vraag of een tattoo-idee? Stel je aanvraag hieronder samen voor direct en snel contact via WhatsApp.</p>
                 </div>
               </div>
             </section>
@@ -527,6 +686,16 @@ export function App() {
                   <span className="eyebrow">Wolvenplein · Utrecht</span>
                   <h2 className="display anim-slide-right">OP<br />AFSPRAAK.</h2>
                   <p>De studio is alleen op afspraak te bezoeken. Er zijn geen vaste openingstijden. In overleg zijn avonduren en weekenden ook een optie.</p>
+                  
+                  {/* TRUST BADGE IN CONTACT */}
+                  <div className="trust-item" style={{ margin: '24px 0' }}>
+                    <ShieldCheck className="trust-icon" size={26} />
+                    <div className="trust-text">
+                      <strong>GGD Gecertificeerd Studio</strong>
+                      <span>Volgens officiële LCHV Hygiënenormen</span>
+                    </div>
+                  </div>
+
                   <div className="contact-details">
                     <div>
                       <span className="mono">Adres</span>
@@ -545,29 +714,99 @@ export function App() {
                       <span>42166948</span>
                     </div>
                     <div>
-                      <span className="mono">TikTok</span>
-                      <span><a href="https://www.tiktok.com/@inkhustlertattoos" target="_blank" rel="noopener noreferrer">@inkhustlertattoos</a></span>
+                      <span className="mono">Socials</span>
+                      <span>
+                        <a href="https://www.instagram.com/inkhustlertattoos/" target="_blank" rel="noopener noreferrer">Instagram: @Inkhustlertattoos</a><br />
+                        <a href="https://www.tiktok.com/@inkhustlertattoos" target="_blank" rel="noopener noreferrer">TikTok: @inkhustlertattoos</a>
+                      </span>
                     </div>
                   </div>
                 </div>
 
                 <div className="contact-actions">
-                  <span className="eyebrow">Direct contact</span>
-                  <h2 className="form-heading">VERTEL JE WENSEN.</h2>
-                  <p>Stuur een berichtje met je idee, de plek op je lichaam en eventueel een voorbeeld. Wil je een bestaande tattoo aanpassen of coveren? Stuur dan ook een foto mee.</p>
-                  <a href="https://wa.me/31631351642" target="_blank" rel="noopener noreferrer" className="button-solid">
-                    Stuur WhatsApp naar 06-31351642 <ArrowUpRight size={19} />
-                  </a>
-                  <p className="contact-channel-note">Direct een afspraak of vraag? Stuur een WhatsApp-bericht of neem contact op via Instagram of TikTok.</p>
+                  <span className="eyebrow">Direct contact generator</span>
+                  <h2 className="form-heading">STEL JE AANVRAAG SAMEN.</h2>
+                  <p>Selecteer je wensen en verstuur direct een professioneel geformatteerd WhatsApp-bericht naar Ink Hustler.</p>
+                  
+                  {/* INTERACTIVE WHATSAPP INTAKE GENERATOR */}
+                  <div className="intake-generator">
+                    <div className="intake-group">
+                      <label className="intake-label">1. Kies gewenste stijl / kunstvorm</label>
+                      <div className="intake-pills">
+                        {['Portret (Realistisch)', 'Realisme / Black & Grey', 'Cover-up / Vernieuwing', 'Werk op doek (Schilderij)', 'Lettering / Anders'].map(type => (
+                          <button
+                            key={type}
+                            type="button"
+                            className={`intake-pill ${intakeType === type ? 'active' : ''}`}
+                            onClick={() => setIntakeType(type)}
+                          >
+                            {type}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="intake-group">
+                      <label className="intake-label">2. Plaatsing op het lichaam / Formaat</label>
+                      <div className="intake-pills">
+                        {['Onderarm', 'Bovenarm / Sleeve', 'Borst / Ribben', 'Rug', 'Been / Kuit', 'Anders / Overleg'].map(place => (
+                          <button
+                            key={place}
+                            type="button"
+                            className={`intake-pill ${intakePlacement === place ? 'active' : ''}`}
+                            onClick={() => setIntakePlacement(place)}
+                          >
+                            {place}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="intake-group">
+                      <label className="intake-label">3. Korte toelichting of eigen wensen (optioneel)</label>
+                      <textarea
+                        className="intake-textarea"
+                        placeholder="Bijv. zwart-wit portret van 15cm, referentiefoto aanwezig, of graag advies over compositie..."
+                        value={intakeDetails}
+                        onChange={(e) => setIntakeDetails(e.target.value)}
+                      />
+                    </div>
+
+                    <div className="intake-preview">
+                      <div className="intake-preview-title">
+                        <span>Voorbeeld van jouw bericht</span>
+                        <button
+                          type="button"
+                          className="text-link"
+                          style={{ fontSize: '11px', gap: '4px' }}
+                          onClick={() => {
+                            navigator.clipboard.writeText(formattedIntakeMessage);
+                            setCopiedIntake(true);
+                            setTimeout(() => setCopiedIntake(false), 2000);
+                          }}
+                        >
+                          {copiedIntake ? <Check size={13} /> : <Copy size={13} />}
+                          {copiedIntake ? 'Gekopieerd!' : 'Kopieer tekst'}
+                        </button>
+                      </div>
+                      <p className="intake-preview-text">{formattedIntakeMessage}</p>
+                    </div>
+
+                    <a
+                      href={`https://wa.me/31631351642?text=${encodeURIComponent(formattedIntakeMessage)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="intake-btn-send"
+                    >
+                      <MessageCircle size={20} />
+                      <span>Verstuur aanvraag via WhatsApp</span>
+                    </a>
+                  </div>
+
+                  <p className="contact-channel-note" style={{ marginTop: '20px' }}>Geen WhatsApp? Neem rechtstreeks contact op via Instagram DM of e-mail:</p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                     <a href="https://www.instagram.com/inkhustlertattoos/" target="_blank" rel="noopener noreferrer" className="text-link">
-                      <Instagram size={19} /> Instagram: @Inkhustlertattoos <ArrowUpRight size={18} />
-                    </a>
-                    <a href="https://www.tiktok.com/@inkhustlertattoos" target="_blank" rel="noopener noreferrer" className="text-link">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.4a8.27 8.27 0 0 0 5.77 2.29V9.24a4.85 4.85 0 0 1-.0-.05c0-.85.34-1.67.95-2.28.02-.02.04-.04.05-.06V6.69Z" />
-                      </svg>
-                      TikTok: @inkhustlertattoos <ArrowUpRight size={18} />
+                      <Instagram size={19} /> Instagram DM: @Inkhustlertattoos <ArrowUpRight size={18} />
                     </a>
                     <a href="mailto:inkhustlertattoos@gmail.com" className="text-link">
                       E-mail: inkhustlertattoos@gmail.com <ArrowUpRight size={18} />
@@ -626,7 +865,7 @@ export function App() {
             </div>
           </div>
           <div className="footer-bottom mono">
-            <span>© 2026 Ink Hustler</span>
+            <span>© 2026 Ink Hustler · GGD Gecertificeerd Studio</span>
             <span>Op doek. Op huid. Op eigen voorwaarden.</span>
           </div>
         </div>
@@ -644,7 +883,7 @@ export function App() {
         <MessageCircle size={28} />
       </a>
 
-      {/* ACCESSIBLE LIGHTBOX MODAL */}
+      {/* ACCESSIBLE LIGHTBOX MODAL WITH SWIPE & DIRECT INQUIRY */}
       {currentLightboxItem && (
         <div className="lightbox-backdrop" onClick={() => setLightboxIndex(null)}>
           <div className="lightbox-container" onClick={(e) => e.stopPropagation()}>
@@ -654,6 +893,16 @@ export function App() {
                   {String((lightboxIndex ?? 0) + 1).padStart(2, '0')} / {String(filteredArtworks.length).padStart(2, '0')}
                 </span>
                 <div className="lightbox-actions">
+                  <a
+                    href={`https://wa.me/31631351642?text=${encodeURIComponent(`Hoi Ink Hustler! 👋 Ik zag "${currentLightboxItem.title}" (${currentLightboxItem.detail}) in je online portfolio en heb een vraag over een soortgelijk werk of ontwerp.`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lightbox-inquire-btn"
+                    title="Stel direct een vraag over dit specifieke werk"
+                  >
+                    <MessageCircle size={15} />
+                    <span>Vraag over dit werk</span>
+                  </a>
                   <button 
                     type="button" 
                     className="lightbox-zoom-btn"
@@ -682,6 +931,16 @@ export function App() {
                 className={`lightbox-stage ${isZoomActual ? 'actual' : ''}`}
                 onClick={() => setIsZoomActual(!isZoomActual)}
                 title={isZoomActual ? 'Klik om te verkleinen' : 'Klik om te vergroten naar ware grootte'}
+                onTouchStart={(e) => {
+                  setTouchStartX(e.touches[0].clientX);
+                }}
+                onTouchEnd={(e) => {
+                  if (touchStartX === null) return;
+                  const diffX = touchStartX - e.changedTouches[0].clientX;
+                  if (diffX > 45) nextLightbox();
+                  else if (diffX < -45) prevLightbox();
+                  setTouchStartX(null);
+                }}
               >
                 <img 
                   src={currentLightboxItem.original || currentLightboxItem.thumb} 

@@ -21,7 +21,7 @@ interface Artwork {
 export function App() {
   const [currentPage, setCurrentPage] = useState<'home' | 'over-mij' | 'portfolio' | 'faq' | 'contact'>('home');
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeFilter, setActiveFilter] = useState<'alles' | 'huid' | 'doek' | 'studio' | 'building' | 'drone'>('alles');
+  const [activeFilter, setActiveFilter] = useState<'alles' | 'huid' | 'doek' | 'studio' | 'building' | 'drone'>('doek');
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [isZoomActual, setIsZoomActual] = useState(false);
@@ -470,12 +470,12 @@ Kunnen we samen kijken naar de mogelijkheden?`;
                 </div>
                 <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
                   {([
-                    { key: 'alles', label: `Alles (${artworksData.length})` },
-                    { key: 'huid', label: 'Tattoos (Huid)' },
                     { key: 'doek', label: 'Schilderijen (Doek)' },
+                    { key: 'huid', label: 'Tattoos (Huid)' },
                     { key: 'studio', label: 'Studio (In de cel)' },
                     { key: 'building', label: 'Gebouw (Wolvenplein)' },
-                    { key: 'drone', label: 'Drone (Luchtbeelden)' }
+                    { key: 'drone', label: 'Drone (Luchtbeelden)' },
+                    { key: 'alles', label: `Alles (${artworksData.length})` }
                   ] as const).map((cat) => (
                     <button
                       key={cat.key}

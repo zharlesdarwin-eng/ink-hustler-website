@@ -18,7 +18,7 @@ export function Footer({ navigate }: FooterProps) {
             <p>Ink Hustler: gespecialiseerd in portretten en realistische tatoeages. Een artiest met een verleden, op een plek met een verleden.</p>
           </div>
           <div>
-            <span className="mono">Verken</span>
+            <span className="mono">Menu</span>
             <div className="footer-links">
               <a href="#/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>Home</a>
               <a href="#/over-mij" onClick={(e) => { e.preventDefault(); navigate('over-mij'); }}>Mijn verhaal</a>

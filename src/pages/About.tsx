@@ -42,6 +42,7 @@ export function About({ navigate }: AboutProps) {
 
   return (
     <>
+      {/* 1. HERO (DARK) */}
       <section className="page-hero page-hero-with-image">
         <img 
           ref={imgRef}
@@ -59,6 +60,7 @@ export function About({ navigate }: AboutProps) {
         </div>
       </section>
 
+      {/* 2. EDITORIAL STORY (LIGHT) */}
       <ParallaxSection className="section light-block" speed={0.06}>
         <div className="page-wrap">
           <div className="about-editorial">
@@ -81,13 +83,14 @@ export function About({ navigate }: AboutProps) {
         </div>
       </ParallaxSection>
 
-      {/* PROCESS ROADMAP ON OVER MIJ */}
+      {/* 3. PROCESS ROADMAP ON OVER MIJ (DARK) */}
       <ProcessRoadmap
         eyebrow="Transparant &amp; Persoonlijk"
         title="HET VAKMANSCHAP."
         steps={aboutSteps}
       />
 
+      {/* 4. STATEMENT SECTION (LIGHT) */}
       <StatementSection
         eyebrow="Een idee in gedachten?"
         title={<>MAAK HET<br /><em>BESPREEKBAAR.</em></>}
@@ -95,6 +98,7 @@ export function About({ navigate }: AboutProps) {
         ctaText="Neem contact op"
         ctaTarget="contact"
         navigate={navigate}
+        variant="light"
       />
     </>
   );

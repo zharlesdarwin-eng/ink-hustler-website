@@ -10,6 +10,7 @@ interface StatementSectionProps {
   ctaTarget?: Page;
   navigate?: (page: Page) => void;
   speed?: number;
+  variant?: 'dark' | 'light';
 }
 
 export function StatementSection({
@@ -19,10 +20,11 @@ export function StatementSection({
   ctaText,
   ctaTarget = 'contact',
   navigate,
-  speed = 0.07
+  speed = 0.07,
+  variant = 'dark'
 }: StatementSectionProps) {
   return (
-    <ParallaxSection className="statement dark-block" speed={speed}>
+    <ParallaxSection className={`statement ${variant}-block`} speed={speed}>
       <div className="page-wrap">
         <span className="eyebrow">{eyebrow}</span>
         <h2 className="display anim-slide-right">{title}</h2>

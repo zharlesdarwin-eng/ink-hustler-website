@@ -17,6 +17,7 @@ export function Faq({ navigate }: FaqProps) {
 
   return (
     <>
+      {/* 1. HERO (DARK) */}
       <section className="page-hero page-hero-with-image">
         <img 
           ref={imgRef}
@@ -34,18 +35,21 @@ export function Faq({ navigate }: FaqProps) {
         </div>
       </section>
 
+      {/* 2. FAQ LIST (LIGHT) */}
       <ParallaxSection className="section light-block" speed={0.05}>
         <div className="page-wrap">
           <FaqAccordion items={faqData as FaqItem[]} />
         </div>
       </ParallaxSection>
 
-      <ParallaxSection className="consent-download light-block" speed={0.06}>
+      {/* 3. CLIENT DOCUMENTS (DARK) */}
+      <ParallaxSection className="consent-download dark-block" speed={0.06}>
         <div className="page-wrap">
           <ClientDocuments />
         </div>
       </ParallaxSection>
 
+      {/* 4. STATEMENT CALLOUT (LIGHT) */}
       <StatementSection
         eyebrow="Staat jouw vraag er niet tussen?"
         title={<>VRAAG HET<br /><em>GEWOON.</em></>}
@@ -53,6 +57,7 @@ export function Faq({ navigate }: FaqProps) {
         ctaText="Ga naar contact"
         ctaTarget="contact"
         navigate={navigate}
+        variant="light"
       />
     </>
   );

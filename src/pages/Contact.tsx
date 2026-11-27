@@ -4,6 +4,7 @@ import { ParallaxSection } from '../components/ParallaxSection';
 import { TrustBar } from '../components/TrustBar';
 import { ContactDetails } from '../components/ContactDetails';
 import { WhatsAppIntake } from '../components/WhatsAppIntake';
+import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
@@ -11,12 +12,13 @@ interface ContactProps {
   navigate?: (page: Page) => void;
 }
 
-export function Contact({}: ContactProps) {
+export function Contact({ navigate }: ContactProps) {
   const { imgRef, textRef } = useHeroParallax();
   useScrollReveal();
 
   return (
     <>
+      {/* 1. HERO (DARK) */}
       <section className="page-hero page-hero-with-image">
         <img 
           ref={imgRef}
@@ -34,6 +36,7 @@ export function Contact({}: ContactProps) {
         </div>
       </section>
 
+      {/* 2. CONTACT DETAILS & INTAKE GENERATOR (LIGHT) */}
       <ParallaxSection className="section light-block" speed={0.05}>
         <div className="page-wrap contact-grid">
           <div className="contact-intro">
@@ -67,6 +70,17 @@ export function Contact({}: ContactProps) {
           </div>
         </div>
       </ParallaxSection>
+
+      {/* 3. STATEMENT CALLOUT (DARK) */}
+      <StatementSection
+        eyebrow="Bezoek de cel"
+        title={<>ERVAAR HET<br /><em>WOLVENPLEIN.</em></>}
+        description="Getatoeëerd worden in een authentieke gevangeniscel uit 1856. Volledige focus, privacy en rust."
+        ctaText="Bekijk het portfolio"
+        ctaTarget="portfolio"
+        navigate={navigate}
+        variant="dark"
+      />
     </>
   );
 }

@@ -3,6 +3,7 @@ import { Page } from '../types';
 import { ParallaxSection } from '../components/ParallaxSection';
 import { TrustBar } from '../components/TrustBar';
 import { ProcessRoadmap } from '../components/ProcessRoadmap';
+import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import artworksData from '../../artworks.json';
@@ -18,6 +19,7 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
 
   return (
     <>
+      {/* 1. HERO (DARK) */}
       <section className="hero">
         <img 
           ref={imgRef}
@@ -41,7 +43,8 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
         </div>
       </section>
 
-      <ParallaxSection id="intro" className="feature-story dark-block" speed={0.06}>
+      {/* 2. FEATURE STORY & TRUST BAR (LIGHT) */}
+      <ParallaxSection id="intro" className="feature-story light-block" speed={0.06}>
         <div className="feature-content">
           <span className="eyebrow">Een artiest met een verleden</span>
           <div>
@@ -59,9 +62,10 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
         </div>
       </ParallaxSection>
 
-      {/* PROCESS ROADMAP: VAN IDEE TOT INKT */}
+      {/* 3. PROCESS ROADMAP: VAN IDEE TOT INKT (DARK) */}
       <ProcessRoadmap />
 
+      {/* 4. DOEK / HUID SHOWCASE (LIGHT) */}
       <ParallaxSection className="section light-block" speed={0.05}>
         <div className="page-wrap">
           <div className="section-head">
@@ -98,6 +102,17 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
           </div>
         </div>
       </ParallaxSection>
+
+      {/* 5. STATEMENT CALLOUT (DARK) */}
+      <StatementSection
+        eyebrow="Een eigen idee"
+        title={<>JOUW VERHAAL.<br /><em>EEN NIEUWE LIJN.</em></>}
+        description="Op zoek naar een werk op doek of een tattoo? Vertel wat je voor ogen hebt."
+        ctaText="Stel je vraag direct"
+        ctaTarget="contact"
+        navigate={navigate}
+        variant="dark"
+      />
     </>
   );
 }

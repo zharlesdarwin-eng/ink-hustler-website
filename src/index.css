@@ -722,25 +722,196 @@
   overflow: hidden;
 }
 
-/* Quote Banner */
-.quote-banner {
-  padding: 40px;
-  background: #161614;
-  border-left: 3px solid #d1b06b;
-  margin: 40px 0;
+/* ==========================================================================
+   CONSISTENT ZEBRA SYSTEM: LIGHT-BLOCK & DARK-BLOCK ADAPTATIONS
+   ========================================================================== */
+
+/* Statement Section: Dark & Light Variants */
+.statement.dark-block {
+  background: #151513 !important;
+  color: #e9e7e0 !important;
+  border-top: 1px solid #20201d;
 }
-.quote-banner p {
-  font-family: var(--app-font-sans);
-  font-size: 20px;
-  line-height: 1.6;
-  color: #e9e7e0;
-  font-style: italic;
-  margin-bottom: 12px;
+.statement.dark-block h2 {
+  color: #f0eee6 !important;
 }
-.quote-banner cite {
-  font-family: var(--app-font-mono);
-  font-size: 13px;
-  color: #d1b06b;
-  letter-spacing: 0.05em;
-  font-style: normal;
+.statement.dark-block p {
+  color: #a3a199 !important;
 }
+.statement.dark-block .text-link {
+  color: #e9e7e0 !important;
+  border-bottom-color: #e9e7e0 !important;
+}
+
+.statement.light-block {
+  background: #e9e7e0 !important;
+  color: #151513 !important;
+  border-top: 1px solid #c8c6be;
+}
+.statement.light-block h2 {
+  color: #151513 !important;
+}
+.statement.light-block p {
+  color: #3b3b36 !important;
+}
+.statement.light-block .text-link {
+  color: #151513 !important;
+  border-bottom-color: #151513 !important;
+}
+
+/* Feature Story Light Block */
+.feature-story.light-block {
+  background: #e9e7e0 !important;
+  color: #151513 !important;
+  border-top: 1px solid #c8c6be;
+}
+.feature-story.light-block .feature-content h2,
+.feature-story.light-block .location-title {
+  color: #151513 !important;
+}
+.feature-story.light-block p {
+  color: #2b2b27 !important;
+}
+.feature-story.light-block .text-link {
+  color: #151513 !important;
+  border-bottom-color: #151513 !important;
+}
+.feature-story.light-block .eyebrow {
+  color: #8c7130 !important;
+}
+
+/* Trust Bar: Adapt to Light & Dark Context */
+.light-block .trust-item {
+  background: #dedcd5 !important;
+  border-color: #c4c2ba !important;
+}
+.light-block .trust-text strong {
+  color: #151513 !important;
+}
+.light-block .trust-text span {
+  color: #55554f !important;
+}
+.light-block .trust-icon {
+  color: #9e7f33 !important;
+}
+
+/* Quote Banner in Light Block */
+.light-block .quote-banner {
+  background: #dedcd5 !important;
+  border-left-color: #9e7f33 !important;
+}
+.light-block .quote-banner p {
+  color: #151513 !important;
+}
+.light-block .quote-banner cite {
+  color: #8c7130 !important;
+}
+
+/* Client Documents: Dark & Light Block */
+.consent-download.dark-block {
+  background: #151513 !important;
+  color: #e9e7e0 !important;
+  border-top: 1px solid #20201d;
+  padding: 80px 0;
+}
+.dark-block .client-document {
+  background: #171715 !important;
+  border: 1px solid #262622 !important;
+}
+.dark-block .client-document h3 {
+  color: #f0eee6 !important;
+}
+.dark-block .client-document p {
+  color: #a3a199 !important;
+}
+.dark-block .client-document .document-detail {
+  color: #d1b06b !important;
+}
+.dark-block .consent-notice {
+  color: #8c8a82 !important;
+}
+.dark-block .consent-source {
+  color: #d1b06b !important;
+}
+
+.light-block .client-document {
+  background: #dedcd5 !important;
+  border: 1px solid #c4c2ba !important;
+}
+.light-block .client-document h3 {
+  color: #151513 !important;
+}
+.light-block .client-document p {
+  color: #444440 !important;
+}
+.light-block .client-document .document-detail {
+  color: #8c7130 !important;
+}
+
+/* WhatsApp Intake in Light Block */
+.light-block .intake-generator {
+  background: #dedcd5 !important;
+  border: 1px solid #c4c2ba !important;
+}
+.light-block .intake-label {
+  color: #8c7130 !important;
+}
+.light-block .intake-pill {
+  background: #e9e7e0 !important;
+  color: #1c1c19 !important;
+  border-color: #b8b6ad !important;
+}
+.light-block .intake-pill:hover {
+  background: #ffffff !important;
+  border-color: #8c8a82 !important;
+  color: #000000 !important;
+}
+.light-block .intake-pill.active {
+  background: #151513 !important;
+  color: #f0eee6 !important;
+  border-color: #151513 !important;
+}
+.light-block .intake-textarea {
+  background: #f3f2ee !important;
+  color: #151513 !important;
+  border-color: #b8b6ad !important;
+}
+.light-block .intake-textarea:focus {
+  border-color: #151513 !important;
+}
+.light-block .intake-preview {
+  background: #e4e2db !important;
+  border: 1px dashed #b8b6ad !important;
+}
+.light-block .intake-preview-title {
+  color: #666660 !important;
+}
+.light-block .intake-preview-text {
+  color: #262623 !important;
+}
+
+/* Contact Details in Light Block */
+.light-block .contact-details .mono {
+  color: #777770 !important;
+}
+.light-block .contact-details address,
+.light-block .contact-details span {
+  color: #151513 !important;
+}
+.light-block .contact-details a {
+  color: #151513 !important;
+}
+.light-block .contact-channel-note {
+  color: #55554f !important;
+}
+.light-block .form-heading {
+  color: #151513 !important;
+}
+.light-block .contact-intro h2 {
+  color: #151513 !important;
+}
+.light-block .contact-intro p,
+.light-block .contact-actions p {
+  color: #3b3b36 !important;
+}
+

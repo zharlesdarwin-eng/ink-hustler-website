@@ -10,6 +10,7 @@ export interface ProcessStep {
 interface ProcessRoadmapProps {
   eyebrow?: string;
   title?: string;
+  subtitle?: string;
   steps?: ProcessStep[];
 }
 
@@ -43,6 +44,7 @@ const defaultSteps: ProcessStep[] = [
 export function ProcessRoadmap({
   eyebrow = 'Het traject · Wolvenplein',
   title = 'VAN IDEE\nTOT INKT.',
+  subtitle,
   steps = defaultSteps
 }: ProcessRoadmapProps) {
   const getIcon = (type?: string) => {
@@ -60,6 +62,11 @@ export function ProcessRoadmap({
       <div className="page-wrap">
         <span className="eyebrow">{eyebrow}</span>
         <h2 className="display" style={{ whiteSpace: 'pre-line' }}>{title}</h2>
+        {subtitle && (
+          <p className="process-subtitle" style={{ maxWidth: '640px', marginTop: '16px', color: '#a3a199', fontSize: '16px', lineHeight: 1.65 }}>
+            {subtitle}
+          </p>
+        )}
         <div className="process-grid">
           {steps.map((step, idx) => (
             <div key={idx} className="process-card">

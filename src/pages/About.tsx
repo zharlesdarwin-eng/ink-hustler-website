@@ -154,8 +154,9 @@ export function About({ navigate }: AboutProps) {
 
       {/* 3. PROCESS ROADMAP ON OVER MIJ (DARK) */}
       <ProcessRoadmap
-        eyebrow="Transparant &amp; Persoonlijk"
-        title="HET VAKMANSCHAP."
+        eyebrow="Werkwijze &amp; Werkproces · Cel 25"
+        title="VAN EERSTE IDEE TOT GENEZEN KUNSTWERK."
+        subtitle="Hoe een tatoeage of kunstwerk bij Ink Hustler tot stand komt — stap voor stap, met rust en volledige aandacht in de voormalige gevangenis."
         steps={aboutSteps}
       />
 

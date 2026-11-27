@@ -877,6 +877,11 @@
 .statement.dark-block h2 {
   color: #f0eee6 !important;
 }
+.statement.dark-block h2 em {
+  color: transparent !important;
+  -webkit-text-stroke: 1.5px #e9e7e0 !important;
+  font-style: normal;
+}
 .statement.dark-block p {
   color: #a3a199 !important;
 }
@@ -892,6 +897,11 @@
 }
 .statement.light-block h2 {
   color: #151513 !important;
+}
+.statement.light-block h2 em {
+  color: #151513 !important;
+  -webkit-text-stroke: 1.5px #151513 !important;
+  font-style: italic;
 }
 .statement.light-block p {
   color: #3b3b36 !important;

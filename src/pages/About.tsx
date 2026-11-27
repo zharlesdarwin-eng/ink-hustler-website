@@ -1,12 +1,40 @@
-import { ArrowUpRight, Sparkles, Layers, Clock, ShieldCheck } from 'lucide-react';
 import { Page } from '../types';
 import { ParallaxSection } from '../components/ParallaxSection';
+import { ProcessRoadmap, ProcessStep } from '../components/ProcessRoadmap';
+import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
 interface AboutProps {
   navigate: (page: Page) => void;
 }
+
+const aboutSteps: ProcessStep[] = [
+  {
+    num: '01',
+    title: 'Consultatie',
+    desc: 'Vrijblijvend contact om jouw visie helder te krijgen. Geen overhaaste beslissingen.',
+    icon: 'sparkles'
+  },
+  {
+    num: '02',
+    title: 'Ontwerp op Maat',
+    desc: 'Specialisatie in hyperrealisme, portretten en fijnzinnig werk op doek.',
+    icon: 'layers'
+  },
+  {
+    num: '03',
+    title: 'Rust in de Cel',
+    desc: 'Alle tijd en stilte in de voormalige gevangenis aan het Wolvenplein.',
+    icon: 'clock'
+  },
+  {
+    num: '04',
+    title: 'Nazorg Garantie',
+    desc: 'Begeleiding en nazorg tot je tattoo volledig en strak genezen is.',
+    icon: 'shield'
+  }
+];
 
 export function About({ navigate }: AboutProps) {
   const { imgRef, textRef } = useHeroParallax();
@@ -54,47 +82,20 @@ export function About({ navigate }: AboutProps) {
       </ParallaxSection>
 
       {/* PROCESS ROADMAP ON OVER MIJ */}
-      <section className="process-section scroll-reveal">
-        <div className="page-wrap">
-          <span className="eyebrow">Transparant &amp; Persoonlijk</span>
-          <h2 className="display">HET VAKMANSCHAP.</h2>
-          <div className="process-grid">
-            <div className="process-card">
-              <div className="step-num"><span>01</span><Sparkles size={16} /></div>
-              <h3>Consultatie</h3>
-              <p>Vrijblijvend contact om jouw visie helder te krijgen. Geen overhaaste beslissingen.</p>
-            </div>
-            <div className="process-card">
-              <div className="step-num"><span>02</span><Layers size={16} /></div>
-              <h3>Ontwerp op Maat</h3>
-              <p>Specialisatie in hyperrealisme, portretten en fijnzinnig werk op doek.</p>
-            </div>
-            <div className="process-card">
-              <div className="step-num"><span>03</span><Clock size={16} /></div>
-              <h3>Rust in de Cel</h3>
-              <p>Alle tijd en stilte in de voormalige gevangenis aan het Wolvenplein.</p>
-            </div>
-            <div className="process-card">
-              <div className="step-num"><span>04</span><ShieldCheck size={16} /></div>
-              <h3>Nazorg Garantie</h3>
-              <p>Begeleiding en nazorg tot je tattoo volledig en strak genezen is.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <ProcessRoadmap
+        eyebrow="Transparant &amp; Persoonlijk"
+        title="HET VAKMANSCHAP."
+        steps={aboutSteps}
+      />
 
-      <ParallaxSection className="statement dark-block" speed={0.07}>
-        <div className="page-wrap">
-          <span className="eyebrow">Een idee in gedachten?</span>
-          <h2 className="display anim-slide-right">MAAK HET<br /><em>BESPREEKBAAR.</em></h2>
-          <div className="statement-foot">
-            <p>Een eerste vraag is genoeg. De rest kan ontstaan in het gesprek.</p>
-            <a className="text-link" href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>
-              Neem contact op <ArrowUpRight size={18} />
-            </a>
-          </div>
-        </div>
-      </ParallaxSection>
+      <StatementSection
+        eyebrow="Een idee in gedachten?"
+        title={<>MAAK HET<br /><em>BESPREEKBAAR.</em></>}
+        description="Een eerste vraag is genoeg. De rest kan ontstaan in het gesprek."
+        ctaText="Neem contact op"
+        ctaTarget="contact"
+        navigate={navigate}
+      />
     </>
   );
 }

@@ -1,6 +1,8 @@
-import { ArrowUpRight, Layers } from 'lucide-react';
+import { Layers } from 'lucide-react';
 import { Page, Artwork, FilterCategory } from '../types';
-import { ParallaxSection } from '../components/ParallaxSection';
+import { PortfolioFilter } from '../components/PortfolioFilter';
+import { ArtworkCard } from '../components/ArtworkCard';
+import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
@@ -55,42 +57,21 @@ export function Portfolio({
             <span className="eyebrow">De collectie</span>
             <span className="mono">{filteredArtworks.length} werken totaal</span>
           </div>
-          <div className="portfolio-controls" role="group" aria-label="Filter portfolio">
-            {([
-              { key: 'huid', label: 'Tattoos (Huid)' },
-              { key: 'doek', label: 'Schilderijen (Doek)' },
-              { key: 'studio', label: 'Studio (In de cel)' },
-              { key: 'building', label: 'Gebouw (Wolvenplein)' },
-              { key: 'drone', label: 'Drone (Luchtbeelden)' },
-              { key: 'alles', label: `Alles (${artworks.length})` }
-            ] as const).map((cat) => (
-              <button
-                key={cat.key}
-                type="button"
-                className={`filter-button ${activeFilter === cat.key ? 'active' : ''}`}
-                aria-pressed={activeFilter === cat.key}
-                onClick={() => onFilterChange(cat.key as any)}
-              >
-                {cat.label}
-              </button>
-            ))}
-          </div>
+
+          <PortfolioFilter
+            activeFilter={activeFilter}
+            onFilterChange={onFilterChange}
+            totalCount={artworks.length}
+          />
 
           <div className="work-grid" aria-live="polite">
             {currentSlice.map((item: Artwork, idx: number) => (
-              <article key={item.id} className="work-card scroll-reveal">
-                <button
-                  type="button"
-                  className="work-image"
-                  onClick={() => onOpenArtwork(idx)}
-                >
-                  <img src={item.thumb} alt={item.alt} loading="lazy" />
-                </button>
-                <div className="work-meta">
-                  <strong>{item.title}</strong>
-                  <span className="mono">{item.detail}</span>
-                </div>
-              </article>
+              <ArtworkCard
+                key={item.id}
+                item={item}
+                index={idx}
+                onClick={onOpenArtwork}
+              />
             ))}
           </div>
 
@@ -110,18 +91,14 @@ export function Portfolio({
         </div>
       </section>
 
-      <ParallaxSection className="statement dark-block" speed={0.07}>
-        <div className="page-wrap">
-          <span className="eyebrow">Een eigen idee</span>
-          <h2 className="display anim-slide-right">JOUW VERHAAL.<br /><em>EEN NIEUWE LIJN.</em></h2>
-          <div className="statement-foot">
-            <p>Op zoek naar een werk op doek of een tattoo? Vertel wat je voor ogen hebt.</p>
-            <a className="text-link" href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>
-              Stel je vraag direct <ArrowUpRight size={18} />
-            </a>
-          </div>
-        </div>
-      </ParallaxSection>
+      <StatementSection
+        eyebrow="Een eigen idee"
+        title={<>JOUW VERHAAL.<br /><em>EEN NIEUWE LIJN.</em></>}
+        description="Op zoek naar een werk op doek of een tattoo? Vertel wat je voor ogen hebt."
+        ctaText="Stel je vraag direct"
+        ctaTarget="contact"
+        navigate={navigate}
+      />
     </>
   );
 }

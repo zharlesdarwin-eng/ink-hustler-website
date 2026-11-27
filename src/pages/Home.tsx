@@ -1,6 +1,8 @@
-import { ArrowDown, ArrowUpRight, ShieldCheck, Clock, Sparkles, Layers } from 'lucide-react';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { Page } from '../types';
 import { ParallaxSection } from '../components/ParallaxSection';
+import { TrustBar } from '../components/TrustBar';
+import { ProcessRoadmap } from '../components/ProcessRoadmap';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import artworksData from '../../artworks.json';
@@ -53,61 +55,12 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
           <p>Een artiest met een verleden, op een plek met een verleden. De tattoo shop zit gevestigd op het Wolvenplein, in een cel van de voormalige gevangenis uit 1856. Het gebouw is de oudste gevangenis van Nederland. In 2014 werd het gesloten, maar vanbinnen leven de verhalen verder.</p>
 
           {/* TRUST BADGES STRIP */}
-          <div className="trust-bar scroll-reveal">
-            <div className="trust-item">
-              <ShieldCheck className="trust-icon" size={24} />
-              <div className="trust-text">
-                <strong>GGD Gecertificeerd</strong>
-                <span>Volgens officiële LCHV richtlijnen</span>
-              </div>
-            </div>
-            <div className="trust-item">
-              <Clock className="trust-icon" size={24} />
-              <div className="trust-text">
-                <strong>Privéstudio op afspraak</strong>
-                <span>1-op-1 rust zonder inloop</span>
-              </div>
-            </div>
-            <div className="trust-item">
-              <Sparkles className="trust-icon" size={24} />
-              <div className="trust-text">
-                <strong>Wolvenplein Utrecht</strong>
-                <span>In een historische cel uit 1856</span>
-              </div>
-            </div>
-          </div>
+          <TrustBar />
         </div>
       </ParallaxSection>
 
       {/* PROCESS ROADMAP: VAN IDEE TOT INKT */}
-      <section className="process-section scroll-reveal">
-        <div className="page-wrap">
-          <span className="eyebrow">Het traject · Wolvenplein</span>
-          <h2 className="display">VAN IDEE<br />TOT INKT.</h2>
-          <div className="process-grid">
-            <div className="process-card">
-              <div className="step-num"><span>01 / CONSULT</span><Sparkles size={16} /></div>
-              <h3>Idee &amp; Consultatie</h3>
-              <p>Vrijblijvend overleg via WhatsApp of in de cel. We bespreken je stijl, referentiefoto's, formaat en plaatsing.</p>
-            </div>
-            <div className="process-card">
-              <div className="step-num"><span>02 / ONTWERP</span><Layers size={16} /></div>
-              <h3>Maatwerk Design</h3>
-              <p>Ink Hustler ontwerpt een unieke compositie op maat, afgestemd op de natuurlijke lijnen van jouw lichaam of op canvas.</p>
-            </div>
-            <div className="process-card">
-              <div className="step-num"><span>03 / DE SESSIE</span><Clock size={16} /></div>
-              <h3>In De Cel</h3>
-              <p>Getatoeëerd worden in een authentieke gevangeniscel uit 1856. Volledige focus, privacy en een unieke sfeer.</p>
-            </div>
-            <div className="process-card">
-              <div className="step-num"><span>04 / NAZORG</span><ShieldCheck size={16} /></div>
-              <h3>Genezing &amp; Nazorg</h3>
-              <p>Heldere nazorginstructies (incl. officiële documentatie). Altijd direct bereikbaar bij vragen tijdens het herstel.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <ProcessRoadmap />
 
       <ParallaxSection className="section light-block" speed={0.05}>
         <div className="page-wrap">

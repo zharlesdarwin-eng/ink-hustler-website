@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
-import { MessageCircle } from 'lucide-react';
 import artworksData from '../artworks.json';
 import { Page, FilterCategory, Artwork } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { Lightbox } from './components/Lightbox';
+import { WhatsAppFloat } from './components/WhatsAppFloat';
 import { Home } from './pages/Home';
 import { About } from './pages/About';
 import { Portfolio } from './pages/Portfolio';
@@ -129,16 +129,7 @@ export function App() {
       <Footer navigate={navigate} />
 
       {/* FLOATING WHATSAPP BUTTON */}
-      <a 
-        className="whatsapp-float" 
-        href="https://wa.me/31631351642" 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        aria-label="Direct WhatsApp sturen"
-        title="Direct WhatsApp sturen: 06 - 31 35 16 42"
-      >
-        <MessageCircle size={28} />
-      </a>
+      <WhatsAppFloat />
 
       {/* ACCESSIBLE LIGHTBOX */}
       <Lightbox

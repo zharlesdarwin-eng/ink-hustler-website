@@ -58,7 +58,7 @@ export function ProcessRoadmap({
   };
 
   return (
-    <section className="process-section scroll-reveal">
+    <section className="process-section dark-block scroll-reveal">
       <div className="page-wrap">
         <span className="eyebrow">{eyebrow}</span>
         <h2 className="display" style={{ whiteSpace: 'pre-line' }}>{title}</h2>

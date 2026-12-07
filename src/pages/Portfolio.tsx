@@ -98,6 +98,7 @@ export function Portfolio({
         ctaText="Stel je vraag direct"
         ctaTarget="contact"
         navigate={navigate}
+        variant="dark"
       />
     </>
   );

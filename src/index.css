@@ -868,71 +868,115 @@
 }
 
 
-/* Statement Section: Dark & Light Variants */
-.statement.dark-block {
-  background: #151513 !important;
-  color: #e9e7e0 !important;
-  border-top: 1px solid #20201d;
-}
-.statement.dark-block h2 {
-  color: #f0eee6 !important;
-}
-.statement.dark-block h2 em {
-  color: transparent !important;
-  -webkit-text-stroke: 1.5px #e9e7e0 !important;
-  font-style: normal;
-}
-.statement.dark-block p {
-  color: #a3a199 !important;
-}
-.statement.dark-block .text-link {
-  color: #e9e7e0 !important;
-  border-bottom-color: #e9e7e0 !important;
+/* ==========================================================================
+   UNIVERSAL CONTRAST ENFORCEMENT FOR LIGHT & DARK ZEBRA BLOCKS
+   Ensures 100% crisp, legible headings and text across all 5 pages
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   LIGHT BLOCKS (Background #e9e7e0 / #dedcd5):
+   ALL titles, headings, stroked text, and accents MUST be dark (#151513)
+   -------------------------------------------------------------------------- */
+.light-block,
+.section.light-block,
+.feature-story.light-block,
+.statement.light-block,
+.portfolio-section.light-block {
+  background-color: #e9e7e0 !important;
+  color: #151513 !important;
 }
 
-.statement.light-block {
-  background: #e9e7e0 !important;
+/* All Headings in Light Blocks */
+.light-block h1,
+.light-block h2,
+.light-block h3,
+.light-block h4,
+.light-block h5,
+.light-block h6,
+.light-block .display,
+.light-block .section-title,
+.light-block .form-heading,
+.light-block .location-title,
+.light-block .intro-copy,
+.light-block .feature-intro h2,
+.light-block .feature-content h2,
+.light-block .story-left h2,
+.light-block .story-chapter h3,
+.light-block .contact-intro h2,
+.light-block .contact-actions h2,
+.statement.light-block h2,
+.statement.light-block .display {
   color: #151513 !important;
-  border-top: 1px solid #c8c6be;
+  -webkit-text-fill-color: #151513 !important;
+  -webkit-text-stroke: 0px transparent !important;
 }
-.statement.light-block h2 {
+
+/* Headings with <em> in Light Blocks: make bold italic with solid dark fill (never invisible light outline!) */
+.light-block h1 em,
+.light-block h2 em,
+.light-block h3 em,
+.light-block h4 em,
+.light-block .display em,
+.light-block .section-title em,
+.statement.light-block h2 em,
+.statement.light-block .display em {
   color: #151513 !important;
-}
-.statement.light-block h2 em {
-  color: #151513 !important;
+  -webkit-text-fill-color: #151513 !important;
   -webkit-text-stroke: 1.5px #151513 !important;
-  font-style: italic;
+  font-style: italic !important;
 }
-.statement.light-block p {
-  color: #3b3b36 !important;
+
+/* Eyebrow & Badges in Light Blocks (warm dark amber #8c7130 for high contrast) */
+.light-block .eyebrow,
+.statement.light-block .eyebrow,
+.portfolio-section.light-block .eyebrow,
+.feature-story.light-block .eyebrow,
+.story-left .eyebrow,
+.section-head .eyebrow {
+  color: #8c7130 !important;
 }
+.light-block .eyebrow::before,
+.statement.light-block .eyebrow::before,
+.portfolio-section.light-block .eyebrow::before,
+.feature-story.light-block .eyebrow::before,
+.story-left .eyebrow::before,
+.section-head .eyebrow::before {
+  background-color: #8c7130 !important;
+}
+
+/* Paragraphs & Secondary text in Light Blocks */
+.light-block p,
+.statement.light-block p,
+.feature-story.light-block p,
+.story-left p,
+.story-chapter p,
+.contact-intro p,
+.contact-actions p {
+  color: #2b2b27 !important;
+}
+
+.light-block .mono,
+.portfolio-section.light-block .mono,
+.section-head .mono {
+  color: #55554f !important;
+}
+
+.light-block .portfolio-note {
+  color: #55554f !important;
+}
+
+.light-block .text-link,
 .statement.light-block .text-link {
   color: #151513 !important;
   border-bottom-color: #151513 !important;
 }
-
-/* Feature Story Light Block */
-.feature-story.light-block {
-  background: #e9e7e0 !important;
-  color: #151513 !important;
-  border-top: 1px solid #c8c6be;
-}
-.feature-story.light-block .feature-content h2,
-.feature-story.light-block .location-title {
-  color: #151513 !important;
-}
-.feature-story.light-block p {
-  color: #2b2b27 !important;
-}
-.feature-story.light-block .text-link {
-  color: #151513 !important;
-  border-bottom-color: #151513 !important;
-}
-.feature-story.light-block .eyebrow {
-  color: #8c7130 !important;
+.light-block .text-link:hover,
+.statement.light-block .text-link:hover {
+  color: #000000 !important;
+  border-bottom-color: #000000 !important;
 }
 
-/* Trust Bar: Adapt to Light & Dark Context */
+/* Trust Bar in Light Blocks */
 .light-block .trust-item {
   background: #dedcd5 !important;
   border-color: #c4c2ba !important;
@@ -947,7 +991,7 @@
   color: #9e7f33 !important;
 }
 
-/* Quote Banner in Light Block */
+/* Quote Banner in Light Blocks */
 .light-block .quote-banner {
   background: #dedcd5 !important;
   border-left-color: #9e7f33 !important;
@@ -959,33 +1003,24 @@
   color: #8c7130 !important;
 }
 
-/* Client Documents: Dark & Light Block */
-.consent-download.dark-block {
-  background: #151513 !important;
-  color: #e9e7e0 !important;
-  border-top: 1px solid #20201d;
-  padding: 80px 0;
+/* FAQ Accordion in Light Blocks */
+.light-block .faq-question {
+  color: #151513 !important;
 }
-.dark-block .client-document {
-  background: #171715 !important;
-  border: 1px solid #262622 !important;
+.light-block .faq-question .mono {
+  color: #8c7130 !important;
 }
-.dark-block .client-document h3 {
-  color: #f0eee6 !important;
+.light-block .faq-question span {
+  color: #151513 !important;
 }
-.dark-block .client-document p {
-  color: #a3a199 !important;
+.light-block .faq-question svg {
+  color: #151513 !important;
 }
-.dark-block .client-document .document-detail {
-  color: #d1b06b !important;
-}
-.dark-block .consent-notice {
-  color: #8c8a82 !important;
-}
-.dark-block .consent-source {
-  color: #d1b06b !important;
+.light-block .faq-answer p {
+  color: #2b2b27 !important;
 }
 
+/* Client Documents in Light Blocks */
 .light-block .client-document {
   background: #dedcd5 !important;
   border: 1px solid #c4c2ba !important;
@@ -1000,7 +1035,33 @@
   color: #8c7130 !important;
 }
 
-/* WhatsApp Intake in Light Block */
+/* Portfolio Filters in Light Blocks */
+.light-block .portfolio-controls .filter-button {
+  background: #dedcd5 !important;
+  color: #151513 !important;
+  border-color: #c4c2ba !important;
+}
+.light-block .portfolio-controls .filter-button:hover:not(.active) {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-color: #8c8a82 !important;
+}
+.light-block .portfolio-controls .filter-button.active,
+.light-block .portfolio-controls .filter-button[aria-pressed="true"] {
+  background: #151513 !important;
+  color: #f0eee6 !important;
+  border-color: #151513 !important;
+}
+
+/* Work Cards in Light Blocks */
+.light-block .work-card .work-meta strong {
+  color: #151513 !important;
+}
+.light-block .work-card .work-meta .mono {
+  color: #676760 !important;
+}
+
+/* WhatsApp Intake in Light Blocks */
 .light-block .intake-generator {
   background: #dedcd5 !important;
   border: 1px solid #c4c2ba !important;
@@ -1042,7 +1103,7 @@
   color: #262623 !important;
 }
 
-/* Contact Details in Light Block */
+/* Contact Details in Light Blocks */
 .light-block .contact-details .mono {
   color: #777770 !important;
 }
@@ -1056,14 +1117,109 @@
 .light-block .contact-channel-note {
   color: #55554f !important;
 }
-.light-block .form-heading {
-  color: #151513 !important;
+
+
+/* --------------------------------------------------------------------------
+   DARK BLOCKS (Background #151513):
+   ALL titles, headings, and accents MUST be crisp light cream/white (#f0eee6)
+   -------------------------------------------------------------------------- */
+.dark-block,
+.section.dark-block,
+.process-section,
+.statement.dark-block,
+.consent-download.dark-block {
+  background-color: #151513 !important;
+  color: #e9e7e0 !important;
 }
-.light-block .contact-intro h2 {
-  color: #151513 !important;
+
+/* Headings in Dark Blocks */
+.dark-block h1,
+.dark-block h2,
+.dark-block h3,
+.dark-block h4,
+.dark-block h5,
+.dark-block h6,
+.dark-block .display,
+.dark-block .section-title,
+.dark-block .form-heading,
+.dark-block .location-title,
+.process-section h2,
+.process-section .display,
+.consent-download.dark-block h2,
+.consent-content h2,
+.statement.dark-block h2,
+.statement.dark-block .display {
+  color: #f0eee6 !important;
+  -webkit-text-fill-color: #f0eee6 !important;
+  -webkit-text-stroke: 0px transparent !important;
 }
-.light-block .contact-intro p,
-.light-block .contact-actions p {
-  color: #3b3b36 !important;
+
+/* Styled Outlined Em in Dark Blocks */
+.dark-block h1 em,
+.dark-block h2 em,
+.dark-block h3 em,
+.dark-block .display em,
+.dark-block .section-title em,
+.statement.dark-block h2 em,
+.statement.dark-block .display em {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  -webkit-text-stroke: 1.5px #e9e7e0 !important;
+  font-style: normal !important;
 }
+
+/* Eyebrows in Dark Blocks */
+.dark-block .eyebrow,
+.process-section .eyebrow,
+.consent-download.dark-block .eyebrow,
+.statement.dark-block .eyebrow {
+  color: #d1b06b !important;
+}
+.dark-block .eyebrow::before,
+.process-section .eyebrow::before,
+.consent-download.dark-block .eyebrow::before,
+.statement.dark-block .eyebrow::before {
+  background-color: #d1b06b !important;
+}
+
+/* Paragraphs & Details in Dark Blocks */
+.dark-block p,
+.process-section p,
+.consent-download.dark-block p,
+.statement.dark-block p {
+  color: #a3a199 !important;
+}
+
+.dark-block .mono,
+.consent-download.dark-block .mono {
+  color: #d1b06b !important;
+}
+
+.dark-block .text-link,
+.statement.dark-block .text-link {
+  color: #e9e7e0 !important;
+  border-bottom-color: #e9e7e0 !important;
+}
+
+/* Client Documents in Dark Blocks */
+.dark-block .client-document {
+  background: #171715 !important;
+  border: 1px solid #262622 !important;
+}
+.dark-block .client-document h3 {
+  color: #f0eee6 !important;
+}
+.dark-block .client-document p {
+  color: #a3a199 !important;
+}
+.dark-block .client-document .document-detail {
+  color: #d1b06b !important;
+}
+.dark-block .consent-notice {
+  color: #8c8a82 !important;
+}
+.dark-block .consent-source {
+  color: #d1b06b !important;
+}
+
 

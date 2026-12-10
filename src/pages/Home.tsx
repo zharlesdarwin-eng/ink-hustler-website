@@ -1,4 +1,5 @@
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowDown, ArrowUpRight, Volume2, VolumeX } from 'lucide-react';
 import { Page } from '../types';
 import { ParallaxSection } from '../components/ParallaxSection';
 import { TrustBar } from '../components/TrustBar';
@@ -15,18 +16,33 @@ interface HomeProps {
 
 export function Home({ navigate, onOpenArtwork }: HomeProps) {
   const { imgRef, textRef } = useHeroParallax(true);
+  const [isMuted, setIsMuted] = useState(true);
   useScrollReveal();
+
+  const toggleMute = () => {
+    const video = imgRef.current as unknown as HTMLVideoElement | null;
+    if (video) {
+      video.muted = !isMuted;
+      setIsMuted(!isMuted);
+    }
+  };
 
   return (
     <>
       {/* 1. HERO (DARK) */}
       <section className="hero">
-        <img 
-          ref={imgRef}
-          className="hero-photo parallax-bg" 
-          src="/api/portfolio-images/hero-home-26.webp" 
-          alt="Realistische tatoeage door Ink Hustler - Tattoo werk 26" 
-        />
+        <video
+          ref={imgRef as unknown as React.RefObject<HTMLVideoElement>}
+          className="hero-photo parallax-bg"
+          autoPlay
+          loop
+          muted={isMuted}
+          playsInline
+          poster="/api/portfolio-images/hero-home-26.webp"
+          aria-label="Ink Hustler Tattoo Utrecht sfeerimpressie"
+        >
+          <source src="/video/hero-banner.mp4" type="video/mp4" />
+        </video>
         <div className="hero-shade" aria-hidden="true"></div>
         <div ref={textRef} className="hero-parallax-content">
           <div className="page-wrap hero-main">
@@ -38,6 +54,15 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
               <a className="circle-arrow" href="#intro" aria-label="Scroll naar het verhaal">
                 <ArrowDown size={20} strokeWidth={1.4} />
               </a>
+              <button
+                type="button"
+                className="circle-arrow"
+                onClick={toggleMute}
+                aria-label={isMuted ? 'Geluid aanzetten' : 'Geluid uitzetten'}
+                title={isMuted ? 'Geluid aanzetten' : 'Geluid uitzetten'}
+              >
+                {isMuted ? <VolumeX size={18} strokeWidth={1.5} /> : <Volume2 size={18} strokeWidth={1.5} />}
+              </button>
             </div>
           </div>
         </div>

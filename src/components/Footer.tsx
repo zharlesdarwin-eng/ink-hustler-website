@@ -13,7 +13,7 @@ export function Footer({ navigate }: FooterProps) {
           <div>
             <div className="eyebrow">Utrecht · Wolvenplein</div>
             <a className="footer-logo" href="#/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>
-              <img className="studio-logo" src="/ink-hustler-logo.webp" alt="Ink Hustler Tattoos" width="512" height="512" loading="lazy" />
+              <img className="studio-logo" src="/ink-hustler-logo.svg" alt="Ink Hustler Tattoos" width="512" height="512" loading="lazy" />
             </a>
             <p>Ink Hustler: gespecialiseerd in portretten en realistische tatoeages. Een artiest met een verleden, op een plek met een verleden.</p>
           </div>

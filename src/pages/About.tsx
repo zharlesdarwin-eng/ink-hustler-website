@@ -47,8 +47,8 @@ export function About({ navigate }: AboutProps) {
         <img 
           ref={imgRef}
           className="page-hero-photo parallax-bg" 
-          src="/api/portfolio-images/artwork-03.webp" 
-          alt="Geschilderd portret" 
+          src="/api/portfolio-images/hero-home-26.webp" 
+          alt="Realistische tatoeage door Ink Hustler - Tattoo werk 26" 
         />
         <div className="page-hero-shade" aria-hidden="true"></div>
         <div className="page-wrap">

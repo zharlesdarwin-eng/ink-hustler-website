@@ -1,9 +1,8 @@
-import { ArrowUpRight, Instagram } from 'lucide-react';
+import { ArrowUpRight, Instagram, MessageCircle } from 'lucide-react';
 import { Page } from '../types';
 import { ParallaxSection } from '../components/ParallaxSection';
 import { TrustBar } from '../components/TrustBar';
 import { ContactDetails } from '../components/ContactDetails';
-import { WhatsAppIntake } from '../components/WhatsAppIntake';
 import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
@@ -51,15 +50,13 @@ export function Contact({ navigate }: ContactProps) {
           </div>
 
           <div className="contact-actions">
-            <span className="eyebrow">Direct contact generator</span>
-            <h2 className="form-heading">STEL JE AANVRAAG SAMEN.</h2>
-            <p>Selecteer je wensen en verstuur direct een professioneel geformatteerd WhatsApp-bericht naar Ink Hustler.</p>
-            
-            {/* INTERACTIVE WHATSAPP INTAKE GENERATOR */}
-            <WhatsAppIntake />
-
-            <p className="contact-channel-note" style={{ marginTop: '20px' }}>Geen WhatsApp? Neem rechtstreeks contact op via Instagram DM of e-mail:</p>
+            <span className="eyebrow">Direct contact</span>
+            <h2 className="form-heading">NEEM CONTACT OP.</h2>
+            <p className="contact-channel-note">Neem rechtstreeks contact op via WhatsApp, Instagram DM of e-mail:</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <a href="https://wa.me/31631351642" target="_blank" rel="noopener noreferrer" className="text-link">
+                <MessageCircle size={19} /> WhatsApp: 06 - 31 35 16 42 <ArrowUpRight size={18} />
+              </a>
               <a href="https://www.instagram.com/inkhustlertattoos/" target="_blank" rel="noopener noreferrer" className="text-link">
                 <Instagram size={19} /> Instagram DM: @Inkhustlertattoos <ArrowUpRight size={18} />
               </a>

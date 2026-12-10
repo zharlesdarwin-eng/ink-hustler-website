@@ -13,7 +13,7 @@ export function Header({ currentPage, navigate, menuOpen, setMenuOpen }: HeaderP
     <header className="header">
       <div className="header-inner">
         <a className="wordmark" href="#/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>
-          <img className="studio-logo" src="/ink-hustler-logo.webp" alt="Ink Hustler Tattoos" width="512" height="512" />
+          <img className="studio-logo" src="/ink-hustler-logo.svg" alt="Ink Hustler Tattoos" width="512" height="512" />
         </a>
         <button 
           className="menu-toggle" 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://inkhustlertattoo.vercel.app/sitemap.xml
+Sitemap: https://inkhustlertattoos.nl/sitemap.xml

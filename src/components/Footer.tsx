@@ -12,7 +12,7 @@ export function Footer({ navigate }: FooterProps) {
         <div className="footer-top">
           <div>
             <div className="eyebrow">Utrecht · Wolvenplein</div>
-            <a className="footer-logo" href="#/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>
+            <a className="footer-logo" href="/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>
               <img className="studio-logo" src="/ink-hustler-logo.svg" alt="Ink Hustler Tattoos" width="512" height="512" loading="lazy" />
             </a>
             <p>Ink Hustler: gespecialiseerd in portretten en realistische tatoeages. Een artiest met een verleden, op een plek met een verleden.</p>
@@ -20,11 +20,11 @@ export function Footer({ navigate }: FooterProps) {
           <div>
             <span className="mono">Menu</span>
             <div className="footer-links">
-              <a href="#/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>Home</a>
-              <a href="#/over-mij" onClick={(e) => { e.preventDefault(); navigate('over-mij'); }}>Mijn verhaal</a>
-              <a href="#/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>Portfolio</a>
-              <a href="#/faq" onClick={(e) => { e.preventDefault(); navigate('faq'); }}>FAQ</a>
-              <a href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>Contact</a>
+              <a href="/" onClick={(e) => { e.preventDefault(); navigate('home'); }}>Home</a>
+              <a href="/over-mij" onClick={(e) => { e.preventDefault(); navigate('over-mij'); }}>Mijn verhaal</a>
+              <a href="/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>Portfolio</a>
+              <a href="/faq" onClick={(e) => { e.preventDefault(); navigate('faq'); }}>FAQ</a>
+              <a href="/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>Contact</a>
             </div>
           </div>
           <div>

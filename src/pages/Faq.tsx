@@ -30,7 +30,7 @@ export function Faq({ navigate }: FaqProps) {
           <div ref={textRef} className="hero-parallax-content">
             <span className="eyebrow">Ink Hustler</span>
             <h1 className="display anim-slide-right">FAQ.</h1>
-            <p>Bij vragen kun je altijd <a href="#/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>contact opnemen</a>. Hieronder worden de meest gestelde vragen beantwoord.</p>
+            <p>Bij vragen kun je altijd <a href="/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>contact opnemen</a>. Hieronder worden de meest gestelde vragen beantwoord.</p>
           </div>
         </div>
       </section>

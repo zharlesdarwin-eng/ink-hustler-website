@@ -32,7 +32,7 @@ export function StatementSection({
           <p>{description}</p>
           <a
             className="text-link"
-            href={`#/${ctaTarget === 'home' ? '' : ctaTarget}`}
+            href={`/${ctaTarget === 'home' ? '' : ctaTarget}`}
             onClick={(e) => {
               if (navigate) {
                 e.preventDefault();

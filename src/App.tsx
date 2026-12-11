@@ -18,26 +18,37 @@ export function App() {
   const [visibleArtworksCount, setVisibleArtworksCount] = useState(24);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
-  // Sync route with URL hash
+  // Sync route with URL pathname (clean URLs without #)
   useEffect(() => {
-    const handleHash = () => {
-      const hash = window.location.hash.replace('#/', '').replace('#', '');
-      if (['over-mij', 'portfolio', 'faq', 'contact'].includes(hash)) {
-        setCurrentPage(hash as Page);
+    const syncRoute = () => {
+      // Redirect legacy hash URLs (e.g. /#/portfolio -> /portfolio)
+      if (window.location.hash.startsWith('#/')) {
+        const legacyPath = window.location.hash.slice(1) || '/';
+        window.history.replaceState({}, '', legacyPath);
+      }
+
+      const path = window.location.pathname.replace(/^\/+|\/+$/g, '');
+      if (['over-mij', 'portfolio', 'faq', 'contact'].includes(path)) {
+        setCurrentPage(path as Page);
       } else {
         setCurrentPage('home');
       }
       window.scrollTo(0, 0);
     };
 
-    window.addEventListener('hashchange', handleHash);
-    handleHash();
-    return () => window.removeEventListener('hashchange', handleHash);
+    window.addEventListener('popstate', syncRoute);
+    syncRoute();
+    return () => window.removeEventListener('popstate', syncRoute);
   }, []);
 
   const navigate = (page: Page) => {
-    window.location.hash = page === 'home' ? '' : `/${page}`;
+    const targetPath = page === 'home' ? '/' : `/${page}`;
+    if (window.location.pathname !== targetPath) {
+      window.history.pushState({}, '', targetPath);
+    }
+    setCurrentPage(page);
     setMenuOpen(false);
+    window.scrollTo(0, 0);
   };
 
   // Prevent background scroll when mobile menu is open

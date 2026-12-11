@@ -76,7 +76,7 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
             <h2 className="display anim-slide-right">Achter<br />de tralies</h2>
           </div>
           <p>Bij Ink Hustler kom je niet zomaar voor een tatoeage, maar voor een kunstwerk met een verhaal. ‘Na een lange gevangenisstraf in het buitenland, open ik nu zelf de deur van de cel.’</p>
-          <a className="text-link" href="#/over-mij" onClick={(e) => { e.preventDefault(); navigate('over-mij'); }}>
+          <a className="text-link" href="/over-mij" onClick={(e) => { e.preventDefault(); navigate('over-mij'); }}>
             Lees meer over mij <ArrowUpRight size={18} />
           </a>
           <h3 className="location-title">Unieke locatie.</h3>
@@ -121,7 +121,7 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
           </div>
           <p className="portfolio-note">Alle beelden zijn eigen werk van Ink Hustler: tattoos en schilderijen op doek. Klik op een foto voor een grote weergave.</p>
           <div className="home-portfolio-link">
-            <a className="text-link" href="#/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>
+            <a className="text-link" href="/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>
               Bekijk het volledige portfolio ({artworksData.length} werken) <ArrowUpRight size={18} />
             </a>
           </div>

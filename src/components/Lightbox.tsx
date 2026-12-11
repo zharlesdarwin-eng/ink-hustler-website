@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { ZoomIn, ZoomOut, MessageCircle } from 'lucide-react';
+import { ZoomIn, ZoomOut, MessageCircle, X } from 'lucide-react';
 import { Artwork } from '../types';
 
 interface LightboxProps {
@@ -71,8 +71,14 @@ export function Lightbox({ item, index, total, onClose, onPrev, onNext }: Lightb
                   </>
                 )}
               </button>
-              <button type="button" onClick={onClose}>
-                Sluit [Esc]
+              <button
+                type="button"
+                className="lightbox-close-btn"
+                onClick={onClose}
+                aria-label="Sluit weergave"
+                title="Sluiten (Esc)"
+              >
+                <X size={20} strokeWidth={2.2} />
               </button>
             </div>
           </div>

@@ -106,10 +106,6 @@ export function Lightbox({ item, index, total, onClose, onPrev, onNext }: Lightb
 
           <div className="lightbox-foot">
             <button type="button" onClick={onPrev}>← Vorige</button>
-            <div>
-              <strong>{item.title}</strong>
-              <span className="mono">{item.detail}</span>
-            </div>
             <button type="button" onClick={onNext}>Volgende →</button>
           </div>
         </div>

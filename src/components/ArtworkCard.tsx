@@ -16,10 +16,6 @@ export function ArtworkCard({ item, index, onClick }: ArtworkCardProps) {
       >
         <img src={item.thumb} alt={item.alt} loading="lazy" />
       </button>
-      <div className="work-meta">
-        <strong>{item.title}</strong>
-        <span className="mono">{item.detail}</span>
-      </div>
     </article>
   );
 }

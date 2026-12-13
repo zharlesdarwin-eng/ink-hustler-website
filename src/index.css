@@ -305,6 +305,90 @@
   transform: scale(1.06) !important;
 }
 
+.lightbox-stage-wrap {
+  position: relative !important;
+  flex: 1 1 0% !important;
+  min-height: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+}
+
+.lightbox-nav-arrow {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 10 !important;
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(15, 15, 15, 0.65) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+  transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease !important;
+}
+
+.lightbox-nav-arrow:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-color: #ffffff !important;
+  transform: translateY(-50%) scale(1.06) !important;
+}
+
+.lightbox-nav-prev {
+  left: clamp(10px, 2vw, 24px) !important;
+}
+
+.lightbox-nav-next {
+  right: clamp(10px, 2vw, 24px) !important;
+}
+
+.lightbox-carousel-strip {
+  flex-shrink: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  overflow-x: auto !important;
+  padding: 8px clamp(16px, 3vw, 40px) !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent !important;
+}
+
+.lightbox-thumb {
+  flex: 0 0 56px !important;
+  width: 56px !important;
+  height: 56px !important;
+  padding: 0 !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+  border: 2px solid transparent !important;
+  opacity: 0.5 !important;
+  cursor: pointer !important;
+  background: #1a1a18 !important;
+  transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease !important;
+}
+
+.lightbox-thumb:hover {
+  opacity: 0.85 !important;
+}
+
+.lightbox-thumb.active {
+  opacity: 1 !important;
+  border-color: #ffffff !important;
+  transform: scale(1.05) !important;
+}
+
+.lightbox-thumb img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
 .lightbox-stage {
   flex: 1 1 0% !important;
   min-height: 0 !important;

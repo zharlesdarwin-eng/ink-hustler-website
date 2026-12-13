@@ -145,8 +145,10 @@ export function App() {
       {/* ACCESSIBLE LIGHTBOX */}
       <Lightbox
         item={currentLightboxItem}
+        items={filteredArtworks}
         index={lightboxIndex}
         total={filteredArtworks.length}
+        onSelect={(i) => setLightboxIndex(i)}
         onClose={() => setLightboxIndex(null)}
         onPrev={handlePrevLightbox}
         onNext={handleNextLightbox}

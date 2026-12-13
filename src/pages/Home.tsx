@@ -97,7 +97,7 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
             <span className="eyebrow">Doek / Huid</span>
           </div>
           <div>
-            <h2 className="display section-title anim-slide-left">TWEE OPPERVLAKKEN.<br />ÉÉN TAAL.</h2>
+            <h2 className="display section-title anim-slide-left">REALISTISCHE KUNST,<br />ZOWEL OP DOEK ALS OP DE HUID</h2>
           </div>
           <div className="work-grid">
             <article className="work-card">

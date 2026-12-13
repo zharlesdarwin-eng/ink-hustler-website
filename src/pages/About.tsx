@@ -105,45 +105,12 @@ export function About({ navigate }: AboutProps) {
               </div>
             </div>
 
-            {/* RIGHT COLUMN: Chronological Narrative Chapters */}
+            {/* RIGHT COLUMN: Continuous Narrative */}
             <div className="story-chapters">
-              <article className="story-chapter scroll-reveal">
-                <div className="story-chapter-tag">
-                  <span className="mono">01 / De Oorsprong</span>
-                  <span>·</span>
-                  <span>Grafisch Lyceum</span>
-                </div>
-                <h3>Geen rechte lijn</h3>
+              <article className="story-chapter scroll-reveal" style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <p>Deze tattooshop is niet zomaar uit de lucht komen vallen, maar kent een lange voorgeschiedenis. Toen ik jong was en mijn middelbare school had afgerond, ben ik naar het grafisch lyceum gegaan. Mijn hoofd erbij houden en dit afmaken lukte toen nog niet.</p>
-              </article>
-
-              <article className="story-chapter scroll-reveal">
-                <div className="story-chapter-tag">
-                  <span className="mono">02 / De Ontdekking</span>
-                  <span>·</span>
-                  <span>Suriname &amp; Academie</span>
-                </div>
-                <h3>Liefde voor het realisme</h3>
                 <p>Mijn moeder overleed op jonge leeftijd. Ik ben naar Suriname verhuisd en ben hier een nieuw leven gestart. De kunst nam ik mee, maar dit keer naar een nieuwe plek: de kunstacademie. Hier ontdekte ik mijn talent voor realistisch tekenen en schilderen. Daar zou ik uiteindelijk mijn levenslange specialisatie van maken.</p>
-              </article>
-
-              <article className="story-chapter scroll-reveal">
-                <div className="story-chapter-tag">
-                  <span className="mono">03 / De Beproeving</span>
-                  <span>·</span>
-                  <span>Brazilië naar Turkije</span>
-                </div>
-                <h3>Overleven door inkt</h3>
                 <p>In de tussentijd begon ik met tatoeëren en kwam ik erachter dat ook dit een kunstvorm was die mij erg lag. Ik verhuisde naar Brazilië, begon hier met werken in een tattoo shop maar helaas kwam ik voor een lange periode in detentie terecht in Turkije. Ik ben dag in dag uit doorgegaan met tatoeëren en schilderen; dit heeft mij door deze zware periode heen gesleept.</p>
-              </article>
-
-              <article className="story-chapter scroll-reveal">
-                <div className="story-chapter-tag">
-                  <span className="mono">04 / De Vrijheid</span>
-                  <span>·</span>
-                  <span>Wolvenplein Utrecht</span>
-                </div>
-                <h3>De eigen celdeur</h3>
                 <p>Eenmaal terug in Nederland had ik niets meer, behalve mijn droom: mijn eigen tattoo shop. Na bijna een jaar hard werken kon ik eindelijk zeggen dat die droom is uitgekomen — en wel in een oude gevangenis. Dit keer met de vrijheid om zélf te beslissen wanneer ik de deur van de cel open of sluit.</p>
               </article>
             </div>

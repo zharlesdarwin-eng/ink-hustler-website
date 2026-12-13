@@ -16,27 +16,27 @@ interface ProcessRoadmapProps {
 
 const defaultSteps: ProcessStep[] = [
   {
-    num: '01 / CONSULT',
-    title: 'Idee & Consultatie',
-    desc: "Vrijblijvend overleg via WhatsApp of in de cel. We bespreken je stijl, referentiefoto's, formaat en plaatsing.",
+    num: '01',
+    title: 'Consultatie',
+    desc: 'Vrijblijvend contact om jouw visie helder te krijgen. Geen overhaaste beslissingen.',
     icon: 'sparkles'
   },
   {
-    num: '02 / ONTWERP',
-    title: 'Maatwerk Design',
-    desc: 'Ink Hustler ontwerpt een unieke compositie op maat, afgestemd op de natuurlijke lijnen van jouw lichaam of op canvas.',
+    num: '02',
+    title: 'Ontwerp op Maat',
+    desc: 'Samen maken we een uniek design, afgestemd op jouw wensen.',
     icon: 'layers'
   },
   {
-    num: '03 / DE SESSIE',
-    title: 'In De Cel',
-    desc: 'Getatoeëerd worden in een authentieke gevangeniscel uit 1856. Volledige focus, privacy en een unieke sfeer.',
+    num: '03',
+    title: 'Tattoo afspraak',
+    desc: 'Je komt langs in de tattoo shop waar we de tijd nemen om de tatoeage te zetten.',
     icon: 'clock'
   },
   {
-    num: '04 / NAZORG',
-    title: 'Genezing & Nazorg',
-    desc: 'Heldere nazorginstructies (incl. officiële documentatie). Altijd direct bereikbaar bij vragen tijdens het herstel.',
+    num: '04',
+    title: 'Nazorg Garantie',
+    desc: 'Begeleiding en nazorg tot je tattoo volledig en strak genezen is.',
     icon: 'shield'
   }
 ];

@@ -1,6 +1,6 @@
 import { Page } from '../types';
 import { ParallaxSection } from '../components/ParallaxSection';
-import { ProcessRoadmap, ProcessStep } from '../components/ProcessRoadmap';
+import { ProcessRoadmap } from '../components/ProcessRoadmap';
 import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
@@ -8,33 +8,6 @@ import { useScrollReveal } from '../hooks/useScrollReveal';
 interface AboutProps {
   navigate: (page: Page) => void;
 }
-
-const aboutSteps: ProcessStep[] = [
-  {
-    num: '01',
-    title: 'Consultatie',
-    desc: 'Vrijblijvend contact om jouw visie helder te krijgen. Geen overhaaste beslissingen.',
-    icon: 'sparkles'
-  },
-  {
-    num: '02',
-    title: 'Ontwerp op Maat',
-    desc: 'Specialisatie in hyperrealisme, portretten en fijnzinnig werk op doek.',
-    icon: 'layers'
-  },
-  {
-    num: '03',
-    title: 'Rust in de Cel',
-    desc: 'Alle tijd en stilte in de voormalige gevangenis aan het Wolvenplein.',
-    icon: 'clock'
-  },
-  {
-    num: '04',
-    title: 'Nazorg Garantie',
-    desc: 'Begeleiding en nazorg tot je tattoo volledig en strak genezen is.',
-    icon: 'shield'
-  }
-];
 
 export function About({ navigate }: AboutProps) {
   const { imgRef, textRef } = useHeroParallax();
@@ -124,7 +97,6 @@ export function About({ navigate }: AboutProps) {
         eyebrow="Werkwijze &amp; Werkproces · Cel 25"
         title="VAN EERSTE IDEE TOT GENEZEN KUNSTWERK."
         subtitle="Hoe een tatoeage of kunstwerk bij Ink Hustler tot stand komt — stap voor stap, met rust en volledige aandacht in de voormalige gevangenis."
-        steps={aboutSteps}
       />
 
       {/* 4. STATEMENT SECTION (LIGHT) */}

@@ -20,8 +20,9 @@ export function About({ navigate }: AboutProps) {
         <img 
           ref={imgRef}
           className="page-hero-photo parallax-bg" 
-          src="/api/portfolio-images/tattoo-pro-21.webp" 
-          alt="Ink Hustler in de studio klaar voor een sessie" 
+          style={{ objectPosition: 'center 15%' }}
+          src="/api/portfolio-images/tattoo-pro-18.webp" 
+          alt="Portret van Ink Hustler in de studio naast de behandeltafel" 
         />
         <div className="page-hero-shade" aria-hidden="true"></div>
         <div className="page-wrap">
@@ -95,7 +96,7 @@ export function About({ navigate }: AboutProps) {
       {/* 3. PROCESS ROADMAP ON OVER MIJ (DARK) */}
       <ProcessRoadmap
         eyebrow="Werkwijze &amp; Werkproces · Cel 25"
-        title="VAN EERSTE IDEE TOT GENEZEN KUNSTWERK."
+        title="VAN EERSTE IDEE TOT GENEZEN TATTOO."
         subtitle="Hoe een tatoeage of kunstwerk bij Ink Hustler tot stand komt — stap voor stap, met rust en volledige aandacht in de voormalige gevangenis."
       />
 

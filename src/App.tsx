@@ -41,14 +41,23 @@ export function App() {
     return () => window.removeEventListener('popstate', syncRoute);
   }, []);
 
-  const navigate = (page: Page) => {
+  const navigate = (page: Page, anchorId?: string) => {
     const targetPath = page === 'home' ? '/' : `/${page}`;
     if (window.location.pathname !== targetPath) {
       window.history.pushState({}, '', targetPath);
     }
     setCurrentPage(page);
     setMenuOpen(false);
-    window.scrollTo(0, 0);
+    if (anchorId) {
+      setTimeout(() => {
+        const el = document.getElementById(anchorId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 60);
+    } else {
+      window.scrollTo(0, 0);
+    }
   };
 
   // Prevent background scroll when mobile menu is open

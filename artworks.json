@@ -450,15 +450,6 @@
     "original": "/api/portfolio-images/tattoo-pro-01.webp"
   },
   {
-    "id": "tattoo-pro-02",
-    "title": "Aan het werk · Sleeve",
-    "category": "huid",
-    "detail": "In de studio · Utrecht",
-    "alt": "Tatoeëerder geconcentreerd aan het werk aan een sleeve",
-    "thumb": "/api/portfolio-images/tattoo-pro-02.webp",
-    "original": "/api/portfolio-images/tattoo-pro-02.webp"
-  },
-  {
     "id": "tattoo-pro-03",
     "title": "Tattoo sessie · Arm",
     "category": "huid",
@@ -493,15 +484,6 @@
     "alt": "Tatoeëerder aan het werk met inktcups op de voorgrond",
     "thumb": "/api/portfolio-images/tattoo-pro-06.webp",
     "original": "/api/portfolio-images/tattoo-pro-06.webp"
-  },
-  {
-    "id": "tattoo-pro-07",
-    "title": "Uitzicht vanuit de studio",
-    "category": "huid",
-    "detail": "Wolvenplein · Utrecht",
-    "alt": "Uitzicht vanuit het raam van de studio op het Wolvenplein",
-    "thumb": "/api/portfolio-images/tattoo-pro-07.webp",
-    "original": "/api/portfolio-images/tattoo-pro-07.webp"
   },
   {
     "id": "tattoo-pro-08",
@@ -540,15 +522,6 @@
     "original": "/api/portfolio-images/tattoo-pro-11.webp"
   },
   {
-    "id": "tattoo-pro-12",
-    "title": "Sessie op de arm",
-    "category": "huid",
-    "detail": "In de studio · Utrecht",
-    "alt": "Tatoeëerder aan het werk tijdens een sessie op de arm",
-    "thumb": "/api/portfolio-images/tattoo-pro-12.webp",
-    "original": "/api/portfolio-images/tattoo-pro-12.webp"
-  },
-  {
     "id": "tattoo-pro-13",
     "title": "Lijnwerk · Onderarm",
     "category": "huid",
@@ -556,15 +529,6 @@
     "alt": "Tatoeëerder geconcentreerd bezig met lijnwerk op een onderarm",
     "thumb": "/api/portfolio-images/tattoo-pro-13.webp",
     "original": "/api/portfolio-images/tattoo-pro-13.webp"
-  },
-  {
-    "id": "tattoo-pro-14",
-    "title": "Close-up naaldwerk",
-    "category": "huid",
-    "detail": "Tattoo detail · Utrecht",
-    "alt": "Close-up van de tattoomachine en handschoenen tijdens het tatoeëren",
-    "thumb": "/api/portfolio-images/tattoo-pro-14.webp",
-    "original": "/api/portfolio-images/tattoo-pro-14.webp"
   },
   {
     "id": "tattoo-pro-15",
@@ -585,13 +549,13 @@
     "original": "/api/portfolio-images/tattoo-pro-16.webp"
   },
   {
-    "id": "tattoo-pro-17",
-    "title": "Detailopname · Sleeve",
+    "id": "tattoo-pro-07",
+    "title": "Uitzicht vanuit de studio",
     "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detailopname van bovenaf tijdens het tatoeëren van een sleeve",
-    "thumb": "/api/portfolio-images/tattoo-pro-17.webp",
-    "original": "/api/portfolio-images/tattoo-pro-17.webp"
+    "detail": "Wolvenplein · Utrecht",
+    "alt": "Uitzicht vanuit het raam van de studio op het Wolvenplein",
+    "thumb": "/api/portfolio-images/tattoo-pro-07.webp",
+    "original": "/api/portfolio-images/tattoo-pro-07.webp"
   },
   {
     "id": "tattoo-pro-18",
@@ -610,15 +574,6 @@
     "alt": "Zwart-wit portret van Ink Hustler in de studio",
     "thumb": "/api/portfolio-images/tattoo-pro-19.webp",
     "original": "/api/portfolio-images/tattoo-pro-19.webp"
-  },
-  {
-    "id": "tattoo-pro-20",
-    "title": "In gesprek in de studio",
-    "category": "huid",
-    "detail": "Ink Hustler · Utrecht",
-    "alt": "Tatoeëerder in gesprek in de studio met kunstwerken op de achtergrond",
-    "thumb": "/api/portfolio-images/tattoo-pro-20.webp",
-    "original": "/api/portfolio-images/tattoo-pro-20.webp"
   },
   {
     "id": "tattoo-pro-21",
@@ -666,15 +621,6 @@
     "original": "/api/portfolio-images/tattoo-pro-25.webp"
   },
   {
-    "id": "tattoo-pro-26",
-    "title": "Sleeve in opbouw · Arm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Arm-sleeve in opbouw tijdens een tattoo sessie",
-    "thumb": "/api/portfolio-images/tattoo-pro-26.webp",
-    "original": "/api/portfolio-images/tattoo-pro-26.webp"
-  },
-  {
     "id": "tattoo-pro-27",
     "title": "Volle sleeve · Arm",
     "category": "huid",
@@ -691,15 +637,6 @@
     "alt": "Black and grey arm-sleeve met lettering en schaduwwerk",
     "thumb": "/api/portfolio-images/tattoo-pro-28.webp",
     "original": "/api/portfolio-images/tattoo-pro-28.webp"
-  },
-  {
-    "id": "tattoo-pro-29",
-    "title": "Arm sleeve · Detail",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detailfoto van een black and grey arm-sleeve",
-    "thumb": "/api/portfolio-images/tattoo-pro-29.webp",
-    "original": "/api/portfolio-images/tattoo-pro-29.webp"
   },
   {
     "id": "artwork-01",
@@ -828,15 +765,6 @@
     "original": "/api/portfolio-images/artwork-17-original.jpg"
   },
   {
-    "id": "artwork-18",
-    "title": "Werk op doek 15",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 15)",
-    "thumb": "/api/portfolio-images/artwork-18-color.webp",
-    "original": "/api/portfolio-images/artwork-18-original.jpg"
-  },
-  {
     "id": "artwork-19",
     "title": "Werk op doek 16",
     "category": "doek",
@@ -853,15 +781,6 @@
     "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 17)",
     "thumb": "/api/portfolio-images/artwork-24-color.webp",
     "original": "/api/portfolio-images/artwork-24-original.jpg"
-  },
-  {
-    "id": "artwork-29",
-    "title": "Graffiti lettering & hart",
-    "category": "huid",
-    "detail": "Lijnwerk · Utrecht",
-    "alt": "Zwarte graffiti-stijl lettering tattoo met een hartje",
-    "thumb": "/api/portfolio-images/artwork-29-color.webp",
-    "original": "/api/portfolio-images/artwork-29-original.jpg"
   },
   {
     "id": "artwork-32",
@@ -882,15 +801,6 @@
     "original": "/api/portfolio-images/artwork-33-original.jpg"
   },
   {
-    "id": "new-005",
-    "title": "Werk op doek 18",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 18)",
-    "thumb": "/api/portfolio-images/artwork-new-005-color.webp",
-    "original": "/api/portfolio-images/artwork-new-005-color.webp"
-  },
-  {
     "id": "new-006",
     "title": "Werk op doek 19",
     "category": "doek",
@@ -898,15 +808,6 @@
     "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 19)",
     "thumb": "/api/portfolio-images/artwork-new-006-color.webp",
     "original": "/api/portfolio-images/artwork-new-006-color.webp"
-  },
-  {
-    "id": "new-007",
-    "title": "Werk op doek 20",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 20)",
-    "thumb": "/api/portfolio-images/artwork-new-007-color.webp",
-    "original": "/api/portfolio-images/artwork-new-007-color.webp"
   },
   {
     "id": "new-008",
@@ -927,22 +828,13 @@
     "original": "/api/portfolio-images/artwork-new-009-color.webp"
   },
   {
-    "id": "new-010",
+    "id": "new-056",
     "title": "Bloemen · Onderarm",
     "category": "huid",
     "detail": "Black & grey · Utrecht",
-    "alt": "Bloementattoo met schaduwwerk op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-010.webp",
-    "original": "/api/portfolio-images/artwork-new-010-color.webp"
-  },
-  {
-    "id": "new-011",
-    "title": "Bloemen & 'Blessed' · Pols",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detail van bloemen en het woord Blessed bij de pols",
-    "thumb": "/api/portfolio-images/artwork-new-011.webp",
-    "original": "/api/portfolio-images/artwork-new-011-color.webp"
+    "alt": "Overzicht van bloemen en het woord Blessed op de onderarm",
+    "thumb": "/api/portfolio-images/artwork-new-056-color.webp",
+    "original": "/api/portfolio-images/artwork-new-056-color.webp"
   },
   {
     "id": "new-012",
@@ -954,15 +846,6 @@
     "original": "/api/portfolio-images/artwork-new-012-color.webp"
   },
   {
-    "id": "new-013",
-    "title": "Werk op doek 22",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 22)",
-    "thumb": "/api/portfolio-images/artwork-new-013-color.webp",
-    "original": "/api/portfolio-images/artwork-new-013-color.webp"
-  },
-  {
     "id": "new-014",
     "title": "Naam & bloem · Onderarm",
     "category": "huid",
@@ -972,13 +855,13 @@
     "original": "/api/portfolio-images/artwork-new-014-color.webp"
   },
   {
-    "id": "new-015",
-    "title": "Werk op doek 23",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 23)",
-    "thumb": "/api/portfolio-images/artwork-new-015-color.webp",
-    "original": "/api/portfolio-images/artwork-new-015-color.webp"
+    "id": "new-029",
+    "title": "Naam & bloem · Detail",
+    "category": "huid",
+    "detail": "Fijnlijn & script · Utrecht",
+    "alt": "Detailfoto van een fijnlijn bloem met naam op de onderarm",
+    "thumb": "/api/portfolio-images/artwork-new-029.webp",
+    "original": "/api/portfolio-images/artwork-new-029-color.webp"
   },
   {
     "id": "new-016",
@@ -999,13 +882,13 @@
     "original": "/api/portfolio-images/artwork-new-017-color.webp"
   },
   {
-    "id": "new-018",
-    "title": "Portret · Zwart-wit",
+    "id": "new-067",
+    "title": "Sterretjes · Detail",
     "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Zwart-wit realistisch portret van een man met bril",
-    "thumb": "/api/portfolio-images/artwork-new-018-color.webp",
-    "original": "/api/portfolio-images/artwork-new-018-color.webp"
+    "detail": "Fijnlijn · Utrecht",
+    "alt": "Close-up van drie fijne sterretjes achter het oor",
+    "thumb": "/api/portfolio-images/artwork-new-067.webp",
+    "original": "/api/portfolio-images/artwork-new-067-color.webp"
   },
   {
     "id": "new-019",
@@ -1026,6 +909,15 @@
     "original": "/api/portfolio-images/artwork-new-020-color.webp"
   },
   {
+    "id": "new-054",
+    "title": "Portret naast referentiefoto",
+    "category": "huid",
+    "detail": "Realisme portret · Utrecht",
+    "alt": "Realistisch portret op de borst naast de originele referentiefoto",
+    "thumb": "/api/portfolio-images/artwork-new-054.webp",
+    "original": "/api/portfolio-images/artwork-new-054-color.webp"
+  },
+  {
     "id": "new-021",
     "title": "Werk op doek 26",
     "category": "doek",
@@ -1035,13 +927,13 @@
     "original": "/api/portfolio-images/artwork-new-021-color.webp"
   },
   {
-    "id": "new-022",
-    "title": "Portret detail · Borst",
+    "id": "new-065",
+    "title": "Stencil graffiti · Schouder",
     "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Close-up van een realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-022.webp",
-    "original": "/api/portfolio-images/artwork-new-022-color.webp"
+    "detail": "Voorbereiding · Utrecht",
+    "alt": "Paars stencil van een graffiti-ontwerp op de schouder",
+    "thumb": "/api/portfolio-images/artwork-new-065.webp",
+    "original": "/api/portfolio-images/artwork-new-065-color.webp"
   },
   {
     "id": "new-023",
@@ -1080,6 +972,15 @@
     "original": "/api/portfolio-images/artwork-new-026-color.webp"
   },
   {
+    "id": "new-030",
+    "title": "Tattoo sessie · Detail",
+    "category": "huid",
+    "detail": "In de studio · Utrecht",
+    "alt": "Tatoeëerder met loepbril aan het werk tijdens een sessie",
+    "thumb": "/api/portfolio-images/artwork-new-030.webp",
+    "original": "/api/portfolio-images/artwork-new-030-color.webp"
+  },
+  {
     "id": "new-027",
     "title": "Tekst tattoo · Bovenbeen",
     "category": "huid",
@@ -1087,6 +988,24 @@
     "alt": "Tekst tattoo SHE'S GOT THAT VIBE met pijltje op het bovenbeen",
     "thumb": "/api/portfolio-images/artwork-new-027.webp",
     "original": "/api/portfolio-images/artwork-new-027-color.webp"
+  },
+  {
+    "id": "new-041",
+    "title": "Lettering · Bovenbeen",
+    "category": "huid",
+    "detail": "Lettering · Utrecht",
+    "alt": "Teksttattoo SHE'S GOT THAT VIBE op het bovenbeen",
+    "thumb": "/api/portfolio-images/artwork-new-041.webp",
+    "original": "/api/portfolio-images/artwork-new-041-color.webp"
+  },
+  {
+    "id": "new-036",
+    "title": "Stencil ontwerp · Hand",
+    "category": "huid",
+    "detail": "Voorbereiding · Utrecht",
+    "alt": "Aanbrengen van het tattoo-stencil op de handrug",
+    "thumb": "/api/portfolio-images/artwork-new-036.webp",
+    "original": "/api/portfolio-images/artwork-new-036-color.webp"
   },
   {
     "id": "new-028",
@@ -1098,24 +1017,6 @@
     "original": "/api/portfolio-images/artwork-new-028-color.webp"
   },
   {
-    "id": "new-029",
-    "title": "Naam & bloem · Detail",
-    "category": "huid",
-    "detail": "Fijnlijn & script · Utrecht",
-    "alt": "Detailfoto van een fijnlijn bloem met naam op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-029.webp",
-    "original": "/api/portfolio-images/artwork-new-029-color.webp"
-  },
-  {
-    "id": "new-030",
-    "title": "Tattoo sessie · Detail",
-    "category": "huid",
-    "detail": "In de studio · Utrecht",
-    "alt": "Tatoeëerder met loepbril aan het werk tijdens een sessie",
-    "thumb": "/api/portfolio-images/artwork-new-030.webp",
-    "original": "/api/portfolio-images/artwork-new-030-color.webp"
-  },
-  {
     "id": "new-031",
     "title": "Fijne quote · Bovenbeen",
     "category": "huid",
@@ -1123,24 +1024,6 @@
     "alt": "Fijne cursieve teksttattoo op het bovenbeen",
     "thumb": "/api/portfolio-images/artwork-new-031.webp",
     "original": "/api/portfolio-images/artwork-new-031-color.webp"
-  },
-  {
-    "id": "new-032",
-    "title": "Script lettering · Hand",
-    "category": "huid",
-    "detail": "Custom lettering · Utrecht",
-    "alt": "Zwart-wit close-up van script lettering op de handrug",
-    "thumb": "/api/portfolio-images/artwork-new-032-color.webp",
-    "original": "/api/portfolio-images/artwork-new-032-color.webp"
-  },
-  {
-    "id": "new-033",
-    "title": "Werk op doek 28",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 28)",
-    "thumb": "/api/portfolio-images/artwork-new-033-color.webp",
-    "original": "/api/portfolio-images/artwork-new-033-color.webp"
   },
   {
     "id": "new-034",
@@ -1161,13 +1044,13 @@
     "original": "/api/portfolio-images/artwork-new-035-color.webp"
   },
   {
-    "id": "new-036",
-    "title": "Stencil ontwerp · Hand",
+    "id": "new-039",
+    "title": "Breathe · Detail",
     "category": "huid",
-    "detail": "Voorbereiding · Utrecht",
-    "alt": "Aanbrengen van het tattoo-stencil op de handrug",
-    "thumb": "/api/portfolio-images/artwork-new-036.webp",
-    "original": "/api/portfolio-images/artwork-new-036-color.webp"
+    "detail": "Fijnlijn · Utrecht",
+    "alt": "Close-up van de fijnlijn tattoo BREATHE met maan en sterretjes",
+    "thumb": "/api/portfolio-images/artwork-new-039.webp",
+    "original": "/api/portfolio-images/artwork-new-039-color.webp"
   },
   {
     "id": "new-037",
@@ -1188,15 +1071,6 @@
     "original": "/api/portfolio-images/artwork-new-038-color.webp"
   },
   {
-    "id": "new-039",
-    "title": "Breathe · Detail",
-    "category": "huid",
-    "detail": "Fijnlijn · Utrecht",
-    "alt": "Close-up van de fijnlijn tattoo BREATHE met maan en sterretjes",
-    "thumb": "/api/portfolio-images/artwork-new-039.webp",
-    "original": "/api/portfolio-images/artwork-new-039-color.webp"
-  },
-  {
     "id": "new-040",
     "title": "Naam in script · Hand",
     "category": "huid",
@@ -1204,15 +1078,6 @@
     "alt": "Sierlijke naam Maria aan de zijkant van de hand",
     "thumb": "/api/portfolio-images/artwork-new-040.webp",
     "original": "/api/portfolio-images/artwork-new-040-color.webp"
-  },
-  {
-    "id": "new-041",
-    "title": "Lettering · Bovenbeen",
-    "category": "huid",
-    "detail": "Lettering · Utrecht",
-    "alt": "Teksttattoo SHE'S GOT THAT VIBE op het bovenbeen",
-    "thumb": "/api/portfolio-images/artwork-new-041.webp",
-    "original": "/api/portfolio-images/artwork-new-041-color.webp"
   },
   {
     "id": "new-042",
@@ -1233,15 +1098,6 @@
     "original": "/api/portfolio-images/artwork-new-043-color.webp"
   },
   {
-    "id": "new-044",
-    "title": "Realistisch portret",
-    "category": "huid",
-    "detail": "Portret tattoo · Utrecht",
-    "alt": "Close-up van een realistisch portret op de huid",
-    "thumb": "/api/portfolio-images/artwork-new-044.webp",
-    "original": "/api/portfolio-images/artwork-new-044-color.webp"
-  },
-  {
     "id": "new-045",
     "title": "Rozenkrans & kruis · Voet",
     "category": "huid",
@@ -1249,24 +1105,6 @@
     "alt": "Rozenkrans met kruisje getatoeëerd op enkel en voet",
     "thumb": "/api/portfolio-images/artwork-new-045.webp",
     "original": "/api/portfolio-images/artwork-new-045-color.webp"
-  },
-  {
-    "id": "new-046",
-    "title": "Portret · Borst",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-046.webp",
-    "original": "/api/portfolio-images/artwork-new-046-color.webp"
-  },
-  {
-    "id": "new-047",
-    "title": "Werk op doek 32",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 32)",
-    "thumb": "/api/portfolio-images/artwork-new-047-color.webp",
-    "original": "/api/portfolio-images/artwork-new-047-color.webp"
   },
   {
     "id": "new-048",
@@ -1278,76 +1116,13 @@
     "original": "/api/portfolio-images/artwork-new-048-color.webp"
   },
   {
-    "id": "new-049",
-    "title": "Portret · Afwerking",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Close-up van de afwerking van een realistisch portret",
-    "thumb": "/api/portfolio-images/artwork-new-049.webp",
-    "original": "/api/portfolio-images/artwork-new-049-color.webp"
-  },
-  {
-    "id": "new-050",
-    "title": "Portret · Schaduwwerk",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Realistisch portret met zacht schaduwwerk op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-050.webp",
-    "original": "/api/portfolio-images/artwork-new-050-color.webp"
-  },
-  {
-    "id": "new-051",
-    "title": "Portret · Borststuk",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-051.webp",
-    "original": "/api/portfolio-images/artwork-new-051-color.webp"
-  },
-  {
-    "id": "new-052",
-    "title": "Romeinse cijfers · Arm",
-    "category": "huid",
-    "detail": "Fijnlijn lettering · Utrecht",
-    "alt": "Romeinse cijfers getatoeëerd op de arm",
-    "thumb": "/api/portfolio-images/artwork-new-052.webp",
-    "original": "/api/portfolio-images/artwork-new-052-color.webp"
-  },
-  {
-    "id": "new-053",
-    "title": "Portret · Overzicht",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Overzichtsfoto van een realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-053.webp",
-    "original": "/api/portfolio-images/artwork-new-053-color.webp"
-  },
-  {
-    "id": "new-054",
-    "title": "Portret naast referentiefoto",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Realistisch portret op de borst naast de originele referentiefoto",
-    "thumb": "/api/portfolio-images/artwork-new-054.webp",
-    "original": "/api/portfolio-images/artwork-new-054-color.webp"
-  },
-  {
-    "id": "new-055",
-    "title": "Portret · Close-up",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Detailfoto van een realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-055.webp",
-    "original": "/api/portfolio-images/artwork-new-055-color.webp"
-  },
-  {
-    "id": "new-056",
-    "title": "Bloemen · Onderarm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Overzicht van bloemen en het woord Blessed op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-056-color.webp",
-    "original": "/api/portfolio-images/artwork-new-056-color.webp"
+    "id": "new-047",
+    "title": "Werk op doek 32",
+    "category": "doek",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 32)",
+    "thumb": "/api/portfolio-images/artwork-new-047-color.webp",
+    "original": "/api/portfolio-images/artwork-new-047-color.webp"
   },
   {
     "id": "new-057",
@@ -1359,13 +1134,13 @@
     "original": "/api/portfolio-images/artwork-new-057-color.webp"
   },
   {
-    "id": "new-058",
-    "title": "Portret in opbouw",
+    "id": "new-052",
+    "title": "Romeinse cijfers · Arm",
     "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Realistisch portret in opbouw op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-058.webp",
-    "original": "/api/portfolio-images/artwork-new-058-color.webp"
+    "detail": "Fijnlijn lettering · Utrecht",
+    "alt": "Romeinse cijfers getatoeëerd op de arm",
+    "thumb": "/api/portfolio-images/artwork-new-052.webp",
+    "original": "/api/portfolio-images/artwork-new-052-color.webp"
   },
   {
     "id": "new-059",
@@ -1377,15 +1152,6 @@
     "original": "/api/portfolio-images/artwork-new-059-color.webp"
   },
   {
-    "id": "new-060",
-    "title": "Portret · Borst",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-060.webp",
-    "original": "/api/portfolio-images/artwork-new-060-color.webp"
-  },
-  {
     "id": "new-061",
     "title": "Werk op doek 33",
     "category": "doek",
@@ -1393,15 +1159,6 @@
     "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 33)",
     "thumb": "/api/portfolio-images/artwork-new-061-color.webp",
     "original": "/api/portfolio-images/artwork-new-061-color.webp"
-  },
-  {
-    "id": "new-062",
-    "title": "Portret · Gezicht detail",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Close-up van het gezicht in een realistisch portret",
-    "thumb": "/api/portfolio-images/artwork-new-062.webp",
-    "original": "/api/portfolio-images/artwork-new-062-color.webp"
   },
   {
     "id": "new-063",
@@ -1413,42 +1170,6 @@
     "original": "/api/portfolio-images/artwork-new-063-color.webp"
   },
   {
-    "id": "new-064",
-    "title": "Portret · Vooraanzicht",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Vooraanzicht van een realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-064.webp",
-    "original": "/api/portfolio-images/artwork-new-064-color.webp"
-  },
-  {
-    "id": "new-065",
-    "title": "Stencil graffiti · Schouder",
-    "category": "huid",
-    "detail": "Voorbereiding · Utrecht",
-    "alt": "Paars stencil van een graffiti-ontwerp op de schouder",
-    "thumb": "/api/portfolio-images/artwork-new-065.webp",
-    "original": "/api/portfolio-images/artwork-new-065-color.webp"
-  },
-  {
-    "id": "new-066",
-    "title": "Portret · Tussenstap",
-    "category": "huid",
-    "detail": "Realisme portret · Utrecht",
-    "alt": "Tussenstap van een realistisch portret op de borst",
-    "thumb": "/api/portfolio-images/artwork-new-066.webp",
-    "original": "/api/portfolio-images/artwork-new-066-color.webp"
-  },
-  {
-    "id": "new-067",
-    "title": "Sterretjes · Detail",
-    "category": "huid",
-    "detail": "Fijnlijn · Utrecht",
-    "alt": "Close-up van drie fijne sterretjes achter het oor",
-    "thumb": "/api/portfolio-images/artwork-new-067.webp",
-    "original": "/api/portfolio-images/artwork-new-067-color.webp"
-  },
-  {
     "id": "new-068",
     "title": "Utreg lettering · Onderarm",
     "category": "huid",
@@ -1458,15 +1179,6 @@
     "original": "/api/portfolio-images/artwork-new-068-color.webp"
   },
   {
-    "id": "new-069",
-    "title": "Cartoon figuur · Arm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Black and grey cartoon tattoo op de arm",
-    "thumb": "/api/portfolio-images/artwork-new-069.webp",
-    "original": "/api/portfolio-images/artwork-new-069-color.webp"
-  },
-  {
     "id": "new-070",
     "title": "Utreg script · Onderarm",
     "category": "huid",
@@ -1474,6 +1186,15 @@
     "alt": "Sierlijke lettering Utreg getatoeëerd op de onderarm",
     "thumb": "/api/portfolio-images/artwork-new-070.webp",
     "original": "/api/portfolio-images/artwork-new-070-color.webp"
+  },
+  {
+    "id": "new-069",
+    "title": "Cartoon figuur · Arm",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Black and grey cartoon tattoo op de arm",
+    "thumb": "/api/portfolio-images/artwork-new-069.webp",
+    "original": "/api/portfolio-images/artwork-new-069-color.webp"
   },
   {
     "id": "new-071",
@@ -1548,6 +1269,15 @@
     "original": "/api/portfolio-images/artwork-new-078-color.webp"
   },
   {
+    "id": "new-110",
+    "title": "Joker & lettering · Arm",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Joker tattoo met speelkaart en lettering op de onderarm",
+    "thumb": "/api/portfolio-images/artwork-new-110.webp",
+    "original": "/api/portfolio-images/artwork-new-110-color.webp"
+  },
+  {
     "id": "new-079",
     "title": "Black & grey sleeve",
     "category": "huid",
@@ -1555,6 +1285,24 @@
     "alt": "Volle black and grey sleeve op de onderarm",
     "thumb": "/api/portfolio-images/artwork-new-079-color.webp",
     "original": "/api/portfolio-images/artwork-new-079-color.webp"
+  },
+  {
+    "id": "new-082",
+    "title": "Arm sleeve · Buitenzijde",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Black and grey sleeve op de buitenkant van de arm",
+    "thumb": "/api/portfolio-images/artwork-new-082-color.webp",
+    "original": "/api/portfolio-images/artwork-new-082-color.webp"
+  },
+  {
+    "id": "new-086",
+    "title": "Wolken sleeve · Onderarm",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Onderarm-sleeve met wolken en schaduwwerk",
+    "thumb": "/api/portfolio-images/artwork-new-086-color.webp",
+    "original": "/api/portfolio-images/artwork-new-086-color.webp"
   },
   {
     "id": "new-080",
@@ -1566,6 +1314,33 @@
     "original": "/api/portfolio-images/artwork-new-080-color.webp"
   },
   {
+    "id": "new-092",
+    "title": "Gezichten & tekst · Arm",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Detail van een arm-sleeve met gezichten en tekst",
+    "thumb": "/api/portfolio-images/artwork-new-092-color.webp",
+    "original": "/api/portfolio-images/artwork-new-092-color.webp"
+  },
+  {
+    "id": "new-108",
+    "title": "Sleeve met gezichten",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Overzicht van een onderarm-sleeve met gezichten en tekst",
+    "thumb": "/api/portfolio-images/artwork-new-108-color.webp",
+    "original": "/api/portfolio-images/artwork-new-108-color.webp"
+  },
+  {
+    "id": "new-112",
+    "title": "Onderarm sleeve",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Black and grey sleeve op de onderarm",
+    "thumb": "/api/portfolio-images/artwork-new-112-color.webp",
+    "original": "/api/portfolio-images/artwork-new-112-color.webp"
+  },
+  {
     "id": "new-081",
     "title": "Handen in lijnwerk",
     "category": "huid",
@@ -1573,15 +1348,6 @@
     "alt": "Lijnwerk tattoo van twee handen die elkaar vasthouden",
     "thumb": "/api/portfolio-images/artwork-new-081.webp",
     "original": "/api/portfolio-images/artwork-new-081-color.webp"
-  },
-  {
-    "id": "new-082",
-    "title": "Arm sleeve · Buitenzijde",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Black and grey sleeve op de buitenkant van de arm",
-    "thumb": "/api/portfolio-images/artwork-new-082-color.webp",
-    "original": "/api/portfolio-images/artwork-new-082-color.webp"
   },
   {
     "id": "new-083",
@@ -1602,6 +1368,15 @@
     "original": "/api/portfolio-images/artwork-new-084-color.webp"
   },
   {
+    "id": "new-100",
+    "title": "Bloem & krullen · Onderarm",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Bloem met krullen getatoeëerd op de onderarm",
+    "thumb": "/api/portfolio-images/artwork-new-100.webp",
+    "original": "/api/portfolio-images/artwork-new-100-color.webp"
+  },
+  {
     "id": "new-085",
     "title": "Tattoo sessie · Archief",
     "category": "huid",
@@ -1609,15 +1384,6 @@
     "alt": "Close-up van de tatoeëerder tijdens het tatoeëren",
     "thumb": "/api/portfolio-images/artwork-new-085.webp",
     "original": "/api/portfolio-images/artwork-new-085-color.webp"
-  },
-  {
-    "id": "new-086",
-    "title": "Wolken sleeve · Onderarm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Onderarm-sleeve met wolken en schaduwwerk",
-    "thumb": "/api/portfolio-images/artwork-new-086-color.webp",
-    "original": "/api/portfolio-images/artwork-new-086-color.webp"
   },
   {
     "id": "new-087",
@@ -1629,6 +1395,15 @@
     "original": "/api/portfolio-images/artwork-new-087-color.webp"
   },
   {
+    "id": "new-094",
+    "title": "Wapen van Suriname · Lijnwerk",
+    "category": "huid",
+    "detail": "In opbouw · Utrecht",
+    "alt": "Lijnwerk van het Wapen van Suriname op de bovenarm",
+    "thumb": "/api/portfolio-images/artwork-new-094.webp",
+    "original": "/api/portfolio-images/artwork-new-094-color.webp"
+  },
+  {
     "id": "new-088",
     "title": "Wapen van Suriname · Arm",
     "category": "huid",
@@ -1636,6 +1411,15 @@
     "alt": "Wapen van Suriname getatoeëerd op de bovenarm",
     "thumb": "/api/portfolio-images/artwork-new-088.webp",
     "original": "/api/portfolio-images/artwork-new-088-color.webp"
+  },
+  {
+    "id": "new-104",
+    "title": "Wapen van Suriname · Overzicht",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Overzicht van het Wapen van Suriname op de bovenarm",
+    "thumb": "/api/portfolio-images/artwork-new-104.webp",
+    "original": "/api/portfolio-images/artwork-new-104-color.webp"
   },
   {
     "id": "new-089",
@@ -1647,15 +1431,6 @@
     "original": "/api/portfolio-images/artwork-new-089-color.webp"
   },
   {
-    "id": "new-090",
-    "title": "Wolken & roos · Onderarm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Black and grey tattoo met wolken en roos op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-090-color.webp",
-    "original": "/api/portfolio-images/artwork-new-090-color.webp"
-  },
-  {
     "id": "new-091",
     "title": "Achter de schermen",
     "category": "huid",
@@ -1663,15 +1438,6 @@
     "alt": "Zwart-wit foto van de tatoeëerder tijdens het werk",
     "thumb": "/api/portfolio-images/artwork-new-091-color.webp",
     "original": "/api/portfolio-images/artwork-new-091-color.webp"
-  },
-  {
-    "id": "new-092",
-    "title": "Gezichten & tekst · Arm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detail van een arm-sleeve met gezichten en tekst",
-    "thumb": "/api/portfolio-images/artwork-new-092-color.webp",
-    "original": "/api/portfolio-images/artwork-new-092-color.webp"
   },
   {
     "id": "new-093",
@@ -1683,15 +1449,6 @@
     "original": "/api/portfolio-images/artwork-new-093-color.webp"
   },
   {
-    "id": "new-094",
-    "title": "Wapen van Suriname · Lijnwerk",
-    "category": "huid",
-    "detail": "In opbouw · Utrecht",
-    "alt": "Lijnwerk van het Wapen van Suriname op de bovenarm",
-    "thumb": "/api/portfolio-images/artwork-new-094.webp",
-    "original": "/api/portfolio-images/artwork-new-094-color.webp"
-  },
-  {
     "id": "new-095",
     "title": "Werk op doek 34",
     "category": "doek",
@@ -1699,15 +1456,6 @@
     "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 34)",
     "thumb": "/api/portfolio-images/artwork-new-095-color.webp",
     "original": "/api/portfolio-images/artwork-new-095-color.webp"
-  },
-  {
-    "id": "new-096",
-    "title": "Wapen van Suriname · Detail",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detail van het Wapen van Suriname op de bovenarm",
-    "thumb": "/api/portfolio-images/artwork-new-096.webp",
-    "original": "/api/portfolio-images/artwork-new-096-color.webp"
   },
   {
     "id": "new-097",
@@ -1737,15 +1485,6 @@
     "original": "/api/portfolio-images/artwork-new-099-color.webp"
   },
   {
-    "id": "new-100",
-    "title": "Bloem & krullen · Onderarm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Bloem met krullen getatoeëerd op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-100.webp",
-    "original": "/api/portfolio-images/artwork-new-100-color.webp"
-  },
-  {
     "id": "new-101",
     "title": "Cover-up & opfris · Borst",
     "category": "huid",
@@ -1764,6 +1503,15 @@
     "original": "/api/portfolio-images/artwork-new-102-color.webp"
   },
   {
+    "id": "new-114",
+    "title": "Rozen & banner · Arm",
+    "category": "huid",
+    "detail": "Black & grey · Utrecht",
+    "alt": "Bovenarm tattoo met rozen en namen-banner",
+    "thumb": "/api/portfolio-images/artwork-new-114.webp",
+    "original": "/api/portfolio-images/artwork-new-114-color.webp"
+  },
+  {
     "id": "new-103",
     "title": "Respect lettering · Rug",
     "category": "huid",
@@ -1771,15 +1519,6 @@
     "alt": "Sierlijke lettering Respect op de bovenrug",
     "thumb": "/api/portfolio-images/artwork-new-103.webp",
     "original": "/api/portfolio-images/artwork-new-103-color.webp"
-  },
-  {
-    "id": "new-104",
-    "title": "Wapen van Suriname · Overzicht",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Overzicht van het Wapen van Suriname op de bovenarm",
-    "thumb": "/api/portfolio-images/artwork-new-104.webp",
-    "original": "/api/portfolio-images/artwork-new-104-color.webp"
   },
   {
     "id": "new-105",
@@ -1791,15 +1530,6 @@
     "original": "/api/portfolio-images/artwork-new-105-color.webp"
   },
   {
-    "id": "new-106",
-    "title": "Joker & kaart · Detail",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detail van een Joker tattoo met speelkaart op de arm",
-    "thumb": "/api/portfolio-images/artwork-new-106-color.webp",
-    "original": "/api/portfolio-images/artwork-new-106-color.webp"
-  },
-  {
     "id": "new-107",
     "title": "Naam & zwaluwen · Borst",
     "category": "huid",
@@ -1807,51 +1537,6 @@
     "alt": "Grote naam Alexandrina met twee zwaluwen op de borst",
     "thumb": "/api/portfolio-images/artwork-new-107.webp",
     "original": "/api/portfolio-images/artwork-new-107-color.webp"
-  },
-  {
-    "id": "new-108",
-    "title": "Sleeve met gezichten",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Overzicht van een onderarm-sleeve met gezichten en tekst",
-    "thumb": "/api/portfolio-images/artwork-new-108-color.webp",
-    "original": "/api/portfolio-images/artwork-new-108-color.webp"
-  },
-  {
-    "id": "new-109",
-    "title": "Persoonlijk archief",
-    "category": "huid",
-    "detail": "Ink Hustler · Archief",
-    "alt": "Persoonlijke archieffoto van de tatoeëerder",
-    "thumb": "/api/portfolio-images/artwork-new-109.webp",
-    "original": "/api/portfolio-images/artwork-new-109-color.webp"
-  },
-  {
-    "id": "new-110",
-    "title": "Joker & lettering · Arm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Joker tattoo met speelkaart en lettering op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-110.webp",
-    "original": "/api/portfolio-images/artwork-new-110-color.webp"
-  },
-  {
-    "id": "new-111",
-    "title": "Werk op doek 36",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 36)",
-    "thumb": "/api/portfolio-images/artwork-new-111-color.webp",
-    "original": "/api/portfolio-images/artwork-new-111-color.webp"
-  },
-  {
-    "id": "new-112",
-    "title": "Onderarm sleeve",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Black and grey sleeve op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-112-color.webp",
-    "original": "/api/portfolio-images/artwork-new-112-color.webp"
   },
   {
     "id": "new-113",
@@ -1863,22 +1548,22 @@
     "original": "/api/portfolio-images/artwork-new-113-color.webp"
   },
   {
-    "id": "new-114",
-    "title": "Rozen & banner · Arm",
+    "id": "new-109",
+    "title": "Persoonlijk archief",
     "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Bovenarm tattoo met rozen en namen-banner",
-    "thumb": "/api/portfolio-images/artwork-new-114.webp",
-    "original": "/api/portfolio-images/artwork-new-114-color.webp"
+    "detail": "Ink Hustler · Archief",
+    "alt": "Persoonlijke archieffoto van de tatoeëerder",
+    "thumb": "/api/portfolio-images/artwork-new-109.webp",
+    "original": "/api/portfolio-images/artwork-new-109-color.webp"
   },
   {
-    "id": "new-115",
-    "title": "Initialen · Been",
-    "category": "huid",
-    "detail": "Lijnwerk · Utrecht",
-    "alt": "Kleine initialen JSD in zwart lijnwerk op het been",
-    "thumb": "/api/portfolio-images/artwork-new-115.webp",
-    "original": "/api/portfolio-images/artwork-new-115-color.webp"
+    "id": "new-111",
+    "title": "Werk op doek 36",
+    "category": "doek",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 36)",
+    "thumb": "/api/portfolio-images/artwork-new-111-color.webp",
+    "original": "/api/portfolio-images/artwork-new-111-color.webp"
   },
   {
     "id": "new-116",
@@ -1917,49 +1602,22 @@
     "original": "/api/portfolio-images/artwork-new-119-color.webp"
   },
   {
-    "id": "new-120",
-    "title": "Jezusportret · Onderarm",
+    "id": "new-131",
+    "title": "Maria in uitvoering · Arm",
     "category": "huid",
-    "detail": "Realisme · Utrecht",
-    "alt": "Realistisch Jezusportret met doornenkroon op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-120.webp",
-    "original": "/api/portfolio-images/artwork-new-120-color.webp"
+    "detail": "Tattoo sessie · Utrecht",
+    "alt": "Tatoeëerder zet het lijnwerk van een Maria tattoo op de arm",
+    "thumb": "/api/portfolio-images/artwork-new-131.webp",
+    "original": "/api/portfolio-images/artwork-new-131-color.webp"
   },
   {
-    "id": "new-121",
-    "title": "Maria & rozenkrans · Arm",
+    "id": "new-133",
+    "title": "Maria · Lijnwerk",
     "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Tattoo van Maria met rozenkrans en bloemen op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-121.webp",
-    "original": "/api/portfolio-images/artwork-new-121-color.webp"
-  },
-  {
-    "id": "new-122",
-    "title": "Jezusportret · Realisme",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Vooraanzicht van een realistisch Jezusportret op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-122.webp",
-    "original": "/api/portfolio-images/artwork-new-122-color.webp"
-  },
-  {
-    "id": "new-123",
-    "title": "Maria · Onderarm",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Detail van een Maria tattoo met kruis op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-123.webp",
-    "original": "/api/portfolio-images/artwork-new-123-color.webp"
-  },
-  {
-    "id": "new-124",
-    "title": "Jezusportret · Zij-aanzicht",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Zij-aanzicht van een Jezusportret met tekens op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-124.webp",
-    "original": "/api/portfolio-images/artwork-new-124-color.webp"
+    "detail": "In opbouw · Utrecht",
+    "alt": "Lijnwerk van een Maria tattoo op de onderarm",
+    "thumb": "/api/portfolio-images/artwork-new-133.webp",
+    "original": "/api/portfolio-images/artwork-new-133-color.webp"
   },
   {
     "id": "new-125",
@@ -1969,15 +1627,6 @@
     "alt": "Maria tattoo met rozenkrans en datum-banner op de onderarm",
     "thumb": "/api/portfolio-images/artwork-new-125-color.webp",
     "original": "/api/portfolio-images/artwork-new-125-color.webp"
-  },
-  {
-    "id": "new-126",
-    "title": "Jezusportret · Detail",
-    "category": "huid",
-    "detail": "Realisme · Utrecht",
-    "alt": "Detail van een realistisch Jezusportret op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-126.webp",
-    "original": "/api/portfolio-images/artwork-new-126-color.webp"
   },
   {
     "id": "new-127",
@@ -1998,15 +1647,6 @@
     "original": "/api/portfolio-images/artwork-new-128-color.webp"
   },
   {
-    "id": "new-129",
-    "title": "Werk op doek 37",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 37)",
-    "thumb": "/api/portfolio-images/artwork-new-129-color.webp",
-    "original": "/api/portfolio-images/artwork-new-129-color.webp"
-  },
-  {
     "id": "new-130",
     "title": "Portret & tekens · Arm",
     "category": "huid",
@@ -2016,31 +1656,13 @@
     "original": "/api/portfolio-images/artwork-new-130-color.webp"
   },
   {
-    "id": "new-131",
-    "title": "Maria in uitvoering · Arm",
-    "category": "huid",
-    "detail": "Tattoo sessie · Utrecht",
-    "alt": "Tatoeëerder zet het lijnwerk van een Maria tattoo op de arm",
-    "thumb": "/api/portfolio-images/artwork-new-131.webp",
-    "original": "/api/portfolio-images/artwork-new-131-color.webp"
-  },
-  {
-    "id": "new-132",
-    "title": "Kruis op de hand · Detail",
-    "category": "huid",
-    "detail": "Black & grey · Utrecht",
-    "alt": "Close-up van een kruis met lichtstralen op de handrug",
-    "thumb": "/api/portfolio-images/artwork-new-132.webp",
-    "original": "/api/portfolio-images/artwork-new-132-color.webp"
-  },
-  {
-    "id": "new-133",
-    "title": "Maria · Lijnwerk",
-    "category": "huid",
-    "detail": "In opbouw · Utrecht",
-    "alt": "Lijnwerk van een Maria tattoo op de onderarm",
-    "thumb": "/api/portfolio-images/artwork-new-133.webp",
-    "original": "/api/portfolio-images/artwork-new-133-color.webp"
+    "id": "new-129",
+    "title": "Werk op doek 37",
+    "category": "doek",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 37)",
+    "thumb": "/api/portfolio-images/artwork-new-129-color.webp",
+    "original": "/api/portfolio-images/artwork-new-129-color.webp"
   },
   {
     "id": "new-134",

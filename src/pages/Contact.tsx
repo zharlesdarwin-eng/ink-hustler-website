@@ -22,8 +22,9 @@ export function Contact({ navigate }: ContactProps) {
         <img 
           ref={imgRef}
           className="page-hero-photo parallax-bg" 
-          src="/api/portfolio-images/artwork-15.webp" 
-          alt="Werk op doek 15 - Landschap met een zeilboot aan een kade" 
+          style={{ filter: 'grayscale(100%) contrast(1.05)' }}
+          src="/api/portfolio-images/building-08.webp" 
+          alt="Panoramisch aanzicht van het Wolvenplein complex aan de Singelgracht in Utrecht" 
         />
         <div className="page-hero-shade" aria-hidden="true"></div>
         <div className="page-wrap">
@@ -36,7 +37,7 @@ export function Contact({ navigate }: ContactProps) {
       </section>
 
       {/* 2. CONTACT DETAILS & INTAKE GENERATOR (LIGHT) */}
-      <ParallaxSection className="section light-block" speed={0.05}>
+      <ParallaxSection id="direct-contact" className="section light-block" speed={0.05}>
         <div className="page-wrap contact-grid">
           <div className="contact-intro">
             <span className="eyebrow">Wolvenplein · Utrecht</span>

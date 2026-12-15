@@ -22,8 +22,9 @@ export function Faq({ navigate }: FaqProps) {
         <img 
           ref={imgRef}
           className="page-hero-photo parallax-bg" 
-          src="/api/portfolio-images/artwork-24-color.webp" 
-          alt="Lettering · stadsgezicht" 
+          style={{ filter: 'grayscale(100%) contrast(1.05)' }}
+          src="/api/portfolio-images/building-05.webp" 
+          alt="Historische gevangenisvleugel Wolvenplein in Utrecht" 
         />
         <div className="page-hero-shade" aria-hidden="true"></div>
         <div className="page-wrap">

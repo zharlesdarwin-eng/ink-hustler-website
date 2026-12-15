@@ -3,7 +3,7 @@ import { Page } from '../types';
 
 interface HeaderProps {
   currentPage: Page;
-  navigate: (page: Page) => void;
+  navigate: (page: Page, anchorId?: string) => void;
   menuOpen: boolean;
   setMenuOpen: (open: boolean) => void;
 }
@@ -29,6 +29,13 @@ export function Header({ currentPage, navigate, menuOpen, setMenuOpen }: HeaderP
           <a className={currentPage === 'portfolio' ? 'active' : ''} href="/portfolio" onClick={(e) => { e.preventDefault(); navigate('portfolio'); }}>Portfolio</a>
           <a className={currentPage === 'faq' ? 'active' : ''} href="/faq" onClick={(e) => { e.preventDefault(); navigate('faq'); }}>FAQ</a>
           <a className={currentPage === 'contact' ? 'active' : ''} href="/contact" onClick={(e) => { e.preventDefault(); navigate('contact'); }}>Contact</a>
+          <a
+            className="header-cta-btn"
+            href="/contact#direct-contact"
+            onClick={(e) => { e.preventDefault(); navigate('contact', 'direct-contact'); }}
+          >
+            Maak direct een afspraak!
+          </a>
         </nav>
       </div>
     </header>

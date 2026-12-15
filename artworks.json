@@ -101,7 +101,7 @@
   {
     "id": "drone-01",
     "title": "Wolvenplein · Luchtbeeld 01",
-    "category": "drone",
+    "category": "building",
     "detail": "Luchtfoto · Utrecht",
     "alt": "Luchtfoto van het Wolvenplein in Utrecht (foto 01)",
     "thumb": "/api/portfolio-images/drone-01.webp",
@@ -110,7 +110,7 @@
   {
     "id": "drone-02",
     "title": "Wolvenplein · Luchtbeeld 02",
-    "category": "drone",
+    "category": "building",
     "detail": "Luchtfoto · Utrecht",
     "alt": "Luchtfoto van het Wolvenplein in Utrecht (foto 02)",
     "thumb": "/api/portfolio-images/drone-02.webp",
@@ -119,7 +119,7 @@
   {
     "id": "drone-03",
     "title": "Wolvenplein · Luchtbeeld 03",
-    "category": "drone",
+    "category": "building",
     "detail": "Luchtfoto · Utrecht",
     "alt": "Luchtfoto van het Wolvenplein in Utrecht (foto 03)",
     "thumb": "/api/portfolio-images/drone-03.webp",
@@ -439,6 +439,69 @@
     "alt": "Impressie van de Ink Hustler studio op het Wolvenplein in Utrecht (35)",
     "thumb": "/api/portfolio-images/studio-35.webp",
     "original": "/api/portfolio-images/studio-35.webp"
+  },
+  {
+    "id": "new-012",
+    "title": "Werk op doek 21",
+    "category": "studio",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 21)",
+    "thumb": "/api/portfolio-images/artwork-new-012-color.webp",
+    "original": "/api/portfolio-images/artwork-new-012-color.webp"
+  },
+  {
+    "id": "new-037",
+    "title": "Werk op doek 29",
+    "category": "studio",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 29)",
+    "thumb": "/api/portfolio-images/artwork-new-037-color.webp",
+    "original": "/api/portfolio-images/artwork-new-037-color.webp"
+  },
+  {
+    "id": "new-043",
+    "title": "Werk op doek 31",
+    "category": "studio",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 31)",
+    "thumb": "/api/portfolio-images/artwork-new-043-color.webp",
+    "original": "/api/portfolio-images/artwork-new-043-color.webp"
+  },
+  {
+    "id": "new-072",
+    "title": "Tattoo Convention · São Paulo",
+    "category": "studio",
+    "detail": "Archief · Ink Hustler",
+    "alt": "Ink Hustler op de São Paulo Tattoo Convention",
+    "thumb": "/api/portfolio-images/artwork-new-072.webp",
+    "original": "/api/portfolio-images/artwork-new-072-color.webp"
+  },
+  {
+    "id": "new-095",
+    "title": "Werk op doek 34",
+    "category": "studio",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 34)",
+    "thumb": "/api/portfolio-images/artwork-new-095-color.webp",
+    "original": "/api/portfolio-images/artwork-new-095-color.webp"
+  },
+  {
+    "id": "new-097",
+    "title": "Werk op doek 35",
+    "category": "studio",
+    "detail": "Eigen werk · Doek",
+    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 35)",
+    "thumb": "/api/portfolio-images/artwork-new-097-color.webp",
+    "original": "/api/portfolio-images/artwork-new-097-color.webp"
+  },
+  {
+    "id": "new-109",
+    "title": "Persoonlijk archief",
+    "category": "studio",
+    "detail": "Ink Hustler · Archief",
+    "alt": "Persoonlijke archieffoto van de tatoeëerder",
+    "thumb": "/api/portfolio-images/artwork-new-109.webp",
+    "original": "/api/portfolio-images/artwork-new-109-color.webp"
   },
   {
     "id": "tattoo-pro-01",
@@ -801,15 +864,6 @@
     "original": "/api/portfolio-images/artwork-33-original.jpg"
   },
   {
-    "id": "new-006",
-    "title": "Werk op doek 19",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 19)",
-    "thumb": "/api/portfolio-images/artwork-new-006-color.webp",
-    "original": "/api/portfolio-images/artwork-new-006-color.webp"
-  },
-  {
     "id": "new-008",
     "title": "Feyenoord lettering · Onderarm",
     "category": "huid",
@@ -835,15 +889,6 @@
     "alt": "Overzicht van bloemen en het woord Blessed op de onderarm",
     "thumb": "/api/portfolio-images/artwork-new-056-color.webp",
     "original": "/api/portfolio-images/artwork-new-056-color.webp"
-  },
-  {
-    "id": "new-012",
-    "title": "Werk op doek 21",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 21)",
-    "thumb": "/api/portfolio-images/artwork-new-012-color.webp",
-    "original": "/api/portfolio-images/artwork-new-012-color.webp"
   },
   {
     "id": "new-014",
@@ -916,6 +961,15 @@
     "alt": "Realistisch portret op de borst naast de originele referentiefoto",
     "thumb": "/api/portfolio-images/artwork-new-054.webp",
     "original": "/api/portfolio-images/artwork-new-054-color.webp"
+  },
+  {
+    "id": "new-135",
+    "title": "Portret, oldtimer & grachtenpanden · Borst",
+    "category": "huid",
+    "detail": "Realisme borststuk · Utrecht",
+    "alt": "Realistisch borststuk met portret van een man met bril, klassieke oldtimer en grachtenpanden",
+    "thumb": "/api/portfolio-images/artwork-new-135.webp",
+    "original": "/api/portfolio-images/artwork-new-135.webp"
   },
   {
     "id": "new-021",
@@ -1053,15 +1107,6 @@
     "original": "/api/portfolio-images/artwork-new-039-color.webp"
   },
   {
-    "id": "new-037",
-    "title": "Werk op doek 29",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 29)",
-    "thumb": "/api/portfolio-images/artwork-new-037-color.webp",
-    "original": "/api/portfolio-images/artwork-new-037-color.webp"
-  },
-  {
     "id": "new-038",
     "title": "Werk op doek 30",
     "category": "doek",
@@ -1087,15 +1132,6 @@
     "alt": "Black and grey onderarm tattoo met rozen en naam",
     "thumb": "/api/portfolio-images/artwork-new-042-color.webp",
     "original": "/api/portfolio-images/artwork-new-042-color.webp"
-  },
-  {
-    "id": "new-043",
-    "title": "Werk op doek 31",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 31)",
-    "thumb": "/api/portfolio-images/artwork-new-043-color.webp",
-    "original": "/api/portfolio-images/artwork-new-043-color.webp"
   },
   {
     "id": "new-045",
@@ -1204,15 +1240,6 @@
     "alt": "Fijne tekst met roos en vlinders langs de ruggengraat",
     "thumb": "/api/portfolio-images/artwork-new-071.webp",
     "original": "/api/portfolio-images/artwork-new-071-color.webp"
-  },
-  {
-    "id": "new-072",
-    "title": "Tattoo Convention · São Paulo",
-    "category": "huid",
-    "detail": "Archief · Ink Hustler",
-    "alt": "Ink Hustler op de São Paulo Tattoo Convention",
-    "thumb": "/api/portfolio-images/artwork-new-072.webp",
-    "original": "/api/portfolio-images/artwork-new-072-color.webp"
   },
   {
     "id": "new-073",
@@ -1449,24 +1476,6 @@
     "original": "/api/portfolio-images/artwork-new-093-color.webp"
   },
   {
-    "id": "new-095",
-    "title": "Werk op doek 34",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 34)",
-    "thumb": "/api/portfolio-images/artwork-new-095-color.webp",
-    "original": "/api/portfolio-images/artwork-new-095-color.webp"
-  },
-  {
-    "id": "new-097",
-    "title": "Werk op doek 35",
-    "category": "doek",
-    "detail": "Eigen werk · Doek",
-    "alt": "Schilderij op doek door Ink Hustler in Utrecht (werk 35)",
-    "thumb": "/api/portfolio-images/artwork-new-097-color.webp",
-    "original": "/api/portfolio-images/artwork-new-097-color.webp"
-  },
-  {
     "id": "new-098",
     "title": "Naam in script",
     "category": "huid",
@@ -1546,15 +1555,6 @@
     "alt": "Borststuk met grote naam en decoratief werk",
     "thumb": "/api/portfolio-images/artwork-new-113.webp",
     "original": "/api/portfolio-images/artwork-new-113-color.webp"
-  },
-  {
-    "id": "new-109",
-    "title": "Persoonlijk archief",
-    "category": "huid",
-    "detail": "Ink Hustler · Archief",
-    "alt": "Persoonlijke archieffoto van de tatoeëerder",
-    "thumb": "/api/portfolio-images/artwork-new-109.webp",
-    "original": "/api/portfolio-images/artwork-new-109-color.webp"
   },
   {
     "id": "new-111",

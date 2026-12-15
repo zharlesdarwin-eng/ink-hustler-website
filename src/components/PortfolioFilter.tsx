@@ -12,7 +12,6 @@ export function PortfolioFilter({ activeFilter, onFilterChange, totalCount }: Po
     { key: 'doek', label: 'Schilderijen (Doek)' },
     { key: 'studio', label: 'Studio (In de cel)' },
     { key: 'building', label: 'Gebouw (Wolvenplein)' },
-    { key: 'drone', label: 'Drone (Luchtbeelden)' },
     { key: 'alles', label: `Alles (${totalCount})` }
   ] as const;
 

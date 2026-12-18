@@ -2,7 +2,6 @@ import { Layers } from 'lucide-react';
 import { Page, Artwork, FilterCategory } from '../types';
 import { PortfolioFilter } from '../components/PortfolioFilter';
 import { ArtworkCard } from '../components/ArtworkCard';
-import { StatementSection } from '../components/StatementSection';
 import { useHeroParallax } from '../hooks/useHeroParallax';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
@@ -90,16 +89,6 @@ export function Portfolio({
           )}
         </div>
       </section>
-
-      <StatementSection
-        eyebrow="Een eigen idee"
-        title={<>JOUW VERHAAL.<br /><em>EEN NIEUWE LIJN.</em></>}
-        description="Op zoek naar een werk op doek of een tattoo? Vertel wat je voor ogen hebt."
-        ctaText="Stel je vraag direct"
-        ctaTarget="contact"
-        navigate={navigate}
-        variant="dark"
-      />
     </>
   );
 }

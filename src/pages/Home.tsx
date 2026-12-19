@@ -102,10 +102,10 @@ export function Home({ navigate, onOpenArtwork }: HomeProps) {
           <div className="work-grid">
             <article className="work-card">
               <button type="button" className="work-image" onClick={() => onOpenArtwork(31)}>
-                <img src="/api/portfolio-images/artwork-new-069-color.webp" alt="Black & grey tattoo op de arm" />
+                <img src="/api/portfolio-images/artwork-new-136.webp" alt="Realistisch Maria-portret op de bovenarm" />
               </button>
               <div className="work-meta">
-                <strong>Tattoo · arm</strong>
+                <strong>Portret · bovenarm</strong>
                 <span className="mono">Eigen werk · huid</span>
               </div>
             </article>

@@ -702,6 +702,159 @@
     "original": "/api/portfolio-images/tattoo-pro-28.webp"
   },
   {
+    "id": "doek-pro-01",
+    "title": "Kickbokser · Schilderij",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Realistisch schilderij van een kickbokser in de ring op doek",
+    "thumb": "/api/portfolio-images/doek-pro-01.webp",
+    "original": "/api/portfolio-images/doek-pro-01.webp"
+  },
+  {
+    "id": "doek-pro-02",
+    "title": "Rio de Janeiro · Panorama",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Kleurrijk schilderij van Rio de Janeiro met Christus de Verlosser op doek",
+    "thumb": "/api/portfolio-images/doek-pro-02.webp",
+    "original": "/api/portfolio-images/doek-pro-02.webp"
+  },
+  {
+    "id": "doek-pro-03",
+    "title": "Draak & bloemen · Kleur",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Kleurrijk schilderij van een draak met bloemen in Japanse stijl op doek",
+    "thumb": "/api/portfolio-images/doek-pro-03.webp",
+    "original": "/api/portfolio-images/doek-pro-03.webp"
+  },
+  {
+    "id": "doek-pro-04",
+    "title": "Graffiti & portretten · Doek",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Schilderij met graffiti lettering en portretten op doek",
+    "thumb": "/api/portfolio-images/doek-pro-04.webp",
+    "original": "/api/portfolio-images/doek-pro-04.webp"
+  },
+  {
+    "id": "doek-pro-05",
+    "title": "Sugar skulls · Ink Hustler",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Kleurrijk schilderij met sugar skulls en Ink Hustler lettering op doek",
+    "thumb": "/api/portfolio-images/doek-pro-05.webp",
+    "original": "/api/portfolio-images/doek-pro-05.webp"
+  },
+  {
+    "id": "doek-pro-06",
+    "title": "Scarface · Zwart-wit",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Zwart-wit schilderij van Scarface met tekst The World Is Yours op doek",
+    "thumb": "/api/portfolio-images/doek-pro-06.webp",
+    "original": "/api/portfolio-images/doek-pro-06.webp"
+  },
+  {
+    "id": "doek-pro-07",
+    "title": "Rode tram in sneeuw · Doek",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Schilderij van een rode tram in een besneeuwde straat op doek",
+    "thumb": "/api/portfolio-images/doek-pro-07.webp",
+    "original": "/api/portfolio-images/doek-pro-07.webp"
+  },
+  {
+    "id": "doek-pro-08",
+    "title": "Christus de Verlosser · Rio",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Schilderij van Christus de Verlosser boven Rio de Janeiro op doek",
+    "thumb": "/api/portfolio-images/doek-pro-08.webp",
+    "original": "/api/portfolio-images/doek-pro-08.webp"
+  },
+  {
+    "id": "doek-pro-09",
+    "title": "Jongensportret · Schilderij",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Realistisch schilderij van een jongen aan het water op doek",
+    "thumb": "/api/portfolio-images/doek-pro-09.webp",
+    "original": "/api/portfolio-images/doek-pro-09.webp"
+  },
+  {
+    "id": "doek-pro-10",
+    "title": "Maria · Zwart-wit portret",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Realistisch zwart-wit portret van Maria op doek",
+    "thumb": "/api/portfolio-images/doek-pro-10.webp",
+    "original": "/api/portfolio-images/doek-pro-10.webp"
+  },
+  {
+    "id": "doek-pro-11",
+    "title": "Viking & natuur · Kleur",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Kleurrijk schilderij van een Viking met schild en dieren op doek",
+    "thumb": "/api/portfolio-images/doek-pro-11.webp",
+    "original": "/api/portfolio-images/doek-pro-11.webp"
+  },
+  {
+    "id": "doek-pro-12",
+    "title": "Biddende handen · Zwart-wit",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Realistische zwart-wit tekening van biddende handen met rozenkrans",
+    "thumb": "/api/portfolio-images/doek-pro-12.webp",
+    "original": "/api/portfolio-images/doek-pro-12.webp"
+  },
+  {
+    "id": "doek-pro-13",
+    "title": "Friese vlag · Landschap",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Schilderij van de Friese vlag tegen een blauwe lucht op doek",
+    "thumb": "/api/portfolio-images/doek-pro-13.webp",
+    "original": "/api/portfolio-images/doek-pro-13.webp"
+  },
+  {
+    "id": "doek-pro-14",
+    "title": "Hollandse molen · Doek",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Realistisch schilderij van een Hollandse windmolen op doek",
+    "thumb": "/api/portfolio-images/doek-pro-14.webp",
+    "original": "/api/portfolio-images/doek-pro-14.webp"
+  },
+  {
+    "id": "doek-pro-15",
+    "title": "Grachtenpanden & fiets · Doek",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Schilderij van grachtenpanden met een fiets op een brug op doek",
+    "thumb": "/api/portfolio-images/doek-pro-15.webp",
+    "original": "/api/portfolio-images/doek-pro-15.webp"
+  },
+  {
+    "id": "doek-pro-16",
+    "title": "Viking tattoo ritueel · Doek",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Schilderij van een Viking die wordt getatoeëerd op doek",
+    "thumb": "/api/portfolio-images/doek-pro-16.webp",
+    "original": "/api/portfolio-images/doek-pro-16.webp"
+  },
+  {
+    "id": "doek-pro-17",
+    "title": "Mieren & oneindigheid · Doek",
+    "category": "doek",
+    "detail": "Schilderij op doek · Utrecht",
+    "alt": "Surrealistisch schilderij van mieren op een oneindigheidsteken op doek",
+    "thumb": "/api/portfolio-images/doek-pro-17.webp",
+    "original": "/api/portfolio-images/doek-pro-17.webp"
+  },
+  {
     "id": "artwork-01",
     "title": "Werk op doek 01",
     "category": "doek",
